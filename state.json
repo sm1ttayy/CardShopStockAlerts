@@ -23871,9 +23871,10 @@
     "30th-celebration-pokemon-ex-box-greninja-ex-pre-order": {
      "title": "30th Celebration Pokemon ex Box - Greninja Ex",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 60.4,
-     "last_restock_alert": 1795967410
+     "last_restock_alert": 1795967410,
+     "unavail_since": 1795968008
     },
     "mtg-reality-fracture-commander-deck-multiverse-reforged-pre-order": {
      "title": "MTG Reality Fracture Commander Deck - Multiverse Reforged",
@@ -31724,7 +31725,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
