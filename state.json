@@ -24393,9 +24393,9 @@
     "pokemon-30th-celebration-ditto-premium-collection-pre-order": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 111.55,
-     "unavail_since": 1795790120
+     "last_restock_alert": 1795985109
     },
     "mtg-reality-fracture-secret-lair-bundle": {
      "title": "MTG Reality Fracture Secret Lair Bundle",
@@ -24607,7 +24607,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31758,7 +31758,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
