@@ -24607,7 +24607,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 17,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26995,9 +26995,10 @@
     "pokemon-sv9-journey-together-booster-box-pre-order": {
      "title": "POKEMON SV9 JOURNEY TOGETHER BOOSTER BOX (NON-ENHANCED)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 329.95,
-     "last_restock_alert": 1795982708
+     "last_restock_alert": 1795982708,
+     "unavail_since": 1795983007
     },
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "POKEMON 30TH CELEBRATION ELITE TRAINER BOX (LIMIT 3)",
@@ -31757,7 +31758,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 59,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
