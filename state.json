@@ -5045,9 +5045,9 @@
     "one-piece-tcg-the-best-premium-booster-volume-2-japanese-booster-box": {
      "title": "One Piece TCG: The Best Premium Booster Volume 2 Japanese Booster Box",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 95.0,
-     "unavail_since": 1784083329
+     "last_restock_alert": 1795956068
     },
     "one-piece-tcg-extra-booster-box-eb-03-pre-order": {
      "title": "One Piece: Extra Booster - Heroines Edition Box (EB-03)",
@@ -15846,7 +15846,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 95,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
