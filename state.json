@@ -24102,10 +24102,11 @@
      "last_restock_alert": 1795741222
     },
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
-     "title": "Pokemon TCG Mega Set 7 Booster Box (Pre Order)",
+     "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": true,
-     "price": 289.95
+     "available": false,
+     "price": 249.95,
+     "unavail_since": 1795912206
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -29283,7 +29284,7 @@
      "title": "White Flare Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 234.49,
+     "price": 230.99,
      "unavail_since": 1795633223
     },
     "pitch-black-elite-trainer-box": {
@@ -31706,7 +31707,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
