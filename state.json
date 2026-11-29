@@ -17152,8 +17152,9 @@
     "pokemon-vstar-universe-s12a-booster-box-sword-shield-series-japanese": {
      "title": "Pokemon VStar Universe S12A Booster Box - Sword & Shield Series - Japanese",
      "game": "Pokemon",
-     "available": true,
-     "price": 267.0
+     "available": false,
+     "price": 267.0,
+     "unavail_since": 1795973407
     },
     "pokemon-trading-card-game-30th-celebration-elite-trainer-box-me-30th-celebration-30c": {
      "title": "Pok\u00e9mon Trading Card Game: 30th Celebration Elite Trainer Box (30C)",
@@ -28069,7 +28070,7 @@
      "title": "The Time of Battle Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 196.49,
+     "price": 194.75,
      "last_restock_alert": 1792699549,
      "unavail_since": 1793400018
     },
@@ -31725,7 +31726,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
