@@ -1985,9 +1985,10 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 155.0,
-     "last_restock_alert": 1793899731
+     "last_restock_alert": 1793899731,
+     "unavail_since": 1795975116
     },
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
@@ -1999,9 +2000,10 @@
     "riftbound-league-of-legends-tcg-vendetta-booster-box": {
      "title": "Riftbound: League of Legends TCG - Vendetta Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 115.0,
-     "last_restock_alert": 1795579443
+     "last_restock_alert": 1795579443,
+     "unavail_since": 1795975116
     },
     "riftbound-league-of-legends-tcg-origins-booster-display": {
      "title": "Riftbound: League of Legends TCG - Origins Booster Display Box",
@@ -2143,9 +2145,10 @@
     "magic-the-gathering-secrets-of-strixhaven-play-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 140.0,
-     "last_restock_alert": 1795887537
+     "last_restock_alert": 1795887537,
+     "unavail_since": 1795975116
     },
     "starter-deck-28-green-yellow-yamato": {
      "title": "One Piece - Starter Deck 28: GREEN/YELLOW Yamato [ST-28]",
@@ -4592,9 +4595,10 @@
     "pre-order-march-of-the-machine-jumpstart-booster-display": {
      "title": "Magic: The Gathering March of the Machine Jumpstart Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 139.0,
-     "last_restock_alert": 1793031112
+     "last_restock_alert": 1793031112,
+     "unavail_since": 1795975118
     },
     "dominaria-united-jumpstart-booster-box-display": {
      "title": "Dominaria United Jumpstart Booster Box Display",
@@ -7010,10 +7014,9 @@
     "magic-the-gathering-star-trek-play-booster-box-pre-order": {
      "title": "Magic The Gathering: Star Trek Play Booster Box (SALE)",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 90.0,
-     "last_restock_alert": 1793203751,
-     "unavail_since": 1795887538
+     "last_restock_alert": 1795975117
     },
     "riftbound-league-of-legends-tcg-radiance-booster-box-pre-order": {
      "title": "Riftbound League of Legends TCG: Radiance Booster Box",
@@ -9197,7 +9200,7 @@
      "title": "One Piece Heroines Edition Vol 2 (EB-05) Extra Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 329.75,
+     "price": 214.75,
      "unavail_since": 1789047748
     },
     "pokemon-mega-evolution-chaos-rising-elite-trainer-box": {
@@ -15846,7 +15849,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 70,
    "error_streak": 0,
    "last_error": ""
   },
