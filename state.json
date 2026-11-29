@@ -17152,9 +17152,9 @@
     "pokemon-vstar-universe-s12a-booster-box-sword-shield-series-japanese": {
      "title": "Pokemon VStar Universe S12A Booster Box - Sword & Shield Series - Japanese",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 267.0,
-     "unavail_since": 1795973407
+     "last_restock_alert": 1795973709
     },
     "pokemon-trading-card-game-30th-celebration-elite-trainer-box-me-30th-celebration-30c": {
      "title": "Pok\u00e9mon Trading Card Game: 30th Celebration Elite Trainer Box (30C)",
@@ -21839,8 +21839,9 @@
     "pokemon-tcg-scarlet-and-violet-obsidian-flame-booster-bundle-pre-order": {
      "title": "Pokemon TCG Scarlet And Violet Obsidian Flame Booster Bundle",
      "game": "Pokemon",
-     "available": true,
-     "price": 139.95
+     "available": false,
+     "price": 130.15,
+     "unavail_since": 1795973710
     },
     "league-of-legends-riftbound-tcg-unleashed-booster-box-pre-order": {
      "title": "League of Legends Riftbound TCG: Unleashed Booster Box",
@@ -31726,7 +31727,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
