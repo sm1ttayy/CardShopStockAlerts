@@ -24207,10 +24207,9 @@
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 92.95,
-     "last_restock_alert": 1795204284,
-     "unavail_since": 1795882213
+     "last_restock_alert": 1795985409
     },
     "mtg-commander-masters-english-set-booster-box-pre-order-1": {
      "title": "MTG - Commander Masters - English Set Booster Box",
@@ -24393,9 +24392,10 @@
     "pokemon-30th-celebration-ditto-premium-collection-pre-order": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 111.55,
-     "last_restock_alert": 1795985109
+     "last_restock_alert": 1795985109,
+     "unavail_since": 1795985409
     },
     "mtg-reality-fracture-secret-lair-bundle": {
      "title": "MTG Reality Fracture Secret Lair Bundle",
@@ -24493,7 +24493,7 @@
      "title": "Pokemon TCG Mega Set 6 Delta Reign elite trainer",
      "game": "Pokemon",
      "available": true,
-     "price": 119.95,
+     "price": 92.95,
      "last_restock_alert": 1794766516
     },
     "mtg-marvel-darkhold-destiny-booster-box-pre-order": {
@@ -24607,7 +24607,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31758,7 +31758,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
