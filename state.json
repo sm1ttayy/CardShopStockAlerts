@@ -18977,8 +18977,9 @@
     "one-piece-card-game-legacy-of-the-master-booster-box": {
      "title": "One Piece Card Game - Legacy of the Master Booster Box",
      "game": "One Piece",
-     "available": true,
-     "price": 399.95
+     "available": false,
+     "price": 399.95,
+     "unavail_since": 1795980603
     },
     "one-piece-card-game-set-14-booster-box": {
      "title": "One Piece Card Game - The Azure Sea's Seven Booster Box",
@@ -24588,7 +24589,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31737,7 +31738,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
