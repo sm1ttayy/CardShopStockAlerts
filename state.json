@@ -22751,9 +22751,10 @@
     "one-piece-cg-op-16-booster-box-pre-order": {
      "title": "One Piece CG OP-16 The Time Of Battle Booster Box",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 314.96,
-     "last_restock_alert": 1795910108
+     "last_restock_alert": 1795910108,
+     "unavail_since": 1795910707
     },
     "league-of-legends-riftbound-tcg-vendetta-booster-box-pre-order": {
      "title": "League of Legends Riftbound TCG: Vendetta Booster Box",
@@ -31704,7 +31705,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
