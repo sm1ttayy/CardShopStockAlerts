@@ -24713,7 +24713,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 22,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31871,7 +31871,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33201,8 +33201,9 @@
     "magic-the-gathering-star-trek-draft-night-pre-order": {
      "title": "Magic The Gathering: Star Trek Draft Night (Pre Order)",
      "game": "MTG",
-     "available": true,
-     "price": 99.95
+     "available": false,
+     "price": 99.95,
+     "unavail_since": 1796082033
     },
     "magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order": {
      "title": "Magic The Gathering: Star Trek Klingon Fury Commander Deck (Pre Order)",
