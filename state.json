@@ -16460,9 +16460,10 @@
     "pokemon-tcg-30th-celebration-classic-collection-1x-pack-moonshot-rips-opened-live-on-stream": {
      "title": "Pokemon TCG: 30th Celebration Classic Collection 1x Pack - Moonshot Rips (OPENED LIVE ON STREAM)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1796070009
     },
     "star-trek-play-box-moonshot-rips": {
      "title": "Star Trek Play Box - Moonshot Rips (OPENED LIVE ON STREAM)",
@@ -24687,7 +24688,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31846,7 +31847,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
