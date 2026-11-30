@@ -2431,9 +2431,10 @@
     "magic-the-gathering-tarkir-dragonstorm-play-booster-box": {
      "title": "Magic: The Gathering - Tarkir: Dragonstorm Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 159.0,
-     "last_restock_alert": 1795720090
+     "last_restock_alert": 1795720090,
+     "unavail_since": 1796078568
     },
     "one-piece-booster-box-op10-royal-blood": {
      "title": "One Piece Royal Blood Booster Box [OP10]",
@@ -2938,9 +2939,10 @@
     "duskmourn-house-of-horror-play-booster-box": {
      "title": "Duskmourn: House of Horror Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 200.0,
-     "last_restock_alert": 1795887539
+     "last_restock_alert": 1795887539,
+     "unavail_since": 1796078569
     },
     "duskmourn-house-of-horror-collector-booster-box": {
      "title": "Duskmourn: House of Horror Collector Booster Box",
@@ -3009,9 +3011,10 @@
     "modern-horizons-3-play-booster-box": {
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 300.0,
-     "last_restock_alert": 1795313021
+     "last_restock_alert": 1795313021,
+     "unavail_since": 1796078569
     },
     "modern-horizons-3-collector-booster-box": {
      "title": "Modern Horizons 3 Collector Booster Box",
@@ -3093,9 +3096,10 @@
     "double-masters-2022-draft-booster-box-display": {
      "title": "Double Masters 2022 Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 480.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796078569
     },
     "mystery-booster-booster-box-retail-exclusive": {
      "title": "Mystery Booster Booster Box [2019 Retail Exclusive]",
@@ -3258,8 +3262,9 @@
     "pre-order-commander-masters-draft-booster-display": {
      "title": "Commander Masters Draft Booster Display",
      "game": "MTG",
-     "available": true,
-     "price": 520.0
+     "available": false,
+     "price": 520.0,
+     "unavail_since": 1796078569
     },
     "pre-order-march-of-the-machine-the-aftermath-collector-booster-display": {
      "title": "March of the Machine: The Aftermath Collector Booster Display",
@@ -3517,9 +3522,10 @@
     "commander-legends-battle-for-baldurs-gate-draft-booster-box-display": {
      "title": "Commander Legends: Battle for Baldur's Gate Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 300.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796078570
     },
     "kamigawa-neon-dynasty-japanese-collector-booster-box-display": {
      "title": "Kamigawa: Neon Dynasty Collector Booster Box Display [JPN]",
@@ -3629,9 +3635,10 @@
     "time-spiral-remastered-draft-booster-box-display": {
      "title": "Time Spiral Remastered Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 385.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796078570
     },
     "theros-draft-booster-box-display": {
      "title": "Theros Draft Booster Box Display",
@@ -3834,9 +3841,10 @@
     "commander-legends-draft-booster-box-display": {
      "title": "Commander Legends Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 275.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796078570
     },
     "kamigawa-neon-dynasty-collector-booster-box-display": {
      "title": "Kamigawa: Neon Dynasty Collector Booster Box Display",
@@ -3869,9 +3877,10 @@
     "modern-horizons-2-set-booster-box-display": {
      "title": "Modern Horizons 2 Set Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 465.0,
-     "last_restock_alert": 1795313025
+     "last_restock_alert": 1795313025,
+     "unavail_since": 1796078570
     },
     "jumpstart-booster-box-display": {
      "title": "Jumpstart Booster Box Display",
@@ -3920,9 +3929,10 @@
     "strixhaven-school-of-mages-set-booster-box-display": {
      "title": "Strixhaven: School of Mages Set Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 195.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796078570
     },
     "adventures-in-the-forgotten-realms-collector-booster-box-display": {
      "title": "Adventures in the Forgotten Realms Collector Booster Box Display",
@@ -3956,9 +3966,10 @@
     "innistrad-midnight-hunt-set-booster-box-display": {
      "title": "Innistrad: Midnight Hunt Set Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 170.0,
-     "last_restock_alert": 1793114743
+     "last_restock_alert": 1793114743,
+     "unavail_since": 1796078570
     },
     "innistrad-midnight-hunt-draft-booster-box-display": {
      "title": "Innistrad: Midnight Hunt Draft Booster Box Display",
@@ -5009,6 +5020,12 @@
      "available": false,
      "price": 100.0,
      "unavail_since": 1795923489
+    },
+    "mega-evolution-flowing-fists-booster-box": {
+     "title": "[PREORDER] Mega Evolution: Flowing Fists - Booster Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 169.0
     }
    },
    "baselined": true,
@@ -6432,9 +6449,10 @@
     "riftbound-league-of-legends-tcg-vendetta-booster-box": {
      "title": "Riftbound League of Legends TCG: Vendetta Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 131.0,
-     "last_restock_alert": 1792427534
+     "last_restock_alert": 1792427534,
+     "unavail_since": 1796078570
     },
     "riftbound-league-of-legends-tcg-vendetta-vault-bundle": {
      "title": "Riftbound League of Legends TCG: Vendetta Vault Bundle",
@@ -10515,7 +10533,7 @@
      "unavail_since": 1786183079
     },
     "sword-shield-evolving-skies-booster-box-cassius-marsh-stream-only": {
-     "title": "Sword & Shield - Evolving Skies Booster Box (Cassius Marsh Stream Only)",
+     "title": "Pokemon Sword & Shield - Evolving Skies Booster Box (Cassius Marsh Stream Only)",
      "game": "Pokemon",
      "available": false,
      "price": 2699.99,
@@ -10837,8 +10855,9 @@
     "wilds-of-eldraine-set-booster-box": {
      "title": "Magic: The Gathering - Wilds of Eldraine Set Booster Box",
      "game": "MTG",
-     "available": true,
-     "price": 469.99
+     "available": false,
+     "price": 469.99,
+     "unavail_since": 1796078571
     },
     "magic-the-gathering-the-hobbit-play-booster-box": {
      "title": "Magic: The Gathering The Hobbit - Play Booster Box",
@@ -11582,8 +11601,9 @@
     "phyrexia-all-will-be-one-set-booster-box": {
      "title": "Magic: The Gathering - Phyrexia: All Will Be One Set Booster Box",
      "game": "MTG",
-     "available": true,
-     "price": 299.99
+     "available": false,
+     "price": 299.99,
+     "unavail_since": 1796078566
     },
     "scarlet-violet-shrouded-fable-booster-bundle-pokemon-tcg": {
      "title": "Pokemon Scarlet & Violet - Shrouded Fable Booster Bundle",
@@ -15886,7 +15906,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 85,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
