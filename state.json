@@ -15227,9 +15227,10 @@
     "one-piece-tcg-the-dominance-of-god-booster-display": {
      "title": "One Piece TCG: The Dominance of God: Booster Display",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 189.99,
-     "last_restock_alert": 1795766696
+     "last_restock_alert": 1795766696,
+     "unavail_since": 1796006176
     },
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
@@ -15879,7 +15880,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
