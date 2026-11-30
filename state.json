@@ -24685,10 +24685,17 @@
      "game": "One Piece",
      "available": true,
      "price": 103.46
+    },
+    "mtg-murders-at-karlov-manor-bundle-pre-order": {
+     "title": "MTG - Murders at Karlov Manor - Bundle",
+     "game": "MTG",
+     "available": false,
+     "price": 67.49,
+     "unavail_since": 1796071214
     }
    },
    "baselined": true,
-   "check_cursor": 36,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31847,7 +31854,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 59,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
