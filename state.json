@@ -24398,8 +24398,9 @@
     "mtg-lorwyn-eclipsed-commander-deck-dance-of-the-elements": {
      "title": "MTG - Lorwyn Eclipsed - Commander Deck - Dance Of The Elements",
      "game": "MTG",
-     "available": true,
-     "price": 54.95
+     "available": false,
+     "price": 49.46,
+     "unavail_since": 1796058314
     },
     "mtg-reality-fracture-commander-deck-multiverse-reforged": {
      "title": "MTG Reality Fracture Commander Deck - Multiverse Reforged",
@@ -31824,7 +31825,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
