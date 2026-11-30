@@ -21603,6 +21603,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 209.95
+    },
+    "pokemon-mega-evolution-flowing-fists-booster-bundle": {
+     "title": "Pokemon - Mega Evolution - Flowing Fists - Booster Bundle (Pre-Order)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 44.95
     }
    },
    "baselined": true,
@@ -24212,9 +24218,10 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 249.95,
-     "last_restock_alert": 1796064307
+     "last_restock_alert": 1796064307,
+     "unavail_since": 1796066707
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -24681,7 +24688,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 25,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31840,7 +31847,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 59,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
