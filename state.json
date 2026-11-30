@@ -25888,6 +25888,13 @@
      "game": "MTG",
      "available": true,
      "price": 84.99
+    },
+    "scarlet-violet-temporal-forces-elite-trainer-box-iron-leaves": {
+     "title": "Scarlet & Violet: Temporal Forces - Elite Trainer Box (Iron Leaves)",
+     "game": "Pokemon",
+     "available": false,
+     "price": 69.99,
+     "unavail_since": 1796010308
     }
    },
    "baselined": true,
@@ -31802,7 +31809,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
