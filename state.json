@@ -24631,8 +24631,9 @@
     "wave-2-app-exclusive-pokemon-30th-celebration-ultra-premium-collection-night-pre-order-copy": {
      "title": "(Wave 2 - Black Friday special) Pokemon - 30th Celebration - Ultra Premium Collection - Night (Pre Order)",
      "game": "Pokemon",
-     "available": true,
-     "price": 399.95
+     "available": false,
+     "price": 399.95,
+     "unavail_since": 1796065508
     },
     "reprint-restock-league-of-legends-riftbound-tcg-origins-booster-box-pre-order": {
      "title": "(Reprint Restock) League of Legends Riftbound TCG: Origins Booster Box (Pre Order)",
@@ -24680,7 +24681,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 34,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31839,7 +31840,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
