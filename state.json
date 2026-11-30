@@ -22705,9 +22705,10 @@
     "one-piece-cg-illustration-box-vol-9-pre-order": {
      "title": "One Piece CG - Illustration Box Vol. 9 (Pre Order)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 92.95,
-     "last_restock_alert": 1795647907
+     "last_restock_alert": 1795647907,
+     "unavail_since": 1796063706
     },
     "one-piece-card-game-illustration-box-vol-8-pre-order": {
      "title": "One Piece Card Game - Illustration Box Vol.8",
@@ -31837,7 +31838,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
