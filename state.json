@@ -21869,9 +21869,10 @@
     "pokemon-scarlet-and-violet-8-5-elite-trainer-box-pre-order": {
      "title": "Pokemon Scarlet And Violet 8.5 Prismatic Evolution Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 148.75,
-     "last_restock_alert": 1796074808
+     "last_restock_alert": 1796074808,
+     "unavail_since": 1796084708
     },
     "pre-order-pokemon-tcg-pokemon-go-elite-trainer-box-summer-2022": {
      "title": "Pokemon TCG - Pokemon GO Elite Trainer Box",
@@ -24712,7 +24713,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31870,7 +31871,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 6,
    "error_streak": 0,
    "last_error": ""
   },
