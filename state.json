@@ -41,7 +41,7 @@
      "title": "One Piece TCG: (EB-05) Heroines Edition vol.2 - Extra Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 199.99,
+     "price": 195.92,
      "last_restock_alert": 1793672637,
      "unavail_since": 1793976961
     },
@@ -749,7 +749,7 @@
      "title": "One Piece TCG: Double Pack Set Volume 12 (DP-12)",
      "game": "One Piece",
      "available": false,
-     "price": 41.16,
+     "price": 38.54,
      "unavail_since": 1784083332
     },
     "pokemon-tcg-mega-evolution-5-pitch-black-booster-bundle": {
@@ -1223,7 +1223,7 @@
      "title": "One Piece TCG: Starter Deck Blue - Kuzan (ST-33)",
      "game": "One Piece",
      "available": false,
-     "price": 16.64,
+     "price": 15.94,
      "last_restock_alert": 1788529025,
      "unavail_since": 1790648086
     },
@@ -1239,7 +1239,7 @@
      "title": "One Piece TCG: Starter Deck Yellow - Eustass Captain Kid (ST-36)",
      "game": "One Piece",
      "available": false,
-     "price": 13.62,
+     "price": 13.78,
      "last_restock_alert": 1788529031,
      "unavail_since": 1790648086
     },
@@ -1521,7 +1521,7 @@
      "title": "One Piece TCG: [SD01] Set Sail Deck Set",
      "game": "One Piece",
      "available": false,
-     "price": 18.25,
+     "price": 20.77,
      "last_restock_alert": 1790634610,
      "unavail_since": 1790758603
     },
@@ -1834,7 +1834,7 @@
      "title": "One Piece TCG: [OP-18] The Dominance of God - Display Box [English]",
      "game": "One Piece",
      "available": false,
-     "price": 181.99,
+     "price": 176.99,
      "unavail_since": 1795125902
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
@@ -1893,7 +1893,7 @@
      "title": "One Piece TCG: Gift Collection - Heroines [GC-2026]",
      "game": "One Piece",
      "available": false,
-     "price": 75.77,
+     "price": 82.44,
      "unavail_since": 1795206528
     },
     "one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13": {
@@ -2770,10 +2770,9 @@
     "two-legends-booster-box-op08": {
      "title": "Two Legends Booster Box [OP08]",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 234.0,
-     "last_restock_alert": 1792905758,
-     "unavail_since": 1795923488
+     "last_restock_alert": 1796158287
     },
     "500-years-in-the-future-booster-box-op07": {
      "title": "One Piece: 500 Years in the Future - Booster Box [OP07]",
@@ -5029,7 +5028,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
@@ -9737,6 +9736,18 @@
      "game": "One Piece",
      "available": true,
      "price": 799.75
+    },
+    "one-piece-yamato-starter-deck-09": {
+     "title": "One Piece Yamato Starter Deck 09",
+     "game": "One Piece",
+     "available": true,
+     "price": 29.75
+    },
+    "one-piece-uta-starter-deck-16": {
+     "title": "One Piece Uta Starter Deck 16",
+     "game": "One Piece",
+     "available": true,
+     "price": 99.75
     }
    },
    "baselined": true,
@@ -14707,9 +14718,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 244.99,
-     "last_restock_alert": 1795829399
+     "last_restock_alert": 1795829399,
+     "unavail_since": 1796158287
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -14722,9 +14734,10 @@
     "one-piece-tcg-extra-booster-eb-03": {
      "title": "One Piece TCG: Extra Booster [EB-03]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 269.99,
-     "last_restock_alert": 1795766696
+     "last_restock_alert": 1795766696,
+     "unavail_since": 1796158287
     },
     "one-piece-tcg-title-tbd-booster-display-op-15": {
      "title": "One Piece TCG: Adventure on Kami's Island: Booster Display [OP-15]",
@@ -15906,7 +15919,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 57,
+   "check_cursor": 97,
    "error_streak": 0,
    "last_error": ""
   },
