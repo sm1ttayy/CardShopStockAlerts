@@ -16577,7 +16577,8 @@
      "game": "Pokemon",
      "available": false,
      "price": 45.0,
-     "unavail_since": 1796251510
+     "unavail_since": 1796251510,
+     "delisted": true
     }
    },
    "baselined": true,
@@ -24792,7 +24793,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31994,7 +31995,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
