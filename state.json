@@ -24467,7 +24467,7 @@
      "title": "MTG - Aetherdrift - Commander Decks - Set of 2",
      "game": "MTG",
      "available": true,
-     "price": 125.95
+     "price": 139.94
     },
     "pokemon-trading-card-game-scarlet-violet-paldea-evolved-booster-box-pre-order-1": {
      "title": "Pokemon Trading Card Game Scarlet & Violet Paldea Evolved Booster Box",
@@ -24733,7 +24733,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 29,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29048,7 +29048,7 @@
      "title": "Vivid Voltage Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 377.64,
+     "price": 333.25,
      "last_restock_alert": 1794613917
     },
     "one-piece-awakening-of-the-new-era-op05-booster-box": {
@@ -31126,9 +31126,10 @@
     "30th-celebration-booster-bundle": {
      "title": "30th Celebration Booster Bundle",
      "game": "Pokemon",
-     "available": true,
-     "price": 64.25,
-     "last_restock_alert": 1796073325
+     "available": false,
+     "price": 63.75,
+     "last_restock_alert": 1796073325,
+     "unavail_since": 1796178032
     },
     "the-hobbit-gift-bundle": {
      "title": "The Hobbit Gift Bundle",
@@ -31904,7 +31905,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 14,
+   "check_cursor": 54,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33319,6 +33320,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 34.95
+    },
+    "double-pack-set-vol-13-the-dominance-of-god-op18": {
+     "title": "Double Pack Set Vol. 13 - The Dominance of God (OP18)",
+     "game": "One Piece",
+     "available": false,
+     "price": 26.95,
+     "unavail_since": 1796178033
     }
    },
    "baselined": true,
