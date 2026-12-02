@@ -1914,8 +1914,8 @@
    },
    "baselined": true,
    "check_cursor": 11,
-   "error_streak": 0,
-   "last_error": ""
+   "error_streak": 1,
+   "last_error": "Gamers Guild AZ: product 'magic-the-gathering-ravnica-remastered-draft-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -2137,10 +2137,9 @@
     "magic-the-gathering-foundations-jumpstart-booster-box": {
      "title": "Magic: The Gathering Foundations Jumpstart Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 109.0,
-     "last_restock_alert": 1792935952,
-     "unavail_since": 1795887539
+     "last_restock_alert": 1796195036
     },
     "magic-the-gathering-secrets-of-strixhaven-play-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Play Booster Box",
@@ -5028,7 +5027,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
@@ -9752,8 +9751,8 @@
    },
    "baselined": true,
    "check_cursor": 3,
-   "error_streak": 0,
-   "last_error": ""
+   "error_streak": 1,
+   "last_error": "The Awesome Card Shop: product 'magic-the-gathering-reality-fracture-play-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12995,8 +12994,8 @@
    },
    "baselined": true,
    "check_cursor": 0,
-   "error_streak": 0,
-   "last_error": ""
+   "error_streak": 1,
+   "last_error": "Gamers Gauntlet: product 'paldea-evolved-pokemon-center-elite-trainer-box-pokemon' failed: HTTP Error 429: Too Many Requests"
   },
   "https://safari-zone.com": {
    "products": {
@@ -15919,7 +15918,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 97,
+   "check_cursor": 27,
    "error_streak": 0,
    "last_error": ""
   },
