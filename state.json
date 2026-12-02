@@ -16576,8 +16576,9 @@
     "pokemon-30th-1-pack-energy-break-4": {
      "title": "Pokemon 30th: 1 pack Energy Break #4",
      "game": "Pokemon",
-     "available": true,
-     "price": 45.0
+     "available": false,
+     "price": 45.0,
+     "unavail_since": 1796251510
     }
    },
    "baselined": true,
@@ -24786,7 +24787,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 13,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31988,7 +31989,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 50,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
