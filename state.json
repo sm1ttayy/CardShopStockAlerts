@@ -24780,7 +24780,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 15,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31540,7 +31540,7 @@
      "title": "Foundations Commander Deck - Tramplesaurus Rex",
      "game": "MTG",
      "available": false,
-     "price": 67.75,
+     "price": 66.75,
      "unavail_since": 1792192829
     },
     "pokemon-celebrations-prime-collection": {
@@ -31982,7 +31982,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 46,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33034,8 +33034,9 @@
     "funko-pop-one-piece-luffy-gear-two-exclusive-1269-copy": {
      "title": "(Light Box Damage) Funko Pop! One Piece Luffy Gear Two Exclusive #1269",
      "game": "One Piece",
-     "available": true,
-     "price": 14.95
+     "available": false,
+     "price": 14.95,
+     "unavail_since": 1796249431
     },
     "funko-pop-one-piece-monkey-d-luffy-wanted-poster-fall-convention-exclusive-1459-copy": {
      "title": "(Light Box Damage) Funko Pop! One Piece Monkey D. Luffy Wanted Poster Fall Convention Exclusive #1459",
