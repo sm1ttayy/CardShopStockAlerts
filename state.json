@@ -1914,8 +1914,8 @@
    },
    "baselined": true,
    "check_cursor": 11,
-   "error_streak": 1,
-   "last_error": "Gamers Guild AZ: product 'magic-the-gathering-ravnica-remastered-draft-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "error_streak": 0,
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -3172,9 +3172,10 @@
     "scarlet-violet-paradox-rift-booster-box-display": {
      "title": "Scarlet & Violet: Paradox Rift - Booster Box Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 280.0,
-     "last_restock_alert": 1795206532
+     "last_restock_alert": 1795206532,
+     "unavail_since": 1796229705
     },
     "zendikar-rising-collector-booster-display": {
      "title": "Zendikar Rising Collector Booster Display",
@@ -4545,8 +4546,9 @@
     "one-piece-starter-deck-33-blue-kuzan-st-33": {
      "title": "One Piece: Starter Deck 33 - BLUE Kuzan [ST-33]",
      "game": "One Piece",
-     "available": true,
-     "price": 18.0
+     "available": false,
+     "price": 18.0,
+     "unavail_since": 1796229704
     },
     "one-piece-starter-deck-31-red-monkey-d-luffy-st-31": {
      "title": "One Piece: Starter Deck 31 - RED Monkey.D.Luffy [ST-31]",
@@ -4694,9 +4696,10 @@
     "30th-celebration-elite-trainer-box": {
      "title": "Pok\u00e9mon: 30th Celebration - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 110.0,
-     "last_restock_alert": 1793850132
+     "last_restock_alert": 1793850132,
+     "unavail_since": 1796229706
     },
     "30th-celebration-poster-collection": {
      "title": "Pok\u00e9mon: 30th Celebration Poster Collection",
@@ -5024,10 +5027,16 @@
      "game": "Pokemon",
      "available": true,
      "price": 169.0
+    },
+    "scarlet-violet-twilight-masquerade-booster-bundle": {
+     "title": "Scarlet & Violet: Twilight Masquerade - Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 82.0
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5112,7 +5121,7 @@
      "title": "Pokemon TCG: Mega Evolution - Chaos Rising Booster Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 185.0
+     "price": 184.0
     },
     "pokemon-tcg-gem-volume-5-booster-box-chinese": {
      "title": "Pokemon TCG: Gem Volume 5 Booster Box (Chinese)",
@@ -5172,7 +5181,7 @@
      "title": "Pokemon: Scarlet and Violet - Prismatic Evolutions Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 115.0,
+     "price": 160.0,
      "last_restock_alert": 1789450032
     },
     "pokemon-scarlet-amp-violet-151-elite-trainer-box-pre-order": {
@@ -5892,7 +5901,7 @@
      "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 170.0
+     "price": 176.0
     },
     "magic-the-gathering-avatar-the-last-airbender-jumpstart-booster-box": {
      "title": "Magic the Gathering: Avatar: The Last Airbender Jumpstart Booster Box (SALE)",
@@ -6466,10 +6475,10 @@
      "price": 421.0
     },
     "pokemon-tcg-scarlet-and-violet-destined-rivals-elite-trainer-box-pre-order": {
-     "title": "Pokemon TCG: Scarlet and Violet - Destined Rivals Elite Trainer Box (SALE)",
+     "title": "Pokemon TCG: Scarlet and Violet - Destined Rivals Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 110.0
+     "price": 105.0
     },
     "riftbound-league-of-legends-tcg-vendetta-showdown-decks-zed-vs-shen": {
      "title": "Riftbound League of Legends TCG: Vendetta Showdown Decks - Zed vs Shen (SALE)",
@@ -6580,14 +6589,14 @@
      "title": "One Piece TCG: The Worlds Strongest Warriors Japanese Booster Box (OP-17) (SALE)",
      "game": "One Piece",
      "available": true,
-     "price": 85.0,
+     "price": 79.0,
      "last_restock_alert": 1788909954
     },
     "pokemon-scarlet-and-violet-journey-together-booster-box": {
      "title": "Pokemon Scarlet and Violet: Journey Together Booster Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 215.0
+     "price": 275.0
     },
     "pkm_incandarcana_jpn_booster": {
      "title": "Pokemon TCG: Sword and Shield - Incandescent Arcana Booster Box (Japanese)",
@@ -6687,10 +6696,10 @@
      "price": 325.0
     },
     "pokemon-tcg-30th-celebration-elite-trainer-box": {
-     "title": "Pokemon TCG: 30th Celebration Elite Trainer Box (SALE)",
+     "title": "Pokemon TCG: 30th Celebration Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 115.0
+     "price": 121.0
     },
     "pokemon-tcg-30th-celebration-greninja-ex-box": {
      "title": "Pokemon TCG: 30th Celebration Greninja EX Box (SALE)",
@@ -6902,7 +6911,7 @@
      "title": "Pokemon TCG: 30th Celebration Booster Bundle Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 55.0
+     "price": 74.0
     },
     "pokemon-trading-card-game-pikachu-amp-zekrom-gx-premium-collection": {
      "title": "Pokemon TCG: Pikachu and Zekrom GX Premium Collection",
@@ -7102,10 +7111,10 @@
      "price": 40.0
     },
     "one-piece-tcg-heroines-edition-vol-2-extra-booster-box-eb-05": {
-     "title": "One Piece TCG: Heroines Edition Vol.2 Extra Booster Box (EB-05) (SALE)",
+     "title": "One Piece TCG: Heroines Edition Vol.2 Extra Booster Box (EB-05)",
      "game": "One Piece",
      "available": true,
-     "price": 250.0
+     "price": 236.0
     },
     "one-piece-tcg-mini-case-volume-3-shanks-dark-green": {
      "title": "One Piece TCG: Mini Case Volume 3 (Shanks) (Dark Green)",
@@ -7132,10 +7141,10 @@
      "price": 365.0
     },
     "pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box-pre-order": {
-     "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box (SALE)",
+     "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 100.0
+     "price": 89.0
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection-box-sale": {
      "title": "Pokemon TCG: 30th Celebration Ditto Premium Collection Box (SALE)",
@@ -7147,13 +7156,13 @@
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Night) (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 330.0
+     "price": 392.0
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-box-day-sale": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Day) (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 315.0
+     "price": 365.0
     },
     "pokemon-tcg-vmax-dragons-premium-collection-box": {
      "title": "Pokemon TCG: VMAX Dragons Premium Collection Box",
@@ -7222,7 +7231,7 @@
      "price": 61.0
     },
     "one-piece-tcg-the-dominance-of-god-booster-box-op18": {
-     "title": "One Piece TCG: The Dominance of God Booster Box (OP18) (SALE)",
+     "title": "One Piece TCG: The Dominance of God Booster Box (OP18)",
      "game": "One Piece",
      "available": true,
      "price": 200.0
@@ -7256,6 +7265,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 18.0
+    },
+    "pokemon-tcg-mega-evolution-delta-reign-build-and-battle-box": {
+     "title": "Pokemon TCG: Mega Evolution - Delta Reign Build and Battle Box (SALE)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 48.0
     }
    },
    "baselined": true,
@@ -9747,12 +9762,36 @@
      "game": "One Piece",
      "available": true,
      "price": 99.75
+    },
+    "one-piece-special-don-set-vol-1": {
+     "title": "One Piece Special DON!! Set Vol. 1",
+     "game": "One Piece",
+     "available": true,
+     "price": 69.75
+    },
+    "one-piece-special-don-set-vol-3": {
+     "title": "One Piece Special DON!! Set Vol. 3",
+     "game": "One Piece",
+     "available": true,
+     "price": 39.75
+    },
+    "2020-pok-mon-champion-s-path-elite-trainer-box": {
+     "title": "Pokemon Champion's Path Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 229.75
+    },
+    "pokemon-mega-evolution-phantasmal-flames-elite-trainer-box": {
+     "title": "Pokemon Mega Evolution: Phantasmal Flames Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 139.75
     }
    },
    "baselined": true,
    "check_cursor": 3,
-   "error_streak": 1,
-   "last_error": "The Awesome Card Shop: product 'magic-the-gathering-reality-fracture-play-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "error_streak": 0,
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -10322,9 +10361,10 @@
     "pokemon-mega-evolution-perfect-order-booster-box": {
      "title": "Pokemon Mega Evolution - Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 169.99,
-     "last_restock_alert": 1784149252
+     "last_restock_alert": 1784149252,
+     "unavail_since": 1796229706
     },
     "pokemon-tcg-fusion-strike-booster-box": {
      "title": "Pokemon TCG: Fusion Strike Booster Box",
@@ -10725,8 +10765,9 @@
     "pokemon-mega-evolution-pitch-black-elite-trainer-box": {
      "title": "Pokemon Mega Evolution - Pitch Black Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 74.99
+     "available": false,
+     "price": 74.99,
+     "unavail_since": 1796229706
     },
     "pokemon-mega-evolution-pitch-black-booster-bundle": {
      "title": "Pokemon Mega Evolution - Pitch Black Booster Bundle",
@@ -12994,8 +13035,8 @@
    },
    "baselined": true,
    "check_cursor": 0,
-   "error_streak": 1,
-   "last_error": "Gamers Gauntlet: product 'paldea-evolved-pokemon-center-elite-trainer-box-pokemon' failed: HTTP Error 429: Too Many Requests"
+   "error_streak": 0,
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -15918,7 +15959,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 67,
    "error_streak": 0,
    "last_error": ""
   },
