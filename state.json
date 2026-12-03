@@ -1915,7 +1915,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Guild AZ: product 'magic-the-gathering-ravnica-remastered-draft-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -4606,10 +4606,9 @@
     "pre-order-march-of-the-machine-jumpstart-booster-display": {
      "title": "Magic: The Gathering March of the Machine Jumpstart Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 139.0,
-     "last_restock_alert": 1793031112,
-     "unavail_since": 1795975118
+     "last_restock_alert": 1796298263
     },
     "dominaria-united-jumpstart-booster-box-display": {
      "title": "Dominaria United Jumpstart Booster Box Display",
@@ -5036,9 +5035,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 26,
+   "check_cursor": 13,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Stomping Grounds TCG: product 'core-set-2021-bundle' failed: HTTP Error 429: Too Many Requests"
   },
   "https://skyboxct.com": {
    "products": {
@@ -7276,7 +7275,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Skybox CT: product 'one-piece-tcg-double-pack-volume-12-set' failed: HTTP Error 429: Too Many Requests"
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -9791,7 +9790,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "The Awesome Card Shop: product 'magic-the-gathering-marvel-super-heroes-play-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11666,7 +11665,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13036,7 +13035,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Gauntlet: product 'paldea-evolved-pokemon-center-elite-trainer-box-pokemon' failed: HTTP Error 429: Too Many Requests"
   },
   "https://safari-zone.com": {
    "products": {
@@ -13842,7 +13841,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Safari Zone: sweep page 1 failed: HTTP Error 429: Too Many Requests"
   },
   "https://zulusgames.com": {
    "products": {
@@ -15959,9 +15958,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 67,
+   "check_cursor": 107,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Zulu's Games: product 'riftbound-tcg-league-of-legends-arcane-box-set' failed: HTTP Error 429: Too Many Requests"
   },
   "https://moonshotgamestore.com": {
    "products": {
