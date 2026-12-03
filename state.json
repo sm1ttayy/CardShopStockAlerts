@@ -23803,7 +23803,7 @@
      "title": "Pok\u00e9mon Unified Minds Booster Box",
      "game": "Pokemon",
      "available": false,
-     "price": 4650.0,
+     "price": 5000.0,
      "unavail_since": 1794974409
     },
     "riftbound-league-of-legends-proving-grounds-box-set-2nd-edition-pre-order": {
@@ -24807,7 +24807,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33131,9 +33131,10 @@
     "pokemon-tcg-30th-celebration-booster-bundle-6-booster-packs-pre-order": {
      "title": "Pokemon TCG 30th Celebration Booster Bundle (6 Booster Packs) (Wave 2 Late November)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 58.95,
-     "last_restock_alert": 1794721848
+     "last_restock_alert": 1794721848,
+     "unavail_since": 1796338826
     },
     "pokemon-tcg-30th-celebration-poster-collection-pre-order": {
      "title": "Pokemon TCG 30th Celebration Poster Collection",
