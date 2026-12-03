@@ -16714,9 +16714,9 @@
     "pokemon-tcg-scarlet-violet-prismatic-evolutions-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet\u2014Prismatic Evolutions Elite Trainer Box (ETB)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 190.0,
-     "unavail_since": 1784083341
+     "last_restock_alert": 1796331608
     },
     "pokemon-tcg-mega-evolution-phantasmal-flames-pokemon-center-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: Mega Evolution-Phantasmal Flames Elite Trainer Box",
@@ -24808,7 +24808,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
