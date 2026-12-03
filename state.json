@@ -17343,10 +17343,9 @@
     "pokemon-30th-celebration-poster-collection-me-30th-celebration-30c": {
      "title": "Pok\u00e9mon 30th Celebration Poster Collection | ME 30C",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 34.99,
-     "last_restock_alert": 1792527314,
-     "unavail_since": 1792861233
+     "last_restock_alert": 1796332816
     },
     "megahouse-portrait-of-pirates-one-piece-sabo-fire-fist-inheritance-limited-edition-figure": {
      "title": "Megahouse: Portrait of Pirates One Piece - Sabo (Fire Fist Inheritance) Limited Edition Figure",
@@ -24808,7 +24807,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33678,7 +33677,8 @@
      "game": "One Piece",
      "available": false,
      "price": 269.99,
-     "unavail_since": 1796330731
+     "unavail_since": 1796330731,
+     "delisted": true
     },
     "megahouse-one-piece-portrait-of-pirates-osoba-mask-statue-utcmh71626": {
      "title": "Megahouse One Piece Portrait of Pirates OSoba Mask Statue UTCMH71626",
