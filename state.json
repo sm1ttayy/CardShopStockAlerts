@@ -24907,7 +24907,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29462,9 +29462,8 @@
     "pokemon-s-s-lost-origin-booster-box": {
      "title": "Lost Origin Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 749.99,
-     "unavail_since": 1793236522
+     "available": true,
+     "price": 749.99
     },
     "mtg-lord-of-the-rings-collector-booster-box": {
      "title": "The Lord of the Rings: Tales of Middle-earth Collector Booster Box",
