@@ -24844,10 +24844,9 @@
     "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-pre-order": {
      "title": "Riftbound - League of Legends TCG - Gift of The Rift Bundle",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 169.95,
-     "last_restock_alert": 1796417113,
-     "unavail_since": 1796417114
+     "last_restock_alert": 1796417113
     },
     "one-piece-card-game-super-pre-release-starter-deck-st01-straw-hat-crew": {
      "title": "One Piece Card Game - Super Pre-Release Starter Deck - ST01 - Straw Hat Crew",
@@ -24907,7 +24906,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
