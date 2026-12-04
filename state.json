@@ -24895,7 +24895,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 2,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32076,8 +32076,9 @@
     "evolving-skies-pokemon-center-elite-trainer-box-espeon-sylveon-vaporeon-glaceon": {
      "title": "Evolving Skies Pokemon Center Elite Trainer Box [Espeon, Sylveon, Vaporeon, Glaceon]",
      "game": "Pokemon",
-     "available": true,
-     "price": 1183.75
+     "available": false,
+     "price": 1183.75,
+     "unavail_since": 1796418330
     },
     "30th-celebration-mini-tin-mew": {
      "title": "30th Celebration Mini Tin [Mew]",
