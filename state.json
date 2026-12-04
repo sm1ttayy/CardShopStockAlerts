@@ -19024,9 +19024,9 @@
     "pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
-     "available": false,
-     "price": 84.95,
-     "unavail_since": 1794864012
+     "available": true,
+     "price": 79.95,
+     "last_restock_alert": 1796342410
     },
     "star-trek-scene-box-set-of-2-preorder": {
      "title": "Star Trek Scene Box Set of 2",
@@ -23309,9 +23309,10 @@
     "mtg-universes-beyond-the-hobbit-play-booster-box-pre-order": {
      "title": "MTG - Universes Beyond: The Hobbit Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 239.95,
-     "last_restock_alert": 1787871631
+     "last_restock_alert": 1787871631,
+     "unavail_since": 1796342414
     },
     "one-piece-trading-card-game-3d2y-starter-deck-pre-order": {
      "title": "One Piece Trading Card Game 3D2Y Starter Deck",
@@ -24806,7 +24807,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 1,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33521,8 +33522,9 @@
     "magic-the-gathering-ccg-universes-beyond-star-trek-commander-deck-d": {
      "title": "Magic the Gathering CCG Universes Beyond Star Trek We are the Borg Commander Deck",
      "game": "MTG",
-     "available": true,
-     "price": 64.99
+     "available": false,
+     "price": 64.99,
+     "unavail_since": 1796342441
     },
     "magic-the-gathering-universes-beyond-marvel-super-heroes-avengers-assemble-commander-deck": {
      "title": "Magic The Gathering Universes Beyond Marvel Super Heroes Avengers Assemble Commander Deck",
