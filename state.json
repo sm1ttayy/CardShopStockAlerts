@@ -1915,7 +1915,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'magic-the-gathering-ravnica-remastered-draft-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -5036,9 +5036,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 48,
+   "check_cursor": 2,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'time-spiral-remastered-draft-booster-box-display' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -7277,7 +7277,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'one-piece-tcg-double-pack-volume-12-set' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -9819,12 +9819,36 @@
      "game": "Pokemon",
      "available": true,
      "price": 89.75
+    },
+    "2023-one-piece-gift-collection-box": {
+     "title": "2023 One Piece Gift Collection Box",
+     "game": "One Piece",
+     "available": true,
+     "price": 399.75
+    },
+    "one-piece-trading-card-game-learn-together-luffy-zoro-nami-starter-deck-set-lt-01": {
+     "title": "One Piece Trading Card Game Learn Together Luffy, Zoro & Nami Starter Deck Set LT-01",
+     "game": "One Piece",
+     "available": true,
+     "price": 64.75
+    },
+    "one-piece-illustration-box-vol-5": {
+     "title": "One Piece Illustration Box Vol. 5",
+     "game": "One Piece",
+     "available": true,
+     "price": 99.75
+    },
+    "one-piece-illustration-box-vol-6": {
+     "title": "One Piece Illustration Box Vol. 6",
+     "game": "One Piece",
+     "available": true,
+     "price": 94.75
     }
    },
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'magic-the-gathering-reality-fracture-play-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11699,7 +11723,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13075,7 +13099,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'paldea-evolved-pokemon-center-elite-trainer-box-pokemon' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -13881,7 +13905,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: sweep page 1 failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -15998,9 +16022,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 16,
+   "check_cursor": 56,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'magic-the-gathering-marvel-super-heroes-play-booster-display' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
