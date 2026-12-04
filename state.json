@@ -24895,7 +24895,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 36,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28350,8 +28350,9 @@
     "black-bolt-elite-trainer-box": {
      "title": "Black Bolt Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 159.99
+     "available": false,
+     "price": 159.99,
+     "unavail_since": 1796418914
     }
    },
    "baselined": true,
