@@ -16278,9 +16278,10 @@
     "hob-play-booster-box-moonshot-rips": {
      "title": "The Hobbit Play Booster Box - Moonshot Rips",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 139.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1796422812
     },
     "chaos-rising-box-moonshot-rips-copy": {
      "title": "Chaos Rising Box - Moonshot Rips",
@@ -19031,10 +19032,9 @@
     "one-piece-heroines-edition-vol-2-booster-box": {
      "title": "One Piece Heroines Edition Vol. 2 Booster Box",
      "game": "One Piece",
-     "available": false,
-     "price": 249.95,
-     "last_restock_alert": 1793665205,
-     "unavail_since": 1793758509
+     "available": true,
+     "price": 174.95,
+     "last_restock_alert": 1796422822
     },
     "pokemon-mega-battle-deck-mega-gengar-ex": {
      "title": "Pokemon Mega Battle Deck: Mega Gengar ex",
@@ -24907,7 +24907,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 3,
    "error_streak": 0,
    "last_error": ""
   },
