@@ -1634,9 +1634,10 @@
     "pokemon-tcg-journey-together-booster-display-standard": {
      "title": "Pokemon TCG: Journey Together Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 203.42,
-     "last_restock_alert": 1795923491
+     "last_restock_alert": 1795923491,
+     "unavail_since": 1796377641
     },
     "time-spiral-remastered-draft-booster-box-preorder": {
      "title": "Magic: the Gathering: Time Spiral Remastered - Draft Booster Box",
@@ -1930,7 +1931,7 @@
      "title": "One Piece The Time of Battle Booster Box [OP-16]",
      "game": "One Piece",
      "available": true,
-     "price": 200.0,
+     "price": 190.0,
      "last_restock_alert": 1787097043
     },
     "one-piece-the-azure-seas-seven-booster-box-op-14": {
@@ -1945,7 +1946,7 @@
      "title": "One Piece Extra Booster: Heroines Edition Box [EB-03]",
      "game": "One Piece",
      "available": true,
-     "price": 275.0,
+     "price": 269.0,
      "last_restock_alert": 1788391878
     },
     "one-piece-legacy-of-the-master-booster-box-op12": {
@@ -1965,7 +1966,7 @@
      "title": "Pokemon - Mega Evolution: Ascended Heroes - Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 77.0,
+     "price": 74.0,
      "last_restock_alert": 1788014048
     },
     "sword-shield-evolving-skies-booster-box-display": {
@@ -2564,7 +2565,7 @@
      "title": "Mega Evolution: Chaos Rising - Booster Box Display",
      "game": "Pokemon",
      "available": true,
-     "price": 175.0
+     "price": 170.0
     },
     "mega-evolution-perfect-order-booster-box": {
      "title": "Mega Evolution: Perfect Order - Booster Box",
@@ -4117,7 +4118,7 @@
      "title": "Mega Evolution Elite Trainer Box [Lucario]",
      "game": "Pokemon",
      "available": true,
-     "price": 120.0,
+     "price": 130.0,
      "last_restock_alert": 1790259348
     },
     "mega-evolution-perfect-order-elite-trainer-box": {
@@ -4190,7 +4191,7 @@
      "title": "Mega Evolution: Chaos Rising - Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 39.0
+     "price": 37.0
     },
     "white-flare-booster-bundle": {
      "title": "White Flare Booster Bundle",
@@ -4529,7 +4530,7 @@
      "title": "One Piece - Tin Pack Set Vol. 2 [Set Of 3] [TS02]",
      "game": "One Piece",
      "available": true,
-     "price": 150.0
+     "price": 145.0
     },
     "starter-deck-ex-30-luffy-ace-st-30-one-piece": {
      "title": "One Piece: Starter Deck EX 30 - Luffy & Ace [ST-30]",
@@ -4588,7 +4589,7 @@
      "title": "One Piece: Starter Deck 36 - YELLOW Eustace \"Captain\" Kid [ST-36]",
      "game": "One Piece",
      "available": true,
-     "price": 15.0
+     "price": 14.0
     },
     "starter-deck-17-blue-donquixote-doflamingo-display-st-17": {
      "title": "Starter Deck 17: BLUE Donquixote Doflamingo Display [ST-17]",
@@ -4931,13 +4932,13 @@
      "title": "Mega Evolution: Delta Reign - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 80.0
+     "price": 75.0
     },
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon: 30th Celebration - Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 60.0
+     "price": 62.0
     },
     "preorder-pokemon-30th-celebration-ultra-premium-collection-night": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Night]",
@@ -5036,7 +5037,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 11,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5181,7 +5182,7 @@
      "title": "Pokemon: Scarlet and Violet - Prismatic Evolutions Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 115.0,
+     "price": 120.0,
      "last_restock_alert": 1789450032
     },
     "pokemon-scarlet-amp-violet-151-elite-trainer-box-pre-order": {
@@ -6475,7 +6476,7 @@
      "price": 421.0
     },
     "pokemon-tcg-scarlet-and-violet-destined-rivals-elite-trainer-box-pre-order": {
-     "title": "Pokemon TCG: Scarlet and Violet - Destined Rivals Elite Trainer Box",
+     "title": "Pokemon TCG: Scarlet and Violet - Destined Rivals Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
      "price": 110.0
@@ -6697,10 +6698,10 @@
      "price": 325.0
     },
     "pokemon-tcg-30th-celebration-elite-trainer-box": {
-     "title": "Pokemon TCG: 30th Celebration Elite Trainer Box",
+     "title": "Pokemon TCG: 30th Celebration Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 115.0
+     "price": 120.0
     },
     "pokemon-tcg-30th-celebration-greninja-ex-box": {
      "title": "Pokemon TCG: 30th Celebration Greninja EX Box (SALE)",
@@ -6912,7 +6913,7 @@
      "title": "Pokemon TCG: 30th Celebration Booster Bundle Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 55.0
+     "price": 65.0
     },
     "pokemon-trading-card-game-pikachu-amp-zekrom-gx-premium-collection": {
      "title": "Pokemon TCG: Pikachu and Zekrom GX Premium Collection",
@@ -7103,7 +7104,7 @@
      "title": "One Piece TCG: Mini Case Volume 3 (Hancock) (Purple)",
      "game": "One Piece",
      "available": true,
-     "price": 30.0
+     "price": 29.0
     },
     "one-piece-tcg-mini-case-volume-3-monkey-d-luffy-yellow": {
      "title": "One Piece TCG: Mini Case Volume 3 (Monkey.D.Luffy) (Yellow)",
@@ -7112,7 +7113,7 @@
      "price": 40.0
     },
     "one-piece-tcg-heroines-edition-vol-2-extra-booster-box-eb-05": {
-     "title": "One Piece TCG: Heroines Edition Vol.2 Extra Booster Box (EB-05)",
+     "title": "One Piece TCG: Heroines Edition Vol.2 Extra Booster Box (EB-05) (SALE)",
      "game": "One Piece",
      "available": true,
      "price": 250.0
@@ -7157,13 +7158,13 @@
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Night) (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 330.0
+     "price": 300.0
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-box-day-sale": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Day) (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 315.0
+     "price": 300.0
     },
     "pokemon-tcg-vmax-dragons-premium-collection-box": {
      "title": "Pokemon TCG: VMAX Dragons Premium Collection Box",
@@ -7546,9 +7547,9 @@
     "pokemon-mega-evolution-ascended-heroes-6-pack-booster-bundle": {
      "title": "Pokemon Mega Evolution Ascended Heroes Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 89.75,
-     "unavail_since": 1784670147
+     "available": true,
+     "price": 74.75,
+     "last_restock_alert": 1796377640
     },
     "pokemon-stellar-crown-booster-bundle": {
      "title": "Pok\u00e9mon Stellar Crown Booster Bundle",
@@ -7592,7 +7593,7 @@
      "title": "Pokemon Mega Evolution Phantasmal Flames Booster Bundle Box",
      "game": "Pokemon",
      "available": true,
-     "price": 84.75,
+     "price": 79.75,
      "last_restock_alert": 1784583324
     },
     "pokemon-mega-evolution-6-pack-booster-bundle": {
@@ -8432,7 +8433,7 @@
      "title": "Pokemon Sword & Shield Rebel Clash Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 579.75
+     "price": 539.75
     },
     "pok-mon-sword-shield-booster-box": {
      "title": "Pokemon Sword & Shield Booster Box",
@@ -9787,6 +9788,38 @@
      "game": "Pokemon",
      "available": true,
      "price": 139.75
+    },
+    "one-piece-illustration-box-vol-11": {
+     "title": "One Piece Illustration Box Vol. 10",
+     "game": "One Piece",
+     "available": false,
+     "price": 49.75,
+     "unavail_since": 1796377638
+    },
+    "one-piece-illustration-box-vol-10": {
+     "title": "One Piece Illustration Box Vol. 9",
+     "game": "One Piece",
+     "available": false,
+     "price": 49.75,
+     "unavail_since": 1796377638
+    },
+    "pokemon-mega-evolution-perfect-order-booster-6-box-case": {
+     "title": "Pokemon Mega Evolution Perfect Order Booster 6-Box Case",
+     "game": "Pokemon",
+     "available": true,
+     "price": 1379.75
+    },
+    "pokemon-mega-evolution-perfect-order-elite-trainer-10-box-case": {
+     "title": "Pokemon Mega Evolution Perfect Order Elite Trainer 10-Box Case",
+     "game": "Pokemon",
+     "available": true,
+     "price": 749.75
+    },
+    "pokemon-trick-or-trade-booster-bundle": {
+     "title": "Pok\u00e9mon Trick or Trade Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 89.75
     }
    },
    "baselined": true,
@@ -9937,8 +9970,9 @@
     "pokemon-mega-evolution-chaos-rising-booster-bundle": {
      "title": "Pokemon Mega Evolution - Chaos Rising Booster Bundle",
      "game": "Pokemon",
-     "available": true,
-     "price": 39.99
+     "available": false,
+     "price": 39.99,
+     "unavail_since": 1796377641
     },
     "pokemon-scarlet-violet-destined-rivals-booster-bundle": {
      "title": "Pokemon Scarlet & Violet - Destined Rivals Booster Bundle",
@@ -10362,10 +10396,9 @@
     "pokemon-mega-evolution-perfect-order-booster-box": {
      "title": "Pokemon Mega Evolution - Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 169.99,
-     "last_restock_alert": 1784149252,
-     "unavail_since": 1796229706
+     "last_restock_alert": 1796377640
     },
     "pokemon-tcg-fusion-strike-booster-box": {
      "title": "Pokemon TCG: Fusion Strike Booster Box",
@@ -11408,7 +11441,7 @@
      "title": "Pokemon 30th Celebration - Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 69.99,
+     "price": 64.99,
      "last_restock_alert": 1792440880
     },
     "prismatic-evolutions-pokemon-center-elite-trainer-box-exclusive-sv-prismatic-evolutions-pre": {
@@ -12540,9 +12573,9 @@
     "phantasmal-flames-booster-bundle-pokemon": {
      "title": "Phantasmal Flames Booster Bundle [Pokemon]",
      "game": "Pokemon",
-     "available": false,
-     "price": 50.0,
-     "unavail_since": 1787332432
+     "available": true,
+     "price": 80.0,
+     "last_restock_alert": 1796377641
     },
     "one-piece-luffys-bento-panic-board-game": {
      "title": "One Piece Luffy's Bento Panic Board Game",
@@ -13032,6 +13065,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 300.0
+    },
+    "shrouded-fables-booster-bundle-pokemon": {
+     "title": "Shrouded Fable Booster Bundle [Pok\u00e9mon]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 60.0
     }
    },
    "baselined": true,
@@ -15960,7 +15999,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 86,
    "error_streak": 0,
    "last_error": ""
   },
