@@ -16552,9 +16552,9 @@
     "reality-fracture-secret-lair-bundle-moonshot-rips": {
      "title": "Reality Fracture Secret Lair Bundle - Moonshot Rips (OPENED LIVE ON STREAM)",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 108.99,
-     "unavail_since": 1796330718
+     "last_restock_alert": 1796424020
     },
     "merry-moonshot-magic-kit-bundler-moonshot-rips": {
      "title": "(Better) Merry Moonshot Magic Kit Bundler - Moonshot Rips",
@@ -24906,7 +24906,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32127,6 +32127,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 23.99
+    },
+    "gift-of-the-rift-bundle": {
+     "title": "Gift of the Rift Bundle",
+     "game": "Riftbound",
+     "available": true,
+     "price": 123.75
     }
    },
    "baselined": true,
