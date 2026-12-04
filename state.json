@@ -17610,8 +17610,9 @@
     "pokemon-tcg-30th-celebration-greninja-ex-box-me-30th-celebration-30c": {
      "title": "Pok\u00e9mon TCG 30th Celebration Greninja ex Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 39.99
+     "available": false,
+     "price": 39.99,
+     "unavail_since": 1796416811
     }
    },
    "baselined": true,
@@ -24892,7 +24893,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 35,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
