@@ -18990,18 +18990,16 @@
     "pokemon-30th-celebration-battle-deck-espeon-ex": {
      "title": "Pokemon 30th Celebration Battle Deck - Espeon ex",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 24.95,
-     "last_restock_alert": 1793310029,
-     "unavail_since": 1793565614
+     "last_restock_alert": 1796428508
     },
     "pokemon-30th-celebration-battle-deck-umbreon-ex": {
      "title": "Pokemon 30th Celebration Battle Deck - Umbreon ex",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 29.95,
-     "last_restock_alert": 1793310027,
-     "unavail_since": 1794538209
+     "last_restock_alert": 1796428508
     },
     "pokemon-mega-battle-deck-mega-gengar-ex-mega-diancie-ex-set-of-2": {
      "title": "Pokemon Mega Battle Deck: Mega Gengar ex/Mega Diancie ex (Set of 2)",
@@ -24913,7 +24911,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 3,
+   "check_cursor": 43,
    "error_streak": 0,
    "last_error": ""
   },
