@@ -19192,6 +19192,12 @@
      "game": "One Piece",
      "available": true,
      "price": 19.95
+    },
+    "riftbound-gift-of-the-rift-bundle": {
+     "title": "Riftbound Gift of the Rift Bundle",
+     "game": "Riftbound",
+     "available": true,
+     "price": 109.95
     }
    },
    "baselined": true,
@@ -24901,7 +24907,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
