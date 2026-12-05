@@ -24983,7 +24983,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31418,10 +31418,9 @@
     "30th-celebration-booster-bundle": {
      "title": "30th Celebration Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 63.99,
-     "last_restock_alert": 1796073325,
-     "unavail_since": 1796178032
+     "last_restock_alert": 1796500901
     },
     "the-hobbit-gift-bundle": {
      "title": "The Hobbit Gift Bundle",
