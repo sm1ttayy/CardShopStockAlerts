@@ -24983,7 +24983,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 7,
+   "check_cursor": 4,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31286,8 +31286,9 @@
     "30th-celebration-sylveon-ex-box": {
      "title": "30th Celebration Sylveon ex Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 48.75
+     "available": false,
+     "price": 48.75,
+     "unavail_since": 1796502033
     },
     "30th-celebration-ultra-premium-collection-night": {
      "title": "30th Celebration Ultra-Premium Collection [Night]",
