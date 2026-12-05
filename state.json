@@ -22584,10 +22584,9 @@
     "mtg-magic-the-gathering-foundations-commander-deck-bundle-pre-order": {
      "title": "MTG Magic: The Gathering Foundations Commander Deck Bundle",
      "game": "MTG",
-     "available": false,
-     "price": 188.96,
-     "last_restock_alert": 1790973633,
-     "unavail_since": 1790976914
+     "available": true,
+     "price": 209.95,
+     "last_restock_alert": 1796443213
     },
     "magic-the-gathering-lorwyn-eclipsed-commander-deck-bundle-set-of-2-pre-order": {
      "title": "Magic The Gathering - Lorwyn Eclipsed - Commander Deck Bundle Set Of 2",
@@ -24955,10 +24954,16 @@
      "game": "One Piece",
      "available": true,
      "price": 59.95
+    },
+    "one-piece-illustration-box-12-pre-order": {
+     "title": "One Piece Illustration Box 12 (Pre Order)",
+     "game": "One Piece",
+     "available": true,
+     "price": 59.95
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 4,
    "error_streak": 0,
    "last_error": ""
   },
