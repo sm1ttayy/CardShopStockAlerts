@@ -24911,7 +24911,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34265,9 +34265,10 @@
     "pokemon-tcg-30th-celebration-elite-trainer-box-10ct": {
      "title": "Pokemon TCG 30Th Celebration Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 119.99,
-     "last_restock_alert": 1796160336
+     "last_restock_alert": 1796160336,
+     "unavail_since": 1796432132
     },
     "pokemon-tcg-scarlet-violet-prismatic-evolution-elite-trainer-box": {
      "title": "Pokemon TCG Scarlet & Violet Prismatic Evolution Elite Trainer Box",
