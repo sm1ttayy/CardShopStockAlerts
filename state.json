@@ -24983,7 +24983,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 5,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34051,9 +34051,10 @@
     "magic-the-gathering-ccg-universes-beyond-final-fantasy-commander-deck-limit-break-mtg-finalfantasy-cdc-a": {
      "title": "Magic the Gathering CCG Universes Beyond Final Fantasy Commander Deck Limit Break MTG-FinalFantasy-CDC-A",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 41.99,
-     "last_restock_alert": 1791922551
+     "last_restock_alert": 1791922551,
+     "unavail_since": 1796506241
     },
     "one-piece-tcg-title-tba-booster-op-16-24ct-op-16-bb": {
      "title": "One Piece TCG The Time of Battle Booster Box (OP-16) (24CT) OP-16-BB",
