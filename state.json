@@ -24971,7 +24971,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31202,9 +31202,10 @@
     "30th-celebration-elite-trainer-box": {
      "title": "30th Celebration Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 119.75,
-     "last_restock_alert": 1790438436
+     "last_restock_alert": 1790438436,
+     "unavail_since": 1796486729
     },
     "30th-celebration-poster-collection-wave-2": {
      "title": "30th Celebration Poster Collection - Wave 2",
