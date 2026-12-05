@@ -24983,7 +24983,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 34,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32209,8 +32209,9 @@
     "extra-booster-one-piece-heroines-edition-vol-2-booster-box": {
      "title": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
      "game": "One Piece",
-     "available": true,
-     "price": 179.25
+     "available": false,
+     "price": 179.25,
+     "unavail_since": 1796499324
     }
    },
    "baselined": true,
@@ -33993,7 +33994,7 @@
      "title": "Magic The Gathering CCG Universes Beyond Final Fantasy Commander Deck Carton 4 MTG-FinalFantasy-CDC",
      "game": "MTG",
      "available": true,
-     "price": 189.99
+     "price": 161.99
     },
     "magic-the-gathering-ccg-universes-beyond-marvel-spider-man-play-booster-display-30-mtg-marvel-pb": {
      "title": "Magic the Gathering CCG Universes Beyond Marvel Spider Man Play Booster Display (30) MTG-MARVEL-PB",
