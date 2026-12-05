@@ -3973,10 +3973,9 @@
     "innistrad-midnight-hunt-set-booster-box-display": {
      "title": "Innistrad: Midnight Hunt Set Booster Box Display",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 170.0,
-     "last_restock_alert": 1793114743,
-     "unavail_since": 1796078570
+     "last_restock_alert": 1796494272
     },
     "innistrad-midnight-hunt-draft-booster-box-display": {
      "title": "Innistrad: Midnight Hunt Draft Booster Box Display",
@@ -5043,9 +5042,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 31,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Stomping Grounds TCG: product 'one-piece-the-azure-seas-seven-booster-box-op-14' failed: HTTP Error 429: Too Many Requests"
   },
   "https://skyboxct.com": {
    "products": {
@@ -7284,7 +7283,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Skybox CT: product 'one-piece-tcg-double-pack-volume-12-set' failed: HTTP Error 429: Too Many Requests"
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -9895,7 +9894,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "The Awesome Card Shop: product 'magic-the-gathering-marvels-spider-man-play-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11770,7 +11769,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -15258,9 +15257,9 @@
     "magic-the-gathering-reality-fracture-bundle": {
      "title": "Magic the Gathering: Reality Fracture: Bundle",
      "game": "MTG",
-     "available": false,
-     "price": 57.99,
-     "unavail_since": 1791381059
+     "available": true,
+     "price": 44.99,
+     "last_restock_alert": 1796494282
     },
     "magic-the-gathering-core-set-2013-bundle": {
      "title": "Magic the Gathering: Core Set 2013: Bundle",
@@ -15782,9 +15781,9 @@
     "magic-the-gathering-star-trek-bundle": {
      "title": "Magic the Gathering: Star Trek: Bundle",
      "game": "MTG",
-     "available": false,
-     "price": 69.99,
-     "unavail_since": 1795125910
+     "available": true,
+     "price": 39.99,
+     "last_restock_alert": 1796494283
     },
     "magic-the-gathering-core-set-2015-bundle": {
      "title": "Magic the Gathering: Core Set 2015: Bundle",
@@ -16069,9 +16068,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 25,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Zulu's Games: product 'one-piece-tcg-carrying-on-his-will-booster-display-op-13' failed: HTTP Error 429: Too Many Requests"
   },
   "https://moonshotgamestore.com": {
    "products": {
