@@ -24984,7 +24984,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -30012,9 +30012,10 @@
     "final-fantasy-gift-bundle": {
      "title": "Final Fantasy Gift Bundle",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 268.49,
-     "last_restock_alert": 1788206170
+     "last_restock_alert": 1788206170,
+     "unavail_since": 1796512530
     },
     "universes-beyond-final-fantasy-bundle": {
      "title": "Universes Beyond: FINAL FANTASY - Bundle",
