@@ -21272,9 +21272,10 @@
     "pokemon-30th-celebration-japanese-booster-box": {
      "title": "Pokemon - 30th Celebration - Japanese Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 199.95,
-     "last_restock_alert": 1793914217
+     "last_restock_alert": 1793914217,
+     "unavail_since": 1796509507
     },
     "one-piece-card-game-starter-deck-st18-monkey-d-luffy": {
      "title": "One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy",
@@ -24983,7 +24984,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 18,
+   "check_cursor": 15,
    "error_streak": 0,
    "last_error": ""
   },
