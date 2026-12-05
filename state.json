@@ -24904,9 +24904,9 @@
     "mtg-starter-commander-deck-set-of-5-decks": {
      "title": "MTG - Starter Commander Deck - Set of 5 Decks",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 187.95,
-     "unavail_since": 1795880113
+     "last_restock_alert": 1796485309
     },
     "pokemon-tcg-mega-set-6-delta-reign-booster-box-wave-2pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign Booster Box (wave 2)(Pre Order)",
@@ -24971,7 +24971,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
