@@ -1475,7 +1475,7 @@
      "title": "Pokemon TCG: Destined Rivals Booster Display",
      "game": "Pokemon",
      "available": false,
-     "price": 367.07,
+     "price": 376.43,
      "unavail_since": 1788545848
     },
     "pirates-on-vacation-one-piece-box-8-megahouse-ochatomo": {
@@ -4712,10 +4712,9 @@
     "30th-celebration-elite-trainer-box": {
      "title": "Pok\u00e9mon: 30th Celebration - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 115.0,
-     "last_restock_alert": 1793850132,
-     "unavail_since": 1796229706
+     "last_restock_alert": 1796597861
     },
     "30th-celebration-poster-collection": {
      "title": "Pok\u00e9mon: 30th Celebration Poster Collection",
@@ -4959,20 +4958,20 @@
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Night]",
      "game": "Pokemon",
      "available": true,
-     "price": 349.0,
+     "price": 320.0,
      "last_restock_alert": 1795923491
     },
     "preorder-pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pok\u00e9mon: 30th Celebration - Ditto Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 95.0
+     "price": 79.0
     },
     "pokemon-30th-celebration-ultra-premium-collection-day": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Day]",
      "game": "Pokemon",
      "available": true,
-     "price": 379.0
+     "price": 300.0
     },
     "pokemon-30th-celebration-mini-tin-display": {
      "title": "Pok\u00e9mon: 30th Celebration - Mini Tin Display",
@@ -5052,7 +5051,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7477,10 +7476,9 @@
     "pokemon-mega-evolution-perfect-order-booster-box": {
      "title": "Pokemon Mega Evolution Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 169.75,
-     "last_restock_alert": 1794627423,
-     "unavail_since": 1796579970
+     "last_restock_alert": 1796597861
     },
     "pok-mon-lost-origins-booster-box": {
      "title": "Pokemon Sword & Shield Lost Origins Booster Box",
@@ -9402,7 +9400,7 @@
      "title": "Pokemon 30th Celebration Poster Collection Box",
      "game": "Pokemon",
      "available": true,
-     "price": 49.75
+     "price": 39.75
     },
     "pokemon-30th-celebration-tech-sticker-12-collection-case": {
      "title": "Pokemon 30th Celebration Tech Sticker 12-Collection Case",
@@ -9420,7 +9418,7 @@
      "title": "Pokemon 30th Celebration Poster Collection 6-Box Case",
      "game": "Pokemon",
      "available": true,
-     "price": 299.75,
+     "price": 239.75,
      "last_restock_alert": 1794366542
     },
     "pokemon-mega-evolution-ascended-heroes-pokemon-center-elite-trainer-box": {
@@ -9568,7 +9566,7 @@
      "title": "Pokemon 30th Celebration Ultra Premium Collection Box",
      "game": "Pokemon",
      "available": true,
-     "price": 379.75
+     "price": 349.75
     },
     "pokemon-30th-celebration-ditto-premium-collection-box": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection Box",
@@ -9580,7 +9578,7 @@
      "title": "Pokemon 30th Celebration Ultra Premium Collection 4-Box Case",
      "game": "Pokemon",
      "available": true,
-     "price": 1599.75
+     "price": 1399.75
     },
     "pok-mon-go-team-pin-collectors-box": {
      "title": "Pok\u00e9mon Go Team INSTINCT Pin Collectors Box",
@@ -9903,6 +9901,12 @@
      "game": "One Piece",
      "available": true,
      "price": 29.75
+    },
+    "pokemon-go-tin": {
+     "title": "Pok\u00e9mon GO Tin",
+     "game": "Pokemon",
+     "available": true,
+     "price": 89.75
     }
    },
    "baselined": true,
@@ -10091,7 +10095,7 @@
      "last_restock_alert": 1788356681
     },
     "scarlet-violet-silver-tempest-booster-bundle-pokemon-tcg": {
-     "title": "Sword & Shield - Silver Tempest Booster Bundle",
+     "title": "Pokemon Sword & Shield - Silver Tempest Booster Bundle",
      "game": "Pokemon",
      "available": false,
      "price": 114.99,
@@ -11409,15 +11413,16 @@
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 124.99,
-     "last_restock_alert": 1792073641
+     "last_restock_alert": 1792073641,
+     "unavail_since": 1796597861
     },
     "pokemon-30th-celebration-ultra-premium-collection": {
      "title": "Pokemon 30th Celebration - Ultra-Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 329.99
+     "price": 299.99
     },
     "magic-the-gathering-marvel-super-heroes-play-booster-box-mtg": {
      "title": "Magic: The Gathering - Marvel Super Heroes Play Booster Box",
@@ -12544,8 +12549,9 @@
     "perfect-order-booster-bundle-pokemon": {
      "title": "Perfect Order Booster Bundle [Pokemon]",
      "game": "Pokemon",
-     "available": true,
-     "price": 45.0
+     "available": false,
+     "price": 40.0,
+     "unavail_since": 1796597862
     },
     "the-hobbit-play-booster-box-universes-beyond-mtg-08-07": {
      "title": "The Hobbit Play Booster Box (Universes Beyond) [MTG] (08/07)",
@@ -13161,6 +13167,20 @@
      "game": "Pokemon",
      "available": true,
      "price": 60.0
+    },
+    "pokemon-day-2026-collection-pokemon": {
+     "title": "Pokemon Day 2026 Collection [Pokemon]",
+     "game": "Pokemon",
+     "available": false,
+     "price": 30.0,
+     "unavail_since": 1796597862
+    },
+    "perfect-order-build-battle-pokemon": {
+     "title": "Perfect Order Build & Battle [Pokemon]",
+     "game": "Pokemon",
+     "available": false,
+     "price": 40.0,
+     "unavail_since": 1796597862
     }
    },
    "baselined": true,
@@ -15407,9 +15427,10 @@
     "pokemon-tcg-30th-celebration-tech-sticker-collection": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Tech Sticker Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 27.99,
-     "last_restock_alert": 1795737502
+     "last_restock_alert": 1795737502,
+     "unavail_since": 1796597862
     },
     "pokemon-tcg-30th-celebration-poster-collection": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Poster Collection",
@@ -16003,9 +16024,10 @@
     "pokemon-tcg-delta-reign-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 41.99,
-     "last_restock_alert": 1795579442
+     "last_restock_alert": 1795579442,
+     "unavail_since": 1796597862
     },
     "pokemon-tcg-unova-poster-collection": {
      "title": "Pok\u00e9mon TCG: Unova Poster Collection",
@@ -16089,7 +16111,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 44,
    "error_streak": 0,
    "last_error": ""
   },
