@@ -2000,16 +2000,15 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
-     "available": false,
-     "price": 155.0,
-     "last_restock_alert": 1793899731,
-     "unavail_since": 1795975116
+     "available": true,
+     "price": 165.0,
+     "last_restock_alert": 1796579968
     },
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
      "game": "Riftbound",
      "available": true,
-     "price": 169.0,
+     "price": 165.0,
      "last_restock_alert": 1793899731
     },
     "riftbound-league-of-legends-tcg-vendetta-booster-box": {
@@ -2024,7 +2023,7 @@
      "title": "Riftbound: League of Legends TCG - Origins Booster Display Box",
      "game": "Riftbound",
      "available": true,
-     "price": 175.0,
+     "price": 152.0,
      "last_restock_alert": 1794366543
     },
     "riftbound-league-of-legends-tcg-spiritforged-pre-rift-box": {
@@ -2351,9 +2350,10 @@
     "magic-the-gathering-marvel-super-heroes-jumpstart-booster-box": {
      "title": "Magic: The Gathering - Marvel Super Heroes Jumpstart Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 99.0,
-     "last_restock_alert": 1795887537
+     "last_restock_alert": 1795887537,
+     "unavail_since": 1796579968
     },
     "magic-the-gathering-secrets-of-strixhaven-collector-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Collector Booster Box",
@@ -2445,9 +2445,10 @@
     "magic-the-gathering-tarkir-dragonstorm-play-booster-box": {
      "title": "Magic: The Gathering - Tarkir: Dragonstorm Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 159.0,
-     "last_restock_alert": 1796407701
+     "last_restock_alert": 1796407701,
+     "unavail_since": 1796579969
     },
     "one-piece-booster-box-op10-royal-blood": {
      "title": "One Piece Royal Blood Booster Box [OP10]",
@@ -2467,7 +2468,7 @@
      "title": "MTG: Lord of the Rings Tales of Middle-Earth Set Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 295.0,
+     "price": 330.0,
      "last_restock_alert": 1790173023
     },
     "new-phyrexia-draft-booster-box-display": {
@@ -2982,7 +2983,7 @@
      "title": "Bloomburrow Play Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 199.0,
+     "price": 210.0,
      "last_restock_alert": 1790085904
     },
     "paramount-war-booster-box-op02": {
@@ -3023,10 +3024,9 @@
     "modern-horizons-3-play-booster-box": {
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 300.0,
-     "last_restock_alert": 1795313021,
-     "unavail_since": 1796078569
+     "last_restock_alert": 1796579970
     },
     "modern-horizons-3-collector-booster-box": {
      "title": "Modern Horizons 3 Collector Booster Box",
@@ -3066,9 +3066,10 @@
     "scarlet-violet-temporal-forces-booster-box-display": {
      "title": "Scarlet & Violet: Temporal Forces - Booster Box Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 325.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796579970
     },
     "outlaws-of-thunder-junction-play-booster-box": {
      "title": "Outlaws of Thunder Junction Play Booster Box",
@@ -3102,7 +3103,7 @@
      "title": "Murders at Karlov Manor Play Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 139.0,
+     "price": 135.0,
      "last_restock_alert": 1790259333
     },
     "double-masters-2022-draft-booster-box-display": {
@@ -3276,9 +3277,8 @@
     "pre-order-commander-masters-draft-booster-display": {
      "title": "Commander Masters Draft Booster Display",
      "game": "MTG",
-     "available": false,
-     "price": 520.0,
-     "unavail_since": 1796078569
+     "available": true,
+     "price": 530.0
     },
     "pre-order-march-of-the-machine-the-aftermath-collector-booster-display": {
      "title": "March of the Machine: The Aftermath Collector Booster Display",
@@ -3297,9 +3297,10 @@
     "pre-order-march-of-the-machine-set-booster-display": {
      "title": "March of the Machine Set Booster Display",
      "game": "MTG",
-     "available": true,
-     "price": 235.0,
-     "last_restock_alert": 1793031112
+     "available": false,
+     "price": 229.0,
+     "last_restock_alert": 1793031112,
+     "unavail_since": 1796579970
     },
     "pre-order-march-of-the-machine-draft-booster-display": {
      "title": "March of the Machine Draft Booster Box Display",
@@ -3447,7 +3448,7 @@
      "title": "Jumpstart 2022 Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 180.0
+     "price": 185.0
     },
     "unfinity-draft-booster-box-display": {
      "title": "Unfinity Draft Booster Box Display",
@@ -3884,9 +3885,10 @@
     "modern-horizons-2-draft-booster-box-display": {
      "title": "Modern Horizons 2 Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 370.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796579970
     },
     "modern-horizons-2-set-booster-box-display": {
      "title": "Modern Horizons 2 Set Booster Box Display",
@@ -4010,7 +4012,7 @@
      "title": "Innistrad: Crimson Vow Set Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 300.0,
+     "price": 290.0,
      "last_restock_alert": 1793114743
     },
     "starter-deck-20-yellow-charlotte-katakuri-st-20": {
@@ -4627,9 +4629,10 @@
     "dominaria-united-jumpstart-booster-box-display": {
      "title": "Dominaria United Jumpstart Booster Box Display",
      "game": "MTG",
-     "available": true,
-     "price": 82.0,
-     "last_restock_alert": 1795887540
+     "available": false,
+     "price": 85.0,
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796579970
     },
     "scarlet-and-violet-obsidian-flames-booster-bundle": {
      "title": "Scarlet and Violet: Obsidian Flames - Booster Bundle",
@@ -4873,7 +4876,7 @@
      "title": "One Piece: Extra Booster - Heroines Edition vol.2 Booster Box - [EB-05]",
      "game": "One Piece",
      "available": false,
-     "price": 220.0,
+     "price": 179.0,
      "last_restock_alert": 1795516109,
      "unavail_since": 1795634736
     },
@@ -4924,7 +4927,7 @@
      "title": "One Piece: The Dominance of God - Booster Box [OP-18]",
      "game": "One Piece",
      "available": false,
-     "price": 195.0,
+     "price": 180.0,
      "unavail_since": 1795634736
     },
     "preorder-mega-evolution-delta-reign-3-pack-blister-seel": {
@@ -5039,7 +5042,7 @@
      "title": "[PREORDER] Mega Evolution: Flowing Fists - Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 169.0
+     "price": 161.64
     },
     "scarlet-violet-twilight-masquerade-booster-bundle": {
      "title": "Scarlet & Violet: Twilight Masquerade - Booster Bundle",
@@ -5049,7 +5052,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 26,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5378,7 +5381,7 @@
      "title": "Magic The Gathering: Reality Fracture Play Booster Box (SALE)",
      "game": "MTG",
      "available": true,
-     "price": 110.0,
+     "price": 100.0,
      "last_restock_alert": 1791277460
     },
     "magic-the-gathering-duskmourn-house-of-horror-play-booster-box-pre-order": {
@@ -5858,9 +5861,10 @@
     "magic-the-gathering-marvel-super-heroes-jumpstart-booster-box-pre-order": {
      "title": "Magic the Gathering: Marvel Super Heroes Jumpstart Booster Box (SALE)",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 95.0,
-     "last_restock_alert": 1785843580
+     "last_restock_alert": 1785843580,
+     "unavail_since": 1796579972
     },
     "magic-the-gathering-the-hobbit-play-booster-box-pre-order": {
      "title": "Magic The Gathering: The Hobbit Play Booster Box (SALE)",
@@ -7060,9 +7064,10 @@
     "riftbound-league-of-legends-tcg-radiance-booster-box-pre-order": {
      "title": "Riftbound League of Legends TCG: Radiance Booster Box",
      "game": "Riftbound",
-     "available": true,
-     "price": 126.0,
-     "last_restock_alert": 1795551262
+     "available": false,
+     "price": 104.0,
+     "last_restock_alert": 1795551262,
+     "unavail_since": 1796579969
     },
     "one-piece-tcg-set-sail-deck-set-sd01": {
      "title": "One Piece TCG: Set Sail Deck Set (SD01)",
@@ -7288,7 +7293,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7472,9 +7477,10 @@
     "pokemon-mega-evolution-perfect-order-booster-box": {
      "title": "Pokemon Mega Evolution Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 169.75,
-     "last_restock_alert": 1794627423
+     "last_restock_alert": 1794627423,
+     "unavail_since": 1796579970
     },
     "pok-mon-lost-origins-booster-box": {
      "title": "Pokemon Sword & Shield Lost Origins Booster Box",
@@ -9541,9 +9547,10 @@
     "pokemon-mega-evolution-delta-reign-booster-box": {
      "title": "Pokemon Mega Evolution Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 179.75,
-     "last_restock_alert": 1795553350
+     "last_restock_alert": 1795553350,
+     "unavail_since": 1796579968
     },
     "pokemon-mega-evolution-delta-reign-6-pack-booster-bundle-case-25-ct": {
      "title": "Pokemon Mega Evolution: Delta Reign 6-Pack Booster Bundle Case (25 Ct.)",
@@ -11771,6 +11778,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 54.99
+    },
+    "presale-magic-the-gathering-nauctis-the-sunken-realm-booster-display-nauctis-the-sunken-realm-nau": {
+     "title": "(Presale) Magic: The Gathering - Nauctis: The Sunken Realm Booster Display (NAU)",
+     "game": "MTG",
+     "available": true,
+     "price": 139.99
     }
    },
    "baselined": true,
@@ -16076,7 +16089,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 22,
+   "check_cursor": 4,
    "error_streak": 0,
    "last_error": ""
   },
