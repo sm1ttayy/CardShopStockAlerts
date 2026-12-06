@@ -5049,7 +5049,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
@@ -13049,8 +13049,9 @@
     "tin-pack-set-volume-3-one-piece": {
      "title": "Tin Pack Set Volume 3 [One Piece] (10/30)",
      "game": "One Piece",
-     "available": true,
-     "price": 25.0
+     "available": false,
+     "price": 25.0,
+     "unavail_since": 1796575040
     },
     "30th-celebration-knockout-collection-pokemon-09-16": {
      "title": "30th Celebration Knockout Collection [Pokemon]",
@@ -16075,7 +16076,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 36,
+   "check_cursor": 22,
    "error_streak": 0,
    "last_error": ""
   },
