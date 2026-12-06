@@ -1917,6 +1917,13 @@
      "available": false,
      "price": 11.99,
      "unavail_since": 1796433395
+    },
+    "one-piece-tcg-dp-13-double-pack-set-vol-13-display-box": {
+     "title": "One Piece TCG: (DP-13) The Dominance of God Double Pack Set Vol. 13 Display Box (Pre-Order)",
+     "game": "One Piece",
+     "available": false,
+     "price": 95.92,
+     "unavail_since": 1796515932
     }
    },
    "baselined": true,
@@ -2792,7 +2799,7 @@
      "title": "Pillars of Strength Booster Box [OP03]",
      "game": "One Piece",
      "available": false,
-     "price": 490.0,
+     "price": 430.0,
      "last_restock_alert": 1793203751,
      "unavail_since": 1794505141
     },
@@ -5042,9 +5049,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 30,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'one-piece-the-azure-seas-seven-booster-box-op-14' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -7283,7 +7290,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'one-piece-tcg-double-pack-volume-12-set' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -9894,7 +9901,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'magic-the-gathering-marvels-spider-man-play-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11769,7 +11776,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -16068,9 +16075,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 65,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'one-piece-tcg-carrying-on-his-will-booster-display-op-13' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
