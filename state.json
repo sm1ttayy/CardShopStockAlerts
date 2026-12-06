@@ -24975,8 +24975,9 @@
     "one-piece-illustration-box-11-pre-order": {
      "title": "One Piece Illustration Box 11 (Pre Order)",
      "game": "One Piece",
-     "available": true,
-     "price": 59.95
+     "available": false,
+     "price": 59.95,
+     "unavail_since": 1796570407
     },
     "one-piece-illustration-box-12-pre-order": {
      "title": "One Piece Illustration Box 12 (Pre Order)",
@@ -24992,7 +24993,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 2,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29514,7 +29515,7 @@
      "title": "Murders at Karlov Manor Play Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 142.75,
+     "price": 139.49,
      "unavail_since": 1795799433
     },
     "mtg-wilds-of-eldraine-set-booster-box": {
@@ -29777,7 +29778,7 @@
      "title": "White Flare Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 221.99,
+     "price": 230.99,
      "unavail_since": 1795633223
     },
     "pitch-black-elite-trainer-box": {
