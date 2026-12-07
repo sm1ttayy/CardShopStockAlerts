@@ -16685,10 +16685,9 @@
     "pokemon-tcg-30th-celebration-classic-collection-1x-pack-moonshot-rips-opened-live-on-stream": {
      "title": "Pokemon TCG: 30th Celebration Classic Collection 1x Pack - Moonshot Rips (OPENED LIVE ON STREAM)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 59.99,
-     "delisted": true,
-     "unavail_since": 1796070009
+     "delisted": true
     },
     "star-trek-play-box-moonshot-rips": {
      "title": "Star Trek Play Box - Moonshot Rips (OPENED LIVE ON STREAM)",
@@ -18393,7 +18392,7 @@
      "title": "Final Fantasy VII Limit Break Commander Deck",
      "game": "MTG",
      "available": true,
-     "price": 57.95
+     "price": 49.95
     },
     "starter-commander-deck-case": {
      "title": "Starter Commander Deck Set of 5",
@@ -19279,7 +19278,7 @@
      "title": "One Piece Starter Deck 34: Purple Charlotte Katakuri - ST-34",
      "game": "One Piece",
      "available": true,
-     "price": 19.95
+     "price": 17.95
     },
     "riftbound-gift-of-the-rift-bundle": {
      "title": "Riftbound Gift of the Rift Bundle",
@@ -21840,7 +21839,7 @@
      "title": "Riftbound: League of Legends - Gift of the Rift",
      "game": "Riftbound",
      "available": true,
-     "price": 159.95,
+     "price": 169.95,
      "last_restock_alert": 1796416218
     },
     "mtg-streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -24567,9 +24566,10 @@
     "pokemon-30th-celebration-mew-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mew Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 79.95,
-     "last_restock_alert": 1796076009
+     "last_restock_alert": 1796076009,
+     "unavail_since": 1796609415
     },
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
@@ -25029,7 +25029,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 5,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28546,7 +28546,7 @@
      "title": "Marvel Super Heroes Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 110.99
+     "price": 109.99
     },
     "team-up-booster-box": {
      "title": "Team Up Booster Box",
@@ -30738,7 +30738,7 @@
      "title": "Celebrations Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 387.99
+     "price": 343.49
     },
     "pokemon-celebrations-collection-dark-sylveon-v": {
      "title": "Celebrations Collection Box [Dark Sylveon V]",
