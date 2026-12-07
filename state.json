@@ -24974,8 +24974,9 @@
     "one-piece-the-dominance-of-god-op-18-japanese-booster-box": {
      "title": "One Piece The Dominance of God OP-18 Japanese Booster Box",
      "game": "One Piece",
-     "available": true,
-     "price": 114.95
+     "available": false,
+     "price": 114.95,
+     "unavail_since": 1796610908
     },
     "mtg-murders-at-karlov-manor-bundle-pre-order": {
      "title": "MTG - Murders at Karlov Manor - Bundle",
@@ -25029,7 +25030,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 29,
    "error_streak": 0,
    "last_error": ""
   },
