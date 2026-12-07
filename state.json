@@ -22076,10 +22076,11 @@
     "one-piece-cg-op-17-booster-box-pre-order-copy": {
      "title": "One Piece CG OP-17 Booster Box",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 349.95,
      "note": "OP-17 preorder, priced high (299.95 CAD)",
-     "last_restock_alert": 1796678709
+     "last_restock_alert": 1796678709,
+     "unavail_since": 1796680208
     },
     "pokemon-temporal-forces-booster-box-pre-order": {
      "title": "Pokemon Temporal Forces Booster Box",
@@ -25112,9 +25113,9 @@
     "pokemon-30th-celebration-tin-greninja-ex-pre-order": {
      "title": "Pokemon 30th Celebration Tin - Greninja Ex",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 54.95,
-     "unavail_since": 1796678716
+     "last_restock_alert": 1796680215
     },
     "pokemon-tcg-mega-set-6-delta-reign-build-and-battle-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign Build And Battle",
@@ -25131,7 +25132,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 18,
    "error_streak": 0,
    "last_error": ""
   },
