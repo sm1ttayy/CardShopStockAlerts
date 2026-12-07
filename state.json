@@ -21729,7 +21729,7 @@
      "title": "MTG - Universes Beyond: Final Fantasy - Commander Deck - Scions & Spellcraft",
      "game": "MTG",
      "available": true,
-     "price": 104.95
+     "price": 84.95
     },
     "mtg-secrets-of-strixhaven-commander-deck-lorehold-spirit": {
      "title": "MTG - Secrets of Strixhaven - Commander Deck - Lorehold Spirit",
@@ -21959,6 +21959,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 54.95
+    },
+    "mtg-streets-of-new-capenna-commander-deck-cabaretti-cacophony": {
+     "title": "MTG - Streets of New Capenna - Commander Deck - Cabaretti Cacophony",
+     "game": "MTG",
+     "available": false,
+     "price": 199.95,
+     "unavail_since": 1796679918
     }
    },
    "baselined": true,
@@ -25124,7 +25131,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 36,
+   "check_cursor": 27,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29670,7 +29677,7 @@
      "title": "Murders at Karlov Manor Play Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 139.49,
+     "price": 142.75,
      "unavail_since": 1795799433
     },
     "mtg-wilds-of-eldraine-set-booster-box": {
@@ -30169,9 +30176,9 @@
     "marvel-superheroes-play-booster-bundle": {
      "title": "Marvel Super Heroes Play Booster Bundle",
      "game": "MTG",
-     "available": false,
-     "price": 43.49,
-     "unavail_since": 1784083350
+     "available": true,
+     "price": 46.75,
+     "last_restock_alert": 1796679937
     },
     "final-fantasy-gift-bundle": {
      "title": "Final Fantasy Gift Bundle",
@@ -31318,7 +31325,7 @@
      "title": "Aether Revolt - Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 224.75,
+     "price": 221.99,
      "unavail_since": 1793922348
     },
     "journey-into-nyx-booster-box": {
@@ -31381,7 +31388,7 @@
      "title": "30th Celebration Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 120.75,
+     "price": 120.99,
      "last_restock_alert": 1790438436,
      "unavail_since": 1796486729
     },
