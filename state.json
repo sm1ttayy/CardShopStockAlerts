@@ -16774,6 +16774,12 @@
      "game": "MTG",
      "available": true,
      "price": 269.99
+    },
+    "delta-reign-booster-box-moonshot-rips": {
+     "title": "Delta Reign Booster Box - Moonshot Rips (OPENED LIVE ON STREAM)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 199.99
     }
    },
    "baselined": true,
@@ -17721,6 +17727,31 @@
      "available": false,
      "price": 39.99,
      "unavail_since": 1796416811
+    },
+    "one-piece-king-of-artist-rob-lucci-awakening-special-statue-figure": {
+     "title": "One Piece King of Artist Rob Lucci Awakening Special Statue Figure \u2013 Banpresto",
+     "game": "One Piece",
+     "available": true,
+     "price": 39.99
+    },
+    "one-piece-the-shukko-koby-figure": {
+     "title": "One Piece The Shukko Koby Figure - Official Banpresto Collectible",
+     "game": "One Piece",
+     "available": true,
+     "price": 39.99
+    },
+    "figure-monkey-d-luffy-elbaph-one-piece-king-of-artist": {
+     "title": "Figure Monkey D. Luffy Elbaph One Piece KING OF ARTIST",
+     "game": "One Piece",
+     "available": true,
+     "price": 38.99
+    },
+    "one-piece-portgas-d-ace-sfc-collectible-pvc-figure-7": {
+     "title": "One Piece Portgas D. Ace SFC Collectible PVC Figure 7\"",
+     "game": "One Piece",
+     "available": false,
+     "price": 34.95,
+     "unavail_since": 1796678713
     }
    },
    "baselined": true,
@@ -19000,9 +19031,10 @@
     "riftbound-radiance-booster-box": {
      "title": "Riftbound Radiance Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 124.95,
-     "last_restock_alert": 1793655919
+     "last_restock_alert": 1793655919,
+     "unavail_since": 1796678717
     },
     "pokemon-me2-5-ascended-heroes-ex-boxes-set-of-3": {
      "title": "Pokemon ME2.5 Ascended Heroes ex Boxes Set of 3",
@@ -19167,7 +19199,7 @@
      "title": "Pokemon ME06 Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 179.95
+     "price": 184.95
     },
     "pokemon-me06-delta-reign-booster-bundle": {
      "title": "Pokemon ME06 Delta Reign Booster Bundle",
@@ -19453,7 +19485,7 @@
      "title": "Pokemon - Scarlet and Violet - Prismatic Evolutions - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 149.95
+     "price": 169.95
     },
     "pokemon-scarlet-and-violet-destined-rivals-elite-trainer-box": {
      "title": "Pokemon - Scarlet and Violet - Destined Rivals - Elite Trainer Box",
@@ -19647,7 +19679,7 @@
      "title": "MTG - Bloomburrow - English Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 239.95
+     "price": 299.95
     },
     "mtg-foundations-english-play-booster-box-pre-order": {
      "title": "MTG - Foundations - English Play Booster Box",
@@ -20448,7 +20480,7 @@
      "unavail_since": 1796482809
     },
     "one-piece-card-game-illustration-box-vol-10": {
-     "title": "One Piece Card Game - Illustration Box Vol.10 (Pre-Order)",
+     "title": "One Piece Card Game - Illustration Box Vol.10",
      "game": "One Piece",
      "available": true,
      "price": 69.95,
@@ -21878,7 +21910,7 @@
      "title": "One Piece Card Game - Premium Card Collection - Live Action Vol.2 Baroque Works",
      "game": "One Piece",
      "available": true,
-     "price": 49.95
+     "price": 44.95
     },
     "pokemon-unbroken-bonds-booster-box": {
      "title": "Pokemon - Unbroken Bonds Booster Box",
@@ -21912,6 +21944,18 @@
     },
     "pokemon-30th-celebration-tin-sylveon-ex": {
      "title": "Pokemon - 30th Celebration - Tin - Sylveon ex",
+     "game": "Pokemon",
+     "available": true,
+     "price": 54.95
+    },
+    "pokemon-mega-latias-ex-box": {
+     "title": "Pokemon - Mega Latias ex Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 54.95
+    },
+    "pokemon-30th-celebration-tin-greninja-ex": {
+     "title": "Pokemon - 30th Celebration - Tin - Greninja ex",
      "game": "Pokemon",
      "available": true,
      "price": 54.95
@@ -22025,10 +22069,10 @@
     "one-piece-cg-op-17-booster-box-pre-order-copy": {
      "title": "One Piece CG OP-17 Booster Box",
      "game": "One Piece",
-     "available": false,
-     "price": 449.95,
+     "available": true,
+     "price": 349.95,
      "note": "OP-17 preorder, priced high (299.95 CAD)",
-     "unavail_since": 1784083348
+     "last_restock_alert": 1796678709
     },
     "pokemon-temporal-forces-booster-box-pre-order": {
      "title": "Pokemon Temporal Forces Booster Box",
@@ -22106,8 +22150,9 @@
     "pre-order-pokemon-shining-fates-elite-trainer-box-february-2021": {
      "title": "Pokemon Shining Fates Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 249.95
+     "available": false,
+     "price": 249.95,
+     "unavail_since": 1796678714
     },
     "pre-order-pokemon-brilliant-star-elite-trainer-box": {
      "title": "Pokemon Brilliant Stars Elite Trainer Box",
@@ -22236,9 +22281,10 @@
     "pokemon-tcg-scarlet-and-violet-obsidian-flame-booster-bundle-pre-order": {
      "title": "Pokemon TCG Scarlet And Violet Obsidian Flame Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 139.95,
-     "last_restock_alert": 1796485876
+     "last_restock_alert": 1796485876,
+     "unavail_since": 1796678714
     },
     "league-of-legends-riftbound-tcg-unleashed-booster-box-pre-order": {
      "title": "League of Legends Riftbound TCG: Unleashed Booster Box",
@@ -23018,9 +23064,10 @@
     "one-piece-cg-illustration-box-vol-9-pre-order": {
      "title": "One Piece CG - Illustration Box Vol. 9",
      "game": "One Piece",
-     "available": true,
-     "price": 79.95,
-     "last_restock_alert": 1796259910
+     "available": false,
+     "price": 69.99,
+     "last_restock_alert": 1796259910,
+     "unavail_since": 1796678710
     },
     "one-piece-card-game-illustration-box-vol-8-pre-order": {
      "title": "One Piece Card Game - Illustration Box Vol.8",
@@ -23130,7 +23177,7 @@
      "title": "Pokemon Celebrations Special Pikachu Collection V Union",
      "game": "Pokemon",
      "available": true,
-     "price": 278.95
+     "price": 299.95
     },
     "pokemon-pitch-black-build-and-battle-pre-order": {
      "title": "Pokemon Pitch Black Build And Battle",
@@ -23356,16 +23403,18 @@
     "pokemon-tcg-mega-evolution-set-3-elite-trainer-early-access-pre-order-max-2": {
      "title": "Pokemon TCG Mega Evolution Set 3 - Perfect Order Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 89.95,
-     "last_restock_alert": 1795614994
+     "last_restock_alert": 1795614994,
+     "unavail_since": 1796678714
     },
     "pokemon-scarlet-violet-surging-sparks-bundle-pre-order": {
      "title": "Pokemon Scarlet & Violet Surging Sparks Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 99.95,
-     "last_restock_alert": 1788268817
+     "last_restock_alert": 1788268817,
+     "unavail_since": 1796678714
     },
     "pokemon-destined-rivals-build-and-battle-box-pre-order": {
      "title": "Pokemon Destined Rivals Build And Battle Box",
@@ -23601,7 +23650,7 @@
      "title": "Pokemon TCG Mega Evolution Phantasmal Flames Build And Battle",
      "game": "Pokemon",
      "available": true,
-     "price": 99.95
+     "price": 82.95
     },
     "pokemon-tcg-mega-evolution-perfect-order-build-battle-box-pre-order": {
      "title": "Pokemon TCG: Mega Evolution\u2014Perfect Order Build & Battle Box",
@@ -24880,7 +24929,7 @@
      "title": "Pokemon TCG Mega Set 6 Delta Reign elite trainer",
      "game": "Pokemon",
      "available": true,
-     "price": 92.95,
+     "price": 99.95,
      "last_restock_alert": 1794766516
     },
     "mtg-marvel-darkhold-destiny-booster-box-pre-order": {
@@ -25030,9 +25079,9 @@
     "one-piece-illustration-box-11-pre-order": {
      "title": "One Piece Illustration Box 11 (Pre Order)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 59.95,
-     "unavail_since": 1796570407
+     "last_restock_alert": 1796678712
     },
     "one-piece-illustration-box-12-pre-order": {
      "title": "One Piece Illustration Box 12 (Pre Order)",
@@ -25045,10 +25094,30 @@
      "game": "MTG",
      "available": true,
      "price": 74.95
+    },
+    "pokemon-center-tohoku-special-japanese-box-pre-order": {
+     "title": "Pokemon Center Tohoku Special Japanese Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 229.95
+    },
+    "pokemon-30th-celebration-tin-greninja-ex-pre-order": {
+     "title": "Pokemon 30th Celebration Tin - Greninja Ex",
+     "game": "Pokemon",
+     "available": false,
+     "price": 54.95,
+     "unavail_since": 1796678716
+    },
+    "pokemon-tcg-mega-set-6-delta-reign-build-and-battle-pre-order": {
+     "title": "Pokemon TCG Mega Set 6 Delta Reign Build And Battle",
+     "game": "Pokemon",
+     "available": false,
+     "price": 34.95,
+     "unavail_since": 1796678716
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 48,
    "error_streak": 0,
    "last_error": ""
   },
@@ -27734,6 +27803,24 @@
      "game": "Pokemon",
      "available": true,
      "price": 44.95
+    },
+    "mtg-nauctis-commander-deck-set-of-4": {
+     "title": "MTG NAUCTIS COMMANDER DECK SET OF 4 PRE ORDER ^ JAN 29/27",
+     "game": "MTG",
+     "available": true,
+     "price": 239.95
+    },
+    "mtg-nauctis-bundle": {
+     "title": "MTG NAUCTIS BUNDLE PRE ORDER ^ JAN 29/27",
+     "game": "MTG",
+     "available": true,
+     "price": 74.95
+    },
+    "mtg-marvel-darkhold-destiny-bundle": {
+     "title": "MTG MARVEL DARKHOLD DESTINY BUNDLE PRE ORDER ^ APR 2/27",
+     "game": "MTG",
+     "available": true,
+     "price": 84.95
     }
    },
    "baselined": true,
@@ -32288,8 +32375,8 @@
    },
    "baselined": true,
    "check_cursor": 5,
-   "error_streak": 0,
-   "last_error": ""
+   "error_streak": 1,
+   "last_error": "Common Lands: product 'champions-path-pin-collection-ballonlea-gym' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -33727,8 +33814,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 0,
-   "last_error": "",
+   "error_streak": 1,
+   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -34456,8 +34543,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 0,
-   "last_error": "",
+   "error_streak": 1,
+   "last_error": " Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 0
   }
  }
