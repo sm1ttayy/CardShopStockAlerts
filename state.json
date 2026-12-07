@@ -19024,9 +19024,10 @@
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 119.95,
-     "last_restock_alert": 1796339707
+     "last_restock_alert": 1796339707,
+     "unavail_since": 1796682909
     },
     "riftbound-radiance-booster-box": {
      "title": "Riftbound Radiance Booster Box",
@@ -25132,7 +25133,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28708,7 +28709,7 @@
      "title": "The Time of Battle Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 190.25,
+     "price": 188.25,
      "last_restock_alert": 1792699549,
      "unavail_since": 1793400018
     },
@@ -30825,7 +30826,7 @@
      "title": "Commander Legends: Battle for Baldur's Gate - Party Time Commander Deck",
      "game": "MTG",
      "available": false,
-     "price": 122.75,
+     "price": 111.75,
      "unavail_since": 1793655327
     },
     "pokemon-brilliant-stars-pokemon-center-elite-trainer-box": {
