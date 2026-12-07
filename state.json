@@ -7056,9 +7056,10 @@
     "magic-the-gathering-star-trek-play-booster-box-pre-order": {
      "title": "Magic The Gathering: Star Trek Play Booster Box (SALE)",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 90.0,
-     "last_restock_alert": 1795975117
+     "last_restock_alert": 1795975117,
+     "unavail_since": 1796684446
     },
     "riftbound-league-of-legends-tcg-radiance-booster-box-pre-order": {
      "title": "Riftbound League of Legends TCG: Radiance Booster Box",
@@ -9545,10 +9546,9 @@
     "pokemon-mega-evolution-delta-reign-booster-box": {
      "title": "Pokemon Mega Evolution Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 179.75,
-     "last_restock_alert": 1795553350,
-     "unavail_since": 1796579968
+     "last_restock_alert": 1796684448
     },
     "pokemon-mega-evolution-delta-reign-6-pack-booster-bundle-case-25-ct": {
      "title": "Pokemon Mega Evolution: Delta Reign 6-Pack Booster Bundle Case (25 Ct.)",
@@ -16129,7 +16129,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 15,
    "error_streak": 0,
    "last_error": ""
   },
