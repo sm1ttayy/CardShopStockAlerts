@@ -41,7 +41,7 @@
      "title": "One Piece TCG: (EB-05) Heroines Edition vol.2 - Extra Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 195.92,
+     "price": 177.92,
      "last_restock_alert": 1793672637,
      "unavail_since": 1793976961
     },
@@ -749,7 +749,7 @@
      "title": "One Piece TCG: Double Pack Set Volume 12 (DP-12)",
      "game": "One Piece",
      "available": false,
-     "price": 38.54,
+     "price": 38.86,
      "unavail_since": 1784083332
     },
     "pokemon-tcg-mega-evolution-5-pitch-black-booster-bundle": {
@@ -1223,7 +1223,7 @@
      "title": "One Piece TCG: Starter Deck Blue - Kuzan (ST-33)",
      "game": "One Piece",
      "available": false,
-     "price": 15.94,
+     "price": 15.97,
      "last_restock_alert": 1788529025,
      "unavail_since": 1790648086
     },
@@ -1521,7 +1521,7 @@
      "title": "One Piece TCG: [SD01] Set Sail Deck Set",
      "game": "One Piece",
      "available": false,
-     "price": 20.77,
+     "price": 18.97,
      "last_restock_alert": 1790634610,
      "unavail_since": 1790758603
     },
@@ -1835,7 +1835,7 @@
      "title": "One Piece TCG: [OP-18] The Dominance of God - Display Box [English]",
      "game": "One Piece",
      "available": false,
-     "price": 176.99,
+     "price": 194.77,
      "unavail_since": 1795125902
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
@@ -1894,7 +1894,7 @@
      "title": "One Piece TCG: Gift Collection - Heroines [GC-2026]",
      "game": "One Piece",
      "available": false,
-     "price": 82.44,
+     "price": 71.72,
      "unavail_since": 1795206528
     },
     "one-piece-tcg-dp-13-the-dominance-of-god-double-pack-set-vol-13": {
@@ -5048,10 +5048,17 @@
      "game": "Pokemon",
      "available": true,
      "price": 82.0
+    },
+    "starter-deck-01-straw-hat-crew-st-01": {
+     "title": "Starter Deck 01: Straw Hat Crew [ST-01]",
+     "game": "One Piece",
+     "available": false,
+     "price": 45.0,
+     "unavail_since": 1796704747
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7355,7 +7362,7 @@
      "title": "One Piece 500 Years in the Future (OP-07) Booster Box",
      "game": "One Piece",
      "available": true,
-     "price": 359.75
+     "price": 344.75
     },
     "one-piece-tcg-emperors-in-the-new-world-booster-12-box-case-op09": {
      "title": "One Piece Emperors in the New World (OP-09) Booster 12-Box Case",
@@ -9919,6 +9926,18 @@
      "game": "One Piece",
      "available": true,
      "price": 29.75
+    },
+    "one-piece-tcg-ace-and-newgate-starter-decks": {
+     "title": "One Piece TCG: Ace and Newgate Starter Decks",
+     "game": "One Piece",
+     "available": true,
+     "price": 19.75
+    },
+    "one-piece-zoro-and-sanji-starter-deck-12": {
+     "title": "One Piece Zoro and Sanji Starter Deck 12",
+     "game": "One Piece",
+     "available": true,
+     "price": 49.75
     }
    },
    "baselined": true,
@@ -16129,7 +16148,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 15,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
