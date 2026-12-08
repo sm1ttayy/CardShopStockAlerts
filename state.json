@@ -2792,7 +2792,7 @@
      "title": "One Piece: 500 Years in the Future - Booster Box [OP07]",
      "game": "One Piece",
      "available": false,
-     "price": 320.0,
+     "price": 300.0,
      "last_restock_alert": 1788391878,
      "unavail_since": 1788545844
     },
@@ -3297,10 +3297,9 @@
     "pre-order-march-of-the-machine-set-booster-display": {
      "title": "March of the Machine Set Booster Display",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 229.0,
-     "last_restock_alert": 1793031112,
-     "unavail_since": 1796579970
+     "last_restock_alert": 1796765269
     },
     "pre-order-march-of-the-machine-draft-booster-display": {
      "title": "March of the Machine Draft Booster Box Display",
@@ -3878,9 +3877,10 @@
     "kamigawa-neon-dynasty-set-booster-box-display": {
      "title": "Kamigawa: Neon Dynasty Set Booster Box Display",
      "game": "MTG",
-     "available": true,
-     "price": 430.0,
-     "last_restock_alert": 1795887540
+     "available": false,
+     "price": 425.0,
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1796765270
     },
     "modern-horizons-2-draft-booster-box-display": {
      "title": "Modern Horizons 2 Draft Booster Box Display",
@@ -5058,7 +5058,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 23,
+   "check_cursor": 11,
    "error_streak": 0,
    "last_error": ""
   },
@@ -9483,10 +9483,9 @@
     "magic-the-gathering-reality-fracture-play-booster-box": {
      "title": "Magic the Gathering Reality Fracture Play Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 169.75,
-     "last_restock_alert": 1791440055,
-     "unavail_since": 1791910826
+     "available": true,
+     "price": 129.75,
+     "last_restock_alert": 1796765268
     },
     "pokemon-30th-celebration-mini-tin": {
      "title": "Pokemon 30th Celebration Mini Tin",
@@ -16148,7 +16147,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 42,
    "error_streak": 0,
    "last_error": ""
   },
