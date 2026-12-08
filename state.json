@@ -25051,11 +25051,12 @@
      "unavail_since": 1796065508
     },
     "reprint-restock-league-of-legends-riftbound-tcg-origins-booster-box-pre-order": {
-     "title": "(Reprint Restock) League of Legends Riftbound TCG: Origins Booster Box (Pre Order)",
+     "title": "League of Legends Riftbound TCG: Origins Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 229.95,
-     "last_restock_alert": 1795834215
+     "last_restock_alert": 1795834215,
+     "unavail_since": 1796773514
     },
     "pokemon-30th-celebration-starter-card-set-treecko-torchic-and-mudkip-japanese": {
      "title": "Pokemon 30th Celebration Starter Card Set - Treecko, Torchic and Mudkip (Japanese)",
@@ -25182,7 +25183,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 48,
    "error_streak": 0,
    "last_error": ""
   },
