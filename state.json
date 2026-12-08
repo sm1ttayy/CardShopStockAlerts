@@ -22370,9 +22370,10 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-display-pre-order": {
      "title": "Riftbound - League of Legends TCG - Spiritforged - Booster Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 189.98,
-     "last_restock_alert": 1795834215
+     "last_restock_alert": 1795834215,
+     "unavail_since": 1796771412
     },
     "league-of-legends-riftbound-tcg-vendetta-vault-pre-order": {
      "title": "League of Legends Riftbound TCG: Vendetta Vault",
@@ -24006,9 +24007,10 @@
     "mtg-universes-beyond-final-fantasy-commander-deck-scions-spellcraft": {
      "title": "MTG - Universes Beyond: Final Fantasy - Commander Deck - Scions & Spellcraft",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 104.95,
-     "last_restock_alert": 1789515049
+     "last_restock_alert": 1789515049,
+     "unavail_since": 1796771415
     },
     "mtg-secrets-of-strixhaven-draft-night-box-pre-order": {
      "title": "MTG - Secrets of Strixhaven - Draft Night Box",
@@ -25180,7 +25182,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 43,
+   "check_cursor": 32,
    "error_streak": 0,
    "last_error": ""
   },
