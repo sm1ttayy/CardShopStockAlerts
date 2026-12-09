@@ -19440,6 +19440,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 69.95
+    },
+    "one-piece-card-game-illustration-box-vol-9": {
+     "title": "One Piece Illustration Box Vol. 9",
+     "game": "One Piece",
+     "available": false,
+     "price": 49.95,
+     "unavail_since": 1796859004
     }
    },
    "baselined": true,
@@ -25304,7 +25311,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 11,
    "error_streak": 0,
    "last_error": ""
   },
