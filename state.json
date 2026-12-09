@@ -25211,10 +25211,17 @@
      "game": "MTG",
      "available": true,
      "price": 234.95
+    },
+    "mtg-zendikar-rising-commander-deck-lands-wrath-1": {
+     "title": "MTG - Zendikar Rising - Commander Deck - Land's Wrath",
+     "game": "MTG",
+     "available": false,
+     "price": 54.95,
+     "unavail_since": 1796783415
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
