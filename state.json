@@ -18489,10 +18489,9 @@
     "unova-poster-collection-sv-black-bolt": {
      "title": "Pokemon SV: Black Bolt Unova Poster Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 37.95,
-     "last_restock_alert": 1792448710,
-     "unavail_since": 1793219412
+     "last_restock_alert": 1796856009
     },
     "ascended-heroes-tech-sticker-collection-gastly": {
      "title": "Ascended Heroes Tech Sticker Collection - Gastly",
@@ -24777,10 +24776,9 @@
     "pokemon-30th-celebration-mew-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mew Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 79.95,
-     "last_restock_alert": 1796076009,
-     "unavail_since": 1796609415
+     "last_restock_alert": 1796856023
     },
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
@@ -25306,7 +25304,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 26,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
