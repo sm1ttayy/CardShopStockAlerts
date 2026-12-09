@@ -16478,7 +16478,7 @@
      "title": "Teenage Mutant Ninja Turtles - Bundle",
      "game": "MTG",
      "available": true,
-     "price": 59.99
+     "price": 44.99
     },
     "ultra-pro-pokemon-9-pocket-portfolio-mega-evolutions-chaos-rising": {
      "title": "Ultra Pro Pokemon: 9-Pocket Portfolio Mega Evolutions - Chaos Rising",
@@ -16826,7 +16826,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Moonshot Games: product 'one-piece-tcg-the-worlds-strongest-warriors-booster-pack' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://superanimestore.com": {
    "products": {
@@ -17812,12 +17812,36 @@
      "game": "One Piece",
      "available": true,
      "price": 48.88
+    },
+    "pokemon-30th-celebration-ex-tin-greninja-ex": {
+     "title": "Pok\u00e9mon 30th Celebration ex Tin [Greninja ex]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 34.99
+    },
+    "pokemon-30th-celebration-ex-tin-sylveon-ex": {
+     "title": "Pok\u00e9mon 30th Celebration ex Tin [Sylveon ex]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 34.99
+    },
+    "pokemon-tcg-mega-forces-tin-mega-darkrai-ex": {
+     "title": "Pokemon TCG Mega Forces Tin [Mega Darkrai ex]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 29.99
+    },
+    "pokemon-tcg-mega-forces-tin-mega-zeraora-ex": {
+     "title": "Pokemon TCG Mega Forces Tin [Mega Zeraora ex]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 29.99
     }
    },
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Anime Store: product 'pokemon-trading-card-game-30th-celebration-ultra-premium-collection-day-me-30th-celebration-30c' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://geekerygames.com": {
    "products": {
@@ -17970,16 +17994,15 @@
      "title": "Riftbound Origins Booster Box",
      "game": "Riftbound",
      "available": true,
-     "price": 159.95,
+     "price": 139.95,
      "last_restock_alert": 1795467017
     },
     "riftbound-unleashed-booster-box-preorder": {
      "title": "Riftbound Unleashed Booster Box",
      "game": "Riftbound",
-     "available": false,
-     "price": 179.95,
-     "last_restock_alert": 1791937813,
-     "unavail_since": 1792028410
+     "available": true,
+     "price": 159.95,
+     "last_restock_alert": 1796852422
     },
     "riftbound-spiritforged-booster-box": {
      "title": "Riftbound Spiritforged Booster Box",
@@ -17992,10 +18015,9 @@
     "riftbound-vendetta-booster-box": {
      "title": "Riftbound Vendetta Booster Box",
      "game": "Riftbound",
-     "available": false,
-     "price": 124.95,
-     "last_restock_alert": 1792445112,
-     "unavail_since": 1792968913
+     "available": true,
+     "price": 109.95,
+     "last_restock_alert": 1796852422
     },
     "riftbound-origins-proving-grounds-box-set": {
      "title": "Riftbound Origins Proving Grounds Box Set",
@@ -18015,10 +18037,9 @@
     "riftbound-vendetta-vault-bundle": {
      "title": "Riftbound Vendetta Vault Bundle",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 37.95,
-     "last_restock_alert": 1790628060,
-     "unavail_since": 1792029311
+     "last_restock_alert": 1796852422
     },
     "riftbound-vendetta-showdown-decks-zed-vs-shen": {
      "title": "Riftbound Vendetta Showdown Decks: Zed vs Shen",
@@ -18868,9 +18889,9 @@
     "pokemon-perfect-order-booster-bundle": {
      "title": "Pokemon Perfect Order Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 34.95,
-     "unavail_since": 1787098513
+     "last_restock_alert": 1796852420
     },
     "marvel-super-heroes-scene-box-set-of-2-preorder": {
      "title": "Marvel Super Heroes Scene Box (Set of 2)",
@@ -19090,10 +19111,9 @@
     "riftbound-radiance-booster-box": {
      "title": "Riftbound Radiance Booster Box",
      "game": "Riftbound",
-     "available": false,
-     "price": 124.95,
-     "last_restock_alert": 1793655919,
-     "unavail_since": 1796678717
+     "available": true,
+     "price": 94.95,
+     "last_restock_alert": 1796852422
     },
     "pokemon-me2-5-ascended-heroes-ex-boxes-set-of-3": {
      "title": "Pokemon ME2.5 Ascended Heroes ex Boxes Set of 3",
@@ -19119,10 +19139,9 @@
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pokemon 30th Celebration Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 57.95,
-     "last_restock_alert": 1795637107,
-     "unavail_since": 1795701315
+     "last_restock_alert": 1796852419
     },
     "foundations-wretched-ranks-commander-deck-preorder": {
      "title": "Foundations Wretched Ranks Commander Deck",
@@ -19275,9 +19294,10 @@
     "pokemon-30th-ultra-premium-collection-night": {
      "title": "Pokemon 30th Ultra-Premium Collection - Night",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 339.95,
-     "last_restock_alert": 1795467013
+     "last_restock_alert": 1795467013,
+     "unavail_since": 1796852421
     },
     "pokemon-mega-battle-deck-mega-diancie-ex": {
      "title": "Pokemon Mega Battle Deck: Mega Diancie ex",
@@ -19422,7 +19442,7 @@
    "baselined": true,
    "check_cursor": 2,
    "error_streak": 0,
-   "last_error": "Geekery Games: product 'edge-of-eternities-commander-deck-bundle-preorder' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://store.401games.ca": {
    "products": {
@@ -22815,10 +22835,9 @@
     "mtg-magic-the-gathering-foundations-commander-deck-bundle-pre-order": {
      "title": "MTG Magic: The Gathering Foundations Commander Deck Bundle",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 209.95,
-     "last_restock_alert": 1796443213,
-     "unavail_since": 1796443813
+     "last_restock_alert": 1796852425
     },
     "magic-the-gathering-lorwyn-eclipsed-commander-deck-bundle-set-of-2-pre-order": {
      "title": "Magic The Gathering - Lorwyn Eclipsed - Commander Deck Bundle Set Of 2",
@@ -24762,10 +24781,9 @@
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 79.95,
-     "last_restock_alert": 1796764211,
-     "unavail_since": 1796775616
+     "last_restock_alert": 1796852421
     },
     "mtg-commander-masters-english-set-booster-box-pre-order-1": {
      "title": "MTG - Commander Masters - English Set Booster Box",
@@ -25284,9 +25302,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 46,
    "error_streak": 0,
-   "last_error": "Hobbiesville: product 'league-of-legends-riftbound-tcg-vendetta-vault-pre-order' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.fusiongamingonline.com": {
    "products": {
@@ -28771,7 +28789,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "PokeRand: product 'pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://common-lands.com": {
    "products": {
@@ -28779,7 +28797,7 @@
      "title": "Riftbound Origins Booster Display",
      "game": "Riftbound",
      "available": true,
-     "price": 164.75,
+     "price": 144.99,
      "last_restock_alert": 1795206031
     },
     "prb-01-one-piece-card-the-best-booster-box-jp": {
@@ -28889,7 +28907,7 @@
      "title": "Pitch Black Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 179.75,
+     "price": 178.99,
      "last_restock_alert": 1792852845
     },
     "adventure-on-kamis-island-booster-box": {
@@ -29089,7 +29107,7 @@
      "title": "Carrying On His Will Booster Box [OP13]",
      "game": "One Piece",
      "available": true,
-     "price": 392.75,
+     "price": 389.99,
      "last_restock_alert": 1796764221
     },
     "black-bolt-booster-box": {
@@ -29228,7 +29246,7 @@
      "title": "Paramount War Booster Box [OP02]",
      "game": "One Piece",
      "available": true,
-     "price": 419.75,
+     "price": 414.75,
      "last_restock_alert": 1796764221
     },
     "premium-booster-booster-box-prb01": {
@@ -29679,7 +29697,7 @@
      "title": "Obsidian Flames Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 376.75,
+     "price": 375.99,
      "last_restock_alert": 1792852845
     },
     "final-fantasy-play-booster-box": {
@@ -29766,7 +29784,7 @@
      "title": "Scarlet & Violet Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 304.25,
+     "price": 304.75,
      "last_restock_alert": 1792852845
     },
     "cosmic-eclipse-booster-box": {
@@ -29780,7 +29798,7 @@
      "title": "Prismatic Evolutions Super-Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 256.75,
+     "price": 248.49,
      "last_restock_alert": 1788207114
     },
     "crimson-invasion-booster-box": {
@@ -30065,7 +30083,7 @@
      "title": "One Piece Double Pack Set Vol. 11",
      "game": "One Piece",
      "available": true,
-     "price": 30.99,
+     "price": 31.75,
      "last_restock_alert": 1793052639
     },
     "double-pack-set-volume-5": {
@@ -30130,13 +30148,13 @@
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 132.75
+     "price": 132.49
     },
     "destined-rivals-elite-trainer-box": {
      "title": "Destined Rivals Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 171.75
+     "price": 110.75
     },
     "pokemon-scarlet-violet-151-booster-bundle": {
      "title": "151 Booster Bundle",
@@ -30148,13 +30166,13 @@
      "title": "Chaos Rising Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 36.75
+     "price": 39.75
     },
     "prismatic-evolutions-booster-bundle": {
      "title": "Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 77.75
+     "price": 73.99
     },
     "ascended-heroes-booster-bundle": {
      "title": "Ascended Heroes Booster Bundle",
@@ -30246,7 +30264,7 @@
      "title": "Pitch Black Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 40.75,
+     "price": 41.75,
      "last_restock_alert": 1789084248
     },
     "riftbound-worlds-bundle-2025": {
@@ -30329,7 +30347,7 @@
      "title": "Marvel Super Heroes Play Booster Bundle",
      "game": "MTG",
      "available": true,
-     "price": 46.75,
+     "price": 45.75,
      "last_restock_alert": 1796679937
     },
     "final-fantasy-gift-bundle": {
@@ -30419,7 +30437,7 @@
      "title": "Pokemon Day 2026 Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 38.25
+     "price": 37.99
     },
     "destined-rivals-pokemon-center-elite-trainer-box": {
      "title": "Destined Rivals Pokemon Center Elite Trainer Box",
@@ -30536,7 +30554,7 @@
      "title": "Sword & Shield Ultra-Premium Collection [Charizard]",
      "game": "Pokemon",
      "available": true,
-     "price": 554.49
+     "price": 579.99
     },
     "twilight-masquerade-booster-box-case": {
      "title": "Twilight Masquerade Booster Box Case",
@@ -30549,7 +30567,7 @@
      "title": "Perfect Order Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 36.75
+     "price": 37.75
     },
     "adventures-in-the-forgotten-realms-bundle-gift-edition": {
      "title": "Adventures in the Forgotten Realms - Bundle Gift Edition",
@@ -30607,7 +30625,7 @@
      "title": "Surging Sparks Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 72.75,
+     "price": 71.99,
      "last_restock_alert": 1792852850
     },
     "dungeons-of-death-commander-deck": {
@@ -30831,7 +30849,7 @@
      "title": "Charizard ex Super-Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 119.99
+     "price": 131.75
     },
     "storm-emeralda-booster-box": {
      "title": "Storm Emeralda Booster Box",
@@ -31154,13 +31172,13 @@
      "title": "Black Bolt Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 99.75
+     "price": 101.25
     },
     "surging-sparks-elite-trainer-box": {
      "title": "Surging Sparks Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 128.99
+     "price": 131.75
     },
     "ascended-heroes-first-partners-deluxe-pin-collection": {
      "title": "Ascended Heroes First Partners Deluxe Pin Collection",
@@ -31197,7 +31215,7 @@
      "title": "Iono's Bellibolt ex Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 62.75
+     "price": 52.49
     },
     "spiritforged-booster-display": {
      "title": "Spiritforged Booster Display",
@@ -31497,14 +31515,14 @@
      "title": "White Flare Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 85.75,
+     "price": 89.75,
      "last_restock_alert": 1789592443
     },
     "mega-evolution-booster-bundle": {
      "title": "Mega Evolution Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 63.75
+     "price": 64.75
     },
     "pokemon-celebrations-deluxe-pin-collection-zacian-lv-x": {
      "title": "Celebrations Deluxe Pin Collection [Zacian LV. X]",
@@ -31603,7 +31621,7 @@
      "title": "30th Celebration Tin [Sylveon ex]",
      "game": "Pokemon",
      "available": true,
-     "price": 38.75,
+     "price": 38.49,
      "last_restock_alert": 1794063357
     },
     "30th-celebration-sylveon-ex-box": {
@@ -31682,7 +31700,7 @@
      "title": "One Piece Heroines Edition Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 265.75,
+     "price": 264.99,
      "last_restock_alert": 1792699549,
      "unavail_since": 1792966821
     },
@@ -31773,7 +31791,7 @@
      "title": "Black Bolt Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 176.75
+     "price": 157.75
     },
     "phantasmal-flames-elite-trainer-box": {
      "title": "Phantasmal Flames Elite Trainer Box",
@@ -31908,7 +31926,7 @@
      "title": "Reality Fracture Secret Lair Bundle",
      "game": "MTG",
      "available": false,
-     "price": 117.75,
+     "price": 126.75,
      "unavail_since": 1795801536
     },
     "celebrations-mini-tin-1x-assorted-art": {
@@ -31941,7 +31959,7 @@
      "title": "Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 49.75
+     "price": 50.75
     },
     "30th-celebration-booster-bundle-wave-2": {
      "title": "30th Celebration Booster Bundle - Wave 2",
@@ -32057,7 +32075,7 @@
      "title": "30th Celebration Mini Tin [Lapras]",
      "game": "Pokemon",
      "available": true,
-     "price": 23.25
+     "price": 21.99
     },
     "30th-celebration-mini-tin-mewtwo": {
      "title": "30th Celebration Mini Tin [Mewtwo]",
@@ -32096,7 +32114,7 @@
      "title": "Foundations Commander Deck - Reign of Dragons",
      "game": "MTG",
      "available": true,
-     "price": 52.25
+     "price": 51.75
     },
     "pokemon-celebrations-collector-chest": {
      "title": "Celebrations Collector Chest",
@@ -32114,7 +32132,7 @@
      "title": "Celebrations Collection Box [Lance's Charizard V]",
      "game": "Pokemon",
      "available": true,
-     "price": 133.75
+     "price": 131.99
     },
     "magic-the-gathering-mutant-menace-commander-deck": {
      "title": "Mutant Menace Commander Deck",
@@ -32134,7 +32152,7 @@
      "title": "30th Celebration Mini Tin [Greninja]",
      "game": "Pokemon",
      "available": true,
-     "price": 21.25
+     "price": 22.75
     },
     "foundations-commander-deck-calling-all-angels": {
      "title": "Foundations Commander Deck - Calling All Angels",
@@ -32158,7 +32176,7 @@
      "title": "Foundations Commander Deck - Wretched Ranks",
      "game": "MTG",
      "available": true,
-     "price": 36.49
+     "price": 35.49
     },
     "mega-evolutions-pokemon-center-elite-trainer-box-lucario": {
      "title": "Mega Evolutions Pokemon Center Elite Trainer Box [Lucario]",
@@ -32189,7 +32207,7 @@
      "title": "Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 189.49,
+     "price": 189.25,
      "last_restock_alert": 1793915554
     },
     "streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -32232,7 +32250,7 @@
      "title": "The World's Strongest Warriors Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 263.75,
+     "price": 257.75,
      "unavail_since": 1794755123
     },
     "radiance-showdown-decks-evelynn-vs-seraphine": {
@@ -32357,7 +32375,7 @@
      "title": "Shining Legends Pin Collection [Pikachu]",
      "game": "Pokemon",
      "available": false,
-     "price": 649.75,
+     "price": 649.99,
      "unavail_since": 1793494224
     },
     "starter-deck-5-film-edition": {
@@ -32377,7 +32395,7 @@
      "title": "Star Trek Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 108.75
+     "price": 109.75
     },
     "tarkir-dragonstorm-commander-deck-mardu-surge": {
      "title": "Tarkir: Dragonstorm Commander Deck - Mardu Surge",
@@ -32419,7 +32437,7 @@
      "title": "Star Trek Commander Deck - Federation Fleet",
      "game": "MTG",
      "available": true,
-     "price": 46.25
+     "price": 44.75
     },
     "star-trek-commander-deck-klingon-fury": {
      "title": "Star Trek Commander Deck - Klingon Fury",
@@ -32509,7 +32527,7 @@
      "title": "Teenage Mutant Ninja Turtles - Pizza Bundle",
      "game": "MTG",
      "available": true,
-     "price": 89.75
+     "price": 89.25
     },
     "secrets-of-strixhaven-commander-deck-lorehold-spirit": {
      "title": "Secrets of Strixhaven Commander Deck - Lorehold Spirit",
@@ -32527,13 +32545,13 @@
      "title": "Gift of the Rift Bundle",
      "game": "Riftbound",
      "available": true,
-     "price": 117.75
+     "price": 114.75
     },
     "extra-booster-one-piece-heroines-edition-vol-2-booster-box": {
      "title": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
      "game": "One Piece",
      "available": true,
-     "price": 183.99,
+     "price": 183.75,
      "last_restock_alert": 1796764221
     },
     "unova-victini-illustration-collection": {
@@ -32546,7 +32564,7 @@
      "title": "Edge of Eternities - Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 207.49
+     "price": 210.75
     },
     "paramount-war-booster-pack": {
      "title": "Paramount War - Booster Pack",
@@ -32558,13 +32576,61 @@
      "title": "30th Celebration Mini Tin [Day Pikachu]",
      "game": "Pokemon",
      "available": true,
-     "price": 24.25
+     "price": 22.99
+    },
+    "delta-reign-elite-trainer-box": {
+     "title": "Delta Reign Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 76.25
+    },
+    "pokemon-journey-together-elite-trainer-box": {
+     "title": "Journey Together Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 139.75
+    },
+    "white-flare-elite-trainer-box": {
+     "title": "White Flare Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 144.75
+    },
+    "pokemon-s-y-paldea-evolved-elite-trainer-box": {
+     "title": "Paldea Evolved Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 205.99
+    },
+    "pokemon-shining-fates-elite-trainer-box": {
+     "title": "Shining Fates Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 154.75
+    },
+    "mega-venusaur-ex-premium-collection": {
+     "title": "Mega Venusaur EX Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 71.99
+    },
+    "pokemon-charizard-ex-premium-collection": {
+     "title": "Charizard ex Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 102.75
+    },
+    "secrets-of-strixhaven-bundle": {
+     "title": "Secrets of Strixhaven - Bundle",
+     "game": "MTG",
+     "available": true,
+     "price": 54.49
     }
    },
    "baselined": true,
    "check_cursor": 5,
-   "error_streak": 1,
-   "last_error": "Common Lands: product 'commander-legends-battle-for-baldurs-gate-party-time-commander-deck' failed: HTTP Error 429: Too Many Requests"
+   "error_streak": 0,
+   "last_error": ""
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -34023,7 +34089,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: HTTP Error 429: Too Many Requests",
+   "last_error": "",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -34768,8 +34834,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 1,
-   "last_error": " Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 429: Too Many Requests",
+   "error_streak": 0,
+   "last_error": "",
    "check_cursor": 0
   }
  }
