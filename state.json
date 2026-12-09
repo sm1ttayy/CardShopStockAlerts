@@ -18388,10 +18388,9 @@
     "journey-together-booster-bundle": {
      "title": "Journey Together Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 47.95,
-     "last_restock_alert": 1785333911,
-     "unavail_since": 1785337812
+     "available": true,
+     "price": 44.95,
+     "last_restock_alert": 1796788507
     },
     "ascended-heroes-booster-bundle": {
      "title": "Ascended Heroes Booster Bundle",
@@ -25234,7 +25233,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 14,
+   "check_cursor": 54,
    "error_streak": 0,
    "last_error": ""
   },
