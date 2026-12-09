@@ -24322,8 +24322,9 @@
     "mtg-commander-2019-deck-faceless-menace": {
      "title": "MTG - Commander 2019 Deck - Faceless Menace",
      "game": "MTG",
-     "available": true,
-     "price": 74.95
+     "available": false,
+     "price": 74.95,
+     "unavail_since": 1796782814
     },
     "one-piece-card-game-devil-fruits-collection-vol-3-pre-order": {
      "title": "One Piece Card Game - Devil Fruits Collection Vol.3",
@@ -25213,7 +25214,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
