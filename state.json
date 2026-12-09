@@ -23570,9 +23570,10 @@
     "mtg-starter-commander-deck-draconic-destruction": {
      "title": "MTG - Starter Commander Deck - Draconic Destruction",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 49.95,
-     "last_restock_alert": 1792786876
+     "last_restock_alert": 1792786876,
+     "unavail_since": 1796774719
     },
     "mtg-lord-of-the-rings-commander-deck-elvin-council-pre-order": {
      "title": "MTG - Lord Of The Rings Commander Deck - Elven Council",
@@ -24822,7 +24823,7 @@
      "title": "MTG - Tarkir: Dragonstorm - Commander Decks - Jeskai Striker",
      "game": "MTG",
      "available": true,
-     "price": 53.96
+     "price": 59.95
     },
     "mtg-lorwyn-eclipsed-commander-deck-dance-of-the-elements": {
      "title": "MTG - Lorwyn Eclipsed - Commander Deck - Dance Of The Elements",
@@ -25183,7 +25184,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 16,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28663,7 +28664,7 @@
      "title": "Black Bolt Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 115.8,
+     "price": 118.68,
      "unavail_since": 1796418914
     }
    },
