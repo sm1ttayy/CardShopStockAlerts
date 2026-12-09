@@ -17871,9 +17871,9 @@
     "pokemon-me04-chaos-rising-elite-trainer-box": {
      "title": "Pokemon ME04 Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 69.95,
-     "unavail_since": 1785187220
+     "last_restock_alert": 1796788208
     },
     "pokemon-perfect-order-elite-trainer-box": {
      "title": "Pokemon Perfect Order Elite Trainer Box",
@@ -25234,7 +25234,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 29,
+   "check_cursor": 14,
    "error_streak": 0,
    "last_error": ""
   },
