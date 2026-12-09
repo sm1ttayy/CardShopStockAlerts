@@ -17836,6 +17836,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 29.99
+    },
+    "spider-man-marvel-legends-magic-the-gathering-man-wolf-6-inch-action-figure-and-card": {
+     "title": "Marvel Legends x Magic: The Gathering 6\" Figure - Select Figure(s)",
+     "game": "MTG",
+     "available": true,
+     "price": 42.99
     }
    },
    "baselined": true,
@@ -18485,7 +18491,7 @@
      "title": "Pokemon SV: Black Bolt Unova Poster Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 40.95,
+     "price": 37.95,
      "last_restock_alert": 1792448710,
      "unavail_since": 1793219412
     },
@@ -19320,9 +19326,10 @@
     "pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 79.95,
-     "last_restock_alert": 1796342410
+     "last_restock_alert": 1796342410,
+     "unavail_since": 1796852710
     },
     "star-trek-scene-box-set-of-2-preorder": {
      "title": "Star Trek Scene Box Set of 2",
@@ -25302,7 +25309,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28878,7 +28885,7 @@
      "title": "The Time of Battle Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 186.25,
+     "price": 179.75,
      "last_restock_alert": 1792699549,
      "unavail_since": 1793400018
     },
@@ -31501,7 +31508,7 @@
      "title": "Journey Into Nyx - Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 249.75,
+     "price": 249.49,
      "unavail_since": 1793839246
     },
     "uta-collection": {
@@ -31887,7 +31894,7 @@
      "title": "30th Celebration Knock Out Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 22.75,
+     "price": 22.49,
      "last_restock_alert": 1793150439,
      "unavail_since": 1796679340
     },
