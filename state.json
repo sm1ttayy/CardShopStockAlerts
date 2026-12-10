@@ -1924,12 +1924,18 @@
      "available": false,
      "price": 95.92,
      "unavail_since": 1796515932
+    },
+    "pokemon-charizard-ex-special-collection-box": {
+     "title": "Pokemon Charizard ex Special Collection Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 36.99
     }
    },
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'mtg-throne-of-eldraine-draft-booster-display-mtg-sealed' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -4537,7 +4543,7 @@
      "title": "Black Bolt Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 97.0,
+     "price": 95.0,
      "last_restock_alert": 1790085914
     },
     "one-piece-tin-pack-set-vol-2-set-of-3-ts02": {
@@ -4951,8 +4957,9 @@
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon: 30th Celebration - Booster Bundle",
      "game": "Pokemon",
-     "available": true,
-     "price": 62.0
+     "available": false,
+     "price": 62.0,
+     "unavail_since": 1796877635
     },
     "preorder-pokemon-30th-celebration-ultra-premium-collection-night": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Night]",
@@ -5058,9 +5065,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 38,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'starter-deck-01-straw-hat-crew-st-01' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -5194,10 +5201,10 @@
      "price": 341.0
     },
     "pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box-pre-order": {
-     "title": "Pokemon TCG: Mega Evolution - Chaos Rising Elite Trainer Box (SALE)",
+     "title": "Pokemon TCG: Mega Evolution - Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 60.0
+     "price": 80.0
     },
     "pokemon-scarlet-and-violet-prismatic-evolutions-elite-trainer-box-pre-order": {
      "title": "Pokemon: Scarlet and Violet - Prismatic Evolutions Elite Trainer Box (SALE)",
@@ -5216,7 +5223,7 @@
      "title": "Pokemon TCG: Mega Evolution - Perfect Order Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 77.0,
+     "price": 75.0,
      "last_restock_alert": 1790321892
     },
     "pkm_ss_evolvskies_elite_gvse": {
@@ -5834,7 +5841,7 @@
      "title": "Pokemon TCG: Mega Evolution - Pitch Black Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 76.0,
+     "price": 80.0,
      "last_restock_alert": 1784313939
     },
     "pokemon-tcg-mega-evolution-pitch-black-checklane-blister-slowpoke-pre-order": {
@@ -5924,7 +5931,7 @@
      "title": "Pokemon TCG: Mega Evolution - Perfect Order Booster Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 170.0
+     "price": 175.0
     },
     "magic-the-gathering-avatar-the-last-airbender-jumpstart-booster-box": {
      "title": "Magic the Gathering: Avatar: The Last Airbender Jumpstart Booster Box (SALE)",
@@ -5985,9 +5992,9 @@
     "pokemon-tcg-mega-evolution-booster-box-pre-order-1": {
      "title": "Pokemon TCG: Mega Evolution - Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 317.0,
-     "unavail_since": 1784083329
+     "available": true,
+     "price": 304.0,
+     "last_restock_alert": 1796877634
     },
     "pokemon-tcg-mega-evolution-booster-box-pre-order": {
      "title": "Pokemon TCG: Mega Evolution - Enhanced Booster Box",
@@ -6039,12 +6046,11 @@
      "unavail_since": 1784083329
     },
     "pokemon-tcg-scarlet-and-violet-destined-rivals-booster-box-pre-order": {
-     "title": "Pokemon TCG: Scarlet and Violet - Destined Rivals Booster Box",
+     "title": "Pokemon TCG: Scarlet and Violet - Destined Rivals Booster Box (SALE)",
      "game": "Pokemon",
-     "available": false,
-     "price": 499.0,
-     "last_restock_alert": 1785929605,
-     "unavail_since": 1788356672
+     "available": true,
+     "price": 400.0,
+     "last_restock_alert": 1796877634
     },
     "pokemon-heat-wave-arena-japanese-booster-box": {
      "title": "Pokemon: Heat Wave Arena (Japanese) Booster Box",
@@ -6638,7 +6644,7 @@
      "title": "Pokemon Scarlet and Violet: Surging Sparks Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 134.0
+     "price": 140.0
     },
     "pokemon-scarlet-and-violet-journey-together-elite-trainer-box-pre-order": {
      "title": "Pokemon Scarlet and Violet: Journey Together Elite Trainer Box",
@@ -7297,12 +7303,24 @@
      "game": "Pokemon",
      "available": true,
      "price": 48.0
+    },
+    "pokemon-tcg-mega-evolution-phantasmal-flames-elite-trainer-box-pre-order": {
+     "title": "Pokemon TCG: Mega Evolution - Phantasmal Flames Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 170.0
+    },
+    "pkm_sv_paldevolve_etb": {
+     "title": "Pokemon TCG: Scarlet and Violet - Paldea Evolved Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 230.0
     }
    },
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-league-of-legends-tcg-vendetta-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -7524,7 +7542,7 @@
      "title": "Pokemon Scarlet & Violet Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 189.75
+     "price": 119.75
     },
     "pokemon-sword-shield-chilling-reign-pokemon-center-elite-trainer-box-shadow-rider-calyrex": {
      "title": "Pokemon Sword & Shield Chilling Reign Elite Trainer Box",
@@ -9937,12 +9955,18 @@
      "game": "One Piece",
      "available": true,
      "price": 49.75
+    },
+    "pok-mon-brilliant-stars-etb-box": {
+     "title": "Pokemon Sword & Shield Brilliant Stars Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 199.75
     }
    },
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-10' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -10045,7 +10069,7 @@
      "title": "Pokemon Mega Evolution - Perfect Order Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 122.99
+     "price": 64.99
     },
     "pokemon-mega-evolution-pitch-black-elite-trainer-box-presale": {
      "title": "Pokemon Mega Evolution - Pitch Black Elite Trainer Box",
@@ -10917,7 +10941,7 @@
      "title": "Pokemon Mega Evolution - Pitch Black Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 74.99,
+     "price": 79.99,
      "last_restock_alert": 1796433397
     },
     "pokemon-mega-evolution-pitch-black-booster-bundle": {
@@ -11836,7 +11860,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13240,7 +13264,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -14046,7 +14070,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: sweep page 1 failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -14882,10 +14906,9 @@
     "one-piece-tcg-the-worlds-strongest-warriors-booster-display": {
      "title": "One Piece TCG: The World's Strongest Warriors: Booster Display",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 264.99,
-     "last_restock_alert": 1796780779,
-     "unavail_since": 1796823812
+     "last_restock_alert": 1796877631
     },
     "magic-the-gathering-star-trek-play-booster-display": {
      "title": "Magic the Gathering: Star Trek: Play Booster Display",
@@ -16069,17 +16092,16 @@
     "pokemon-tcg-delta-reign-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 64.99,
-     "unavail_since": 1795023409
+     "last_restock_alert": 1796877634
     },
     "pokemon-tcg-delta-reign-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 41.99,
-     "last_restock_alert": 1795579442,
-     "unavail_since": 1796597862
+     "last_restock_alert": 1796877635
     },
     "pokemon-tcg-unova-poster-collection": {
      "title": "Pok\u00e9mon TCG: Unova Poster Collection",
@@ -16165,7 +16187,7 @@
    "baselined": true,
    "check_cursor": 21,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'pokemon-tcg-30th-celebration-ex-tin' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
