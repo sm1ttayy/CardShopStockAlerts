@@ -22353,10 +22353,9 @@
     "pre-order-pokemon-tcg-pokemon-go-elite-trainer-box-summer-2022": {
      "title": "Pokemon TCG - Pokemon GO Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 239.95,
-     "last_restock_alert": 1795795212,
-     "unavail_since": 1795795512
+     "last_restock_alert": 1796862062
     },
     "pokemon-paldean-fates-booster-bundle-pre-order": {
      "title": "Pokemon Paldean Fates Booster Bundle",
@@ -25318,7 +25317,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
