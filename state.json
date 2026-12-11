@@ -1070,7 +1070,7 @@
      "unavail_since": 1784083333
     },
     "one-piece-tcg-ib-09-illustration-box-vol-9-english": {
-     "title": "One Piece TCG: [IB-09] Illustration Box Vol. 9 [English] (Pre-Order)",
+     "title": "One Piece TCG: [IB-09] Illustration Box Vol. 9 [English]",
      "game": "One Piece",
      "available": false,
      "price": 22.99,
@@ -1093,7 +1093,7 @@
      "note": "Illustration Box Vol. 8 @ $22.99 (releases 7/31)"
     },
     "one-piece-tcg-ib-10-illustration-box-vol-10-english": {
-     "title": "One Piece TCG: [IB-10] Illustration Box Vol. 10 [English] (Pre-Order)",
+     "title": "One Piece TCG: [IB-10] Illustration Box Vol. 10 [English]",
      "game": "One Piece",
      "available": false,
      "price": 22.99,
@@ -4026,7 +4026,7 @@
      "title": "Starter Deck 20: YELLOW Charlotte Katakuri [ST-20]",
      "game": "One Piece",
      "available": false,
-     "price": 50.0,
+     "price": 45.0,
      "unavail_since": 1784083331
     },
     "starter-deck-24-green-jewelry-bonney": {
@@ -5073,7 +5073,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 44,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5552,7 +5552,7 @@
      "title": "One Piece TCG: Starter Deck - Black Marshall (ST-27)",
      "game": "One Piece",
      "available": true,
-     "price": 38.0
+     "price": 30.0
     },
     "one-piece-tcg-starter-deck-st-25-pre-order": {
      "title": "One Piece TCG: Starter Deck - Blue Buggy (ST-25)",
@@ -6464,7 +6464,7 @@
      "title": "One Piece TCG: Purple Charlotte Katakuri Starter Deck EX (ST-34)",
      "game": "One Piece",
      "available": true,
-     "price": 22.0
+     "price": 21.0
     },
     "one-piece-tcg-illustration-box-volume-8": {
      "title": "One Piece TCG: Illustration Box Volume 8",
@@ -14920,10 +14920,9 @@
     "one-piece-tcg-the-worlds-strongest-warriors-booster-display": {
      "title": "One Piece TCG: The World's Strongest Warriors: Booster Display",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 264.99,
-     "last_restock_alert": 1796877631,
-     "unavail_since": 1796933921
+     "last_restock_alert": 1796984720
     },
     "magic-the-gathering-star-trek-play-booster-display": {
      "title": "Magic the Gathering: Star Trek: Play Booster Display",
@@ -15000,9 +14999,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 244.99,
-     "last_restock_alert": 1796780779
+     "last_restock_alert": 1796780779,
+     "unavail_since": 1796984720
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -15547,10 +15547,9 @@
     "one-piece-tcg-the-dominance-of-god-booster-display": {
      "title": "One Piece TCG: The Dominance of God: Booster Display",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 189.99,
-     "last_restock_alert": 1795766696,
-     "unavail_since": 1796006176
+     "last_restock_alert": 1796984720
     },
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
@@ -16200,7 +16199,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 6,
    "error_streak": 0,
    "last_error": ""
   },
