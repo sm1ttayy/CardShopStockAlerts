@@ -22073,9 +22073,10 @@
     "riftbound-league-of-legends-gift-of-the-rift": {
      "title": "Riftbound: League of Legends - Gift of the Rift",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 179.95,
-     "last_restock_alert": 1796416218
+     "last_restock_alert": 1796416218,
+     "unavail_since": 1796956510
     },
     "mtg-streets-of-new-capenna-commander-deck-maestros-massacre": {
      "title": "MTG - Streets of New Capenna - Commander Deck - Maestros Massacre",
@@ -25421,7 +25422,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
