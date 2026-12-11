@@ -3030,9 +3030,10 @@
     "modern-horizons-3-play-booster-box": {
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 300.0,
-     "last_restock_alert": 1796579970
+     "last_restock_alert": 1796579970,
+     "unavail_since": 1796957072
     },
     "modern-horizons-3-collector-booster-box": {
      "title": "Modern Horizons 3 Collector Booster Box",
@@ -5072,7 +5073,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 32,
+   "check_cursor": 4,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7085,7 +7086,7 @@
      "title": "Riftbound League of Legends TCG: Radiance Booster Box",
      "game": "Riftbound",
      "available": false,
-     "price": 104.0,
+     "price": 98.0,
      "last_restock_alert": 1795551262,
      "unavail_since": 1796579969
     },
@@ -7322,6 +7323,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 230.0
+    },
+    "magic-the-gathering-star-trek-play-booster-box-sale": {
+     "title": "Magic The Gathering: Star Trek Play Booster Box (SALE)",
+     "game": "MTG",
+     "available": true,
+     "price": 90.0
     }
    },
    "baselined": true,
@@ -16193,7 +16200,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 17,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
