@@ -25564,7 +25564,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 44,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31896,9 +31896,10 @@
     "30th-celebration-tin-sylveon-ex": {
      "title": "30th Celebration Tin [Sylveon ex]",
      "game": "Pokemon",
-     "available": true,
-     "price": 38.49,
-     "last_restock_alert": 1794063357
+     "available": false,
+     "price": 36.49,
+     "last_restock_alert": 1794063357,
+     "unavail_since": 1797119422
     },
     "30th-celebration-sylveon-ex-box": {
      "title": "30th Celebration Sylveon ex Box",
