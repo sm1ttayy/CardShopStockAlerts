@@ -25565,7 +25565,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 48,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32900,8 +32900,9 @@
     "secrets-of-strixhaven-bundle": {
      "title": "Secrets of Strixhaven - Bundle",
      "game": "MTG",
-     "available": true,
-     "price": 54.49
+     "available": false,
+     "price": 54.49,
+     "unavail_since": 1797115225
     },
     "pokemon-swsh-crown-zenith-booster-bundle": {
      "title": "Crown Zenith Booster Bundle",
