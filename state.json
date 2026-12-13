@@ -930,10 +930,9 @@
     "riftbound-tcg-league-of-legends-radiance-display-box": {
      "title": "Riftbound TCG: League of Legends: Radiance - Display Box",
      "game": "Riftbound",
-     "available": false,
-     "price": 92.55,
-     "last_restock_alert": 1793835189,
-     "unavail_since": 1795313020
+     "available": true,
+     "price": 86.68,
+     "last_restock_alert": 1797148543
     },
     "one-piece-tcg-op-18-title-tba-display-box-english": {
      "title": "One Piece TCG: [OP-18] TITLE TBA - Display Box [English] (Pre-Order)",
@@ -1929,6 +1928,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 36.99
+    },
+    "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
+     "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
+     "game": "Riftbound",
+     "available": false,
+     "price": 97.68,
+     "unavail_since": 1797148543
     }
    },
    "baselined": true,
@@ -2042,7 +2048,7 @@
      "title": "Riftbound: League of Legends TCG - Vendetta Vault",
      "game": "Riftbound",
      "available": true,
-     "price": 37.0,
+     "price": 39.0,
      "last_restock_alert": 1793413887
     },
     "riftbound-league-of-legends-tcg-vendetta-showdown-decks-zed-vs-shen": {
@@ -2055,9 +2061,9 @@
     "riftbound-league-of-legends-tcg-unleashed-champion-deck-vex": {
      "title": "Riftbound: League of Legends TCG - Unleashed Champion Deck [Vex]",
      "game": "Riftbound",
-     "available": false,
-     "price": 23.0,
-     "unavail_since": 1784083329
+     "available": true,
+     "price": 30.0,
+     "last_restock_alert": 1797148543
     },
     "riftbound-league-of-legends-tcg-origins-champion-deck-viktor": {
      "title": "Riftbound: League of Legends TCG - Origins Champion Deck [Viktor]",
@@ -2436,8 +2442,9 @@
     "one-piece-booster-box-op11": {
      "title": "One Piece A Fist of Divine Speed Booster Box [OP11]",
      "game": "One Piece",
-     "available": true,
-     "price": 475.0
+     "available": false,
+     "price": 475.0,
+     "unavail_since": 1797148538
     },
     "magic-the-gathering-final-fantasy-collector-booster-box": {
      "title": "Magic: The Gathering Final Fantasy Collector Booster Box",
@@ -4142,7 +4149,7 @@
      "title": "Mega Evolution: Perfect Order - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 65.0
+     "price": 63.0
     },
     "mega-evolution-elite-trainer-box": {
      "title": "Mega Evolution Elite Trainer Box [Gardevoir]",
@@ -4405,7 +4412,7 @@
      "title": "Riftbound: League of Legends TCG - Proving Grounds",
      "game": "Riftbound",
      "available": true,
-     "price": 45.0,
+     "price": 48.0,
      "last_restock_alert": 1795313020
     },
     "magic-the-gathering-aetherdrift-bundle": {
@@ -4547,7 +4554,7 @@
      "title": "One Piece - Tin Pack Set Vol. 2 [Set Of 3] [TS02]",
      "game": "One Piece",
      "available": true,
-     "price": 145.0
+     "price": 140.0
     },
     "starter-deck-ex-30-luffy-ace-st-30-one-piece": {
      "title": "One Piece: Starter Deck EX 30 - Luffy & Ace [ST-30]",
@@ -4743,9 +4750,9 @@
     "riftbound-league-of-legends-tcg-spiritforged-champion-deck-fiora": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Champion Deck [Fiora]",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 35.0,
-     "unavail_since": 1790096508
+     "last_restock_alert": 1797148543
     },
     "magic-the-gathering-lorwyn-eclipsed-bundle": {
      "title": "Magic: The Gathering - Lorwyn Eclipsed Bundle",
@@ -4853,7 +4860,7 @@
      "title": "Riftbound: League of Legends TCG - Radiance Showdown Deck [Evelynn vs Seraphine]",
      "game": "Riftbound",
      "available": true,
-     "price": 22.0
+     "price": 18.0
     },
     "riftbound-league-of-legends-tcg-radiance-vault-bundle": {
      "title": "Riftbound: League of Legends TCG - Radiance Vault Bundle",
@@ -5033,7 +5040,7 @@
      "title": "Pokemon: Charizard ex Special Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 40.0
+     "price": 38.0
     },
     "ultra-deck-the-three-captains-st-10": {
      "title": "Ultra Deck: The Three Captains [ST-10]",
@@ -5077,7 +5084,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5241,9 +5248,8 @@
     "pkm_ss_evolvskies_elite_gvse": {
      "title": "Pokemon TCG: Sword and Shield - Evolving Skies Elite Trainer Box (Glaceon/Vaporeon/Sylveon/Espeon)",
      "game": "Pokemon",
-     "available": false,
-     "price": 525.0,
-     "unavail_since": 1784083329
+     "available": true,
+     "price": 525.0
     },
     "pkm_go_etb": {
      "title": "Pokemon TCG: Pokemon GO Elite Trainer Box",
@@ -5332,9 +5338,10 @@
     "riftbound-tcg-league-of-legends-booster-box-pre-order": {
      "title": "Riftbound TCG: League of Legends Booster Box",
      "game": "Riftbound",
-     "available": true,
-     "price": 233.0,
-     "last_restock_alert": 1792531876
+     "available": false,
+     "price": 158.0,
+     "last_restock_alert": 1792531876,
+     "unavail_since": 1797148544
     },
     "riftbound-tcg-league-of-legends-spiritforged-booster-box-chinese": {
      "title": "Riftbound TCG: League of Legends Spiritforged Booster Box (Chinese)",
@@ -6506,7 +6513,7 @@
      "title": "Riftbound League of Legends TCG: Vendetta Vault Bundle",
      "game": "Riftbound",
      "available": false,
-     "price": 49.0,
+     "price": 44.0,
      "unavail_since": 1790813511
     },
     "mtg_phyrexiaone_cbundle": {
@@ -6543,7 +6550,7 @@
      "title": "Riftbound TCG: League of Legends Unleashed Champion Deck (Vex)",
      "game": "Riftbound",
      "available": true,
-     "price": 30.0
+     "price": 31.0
     },
     "magic-the-gathering-secrets-of-strixhaven-commander-deck-prismari-artistry-pre-order": {
      "title": "Magic The Gathering: Secrets of Strixhaven Commander Deck (Prismari Artistry) (SALE)",
@@ -7061,9 +7068,10 @@
     "riftbound-league-of-legends-tcg-radiance-vault-bundle-pre-order": {
      "title": "Riftbound League of Legends TCG: Radiance Vault Bundle",
      "game": "Riftbound",
-     "available": true,
-     "price": 42.0,
-     "last_restock_alert": 1792797284
+     "available": false,
+     "price": 34.0,
+     "last_restock_alert": 1792797284,
+     "unavail_since": 1797148544
     },
     "mtg_st_capenna_cmdnr_cabaretti": {
      "title": "Magic the Gathering: Streets of New Capenna Cabaretti Cacophony Commander Deck",
@@ -7363,6 +7371,12 @@
      "game": "MTG",
      "available": true,
      "price": 110.0
+    },
+    "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-box": {
+     "title": "Riftbound League of Legends TCG: Gift of the Rift Bundle Box (SALE)",
+     "game": "Riftbound",
+     "available": true,
+     "price": 105.0
     }
    },
    "baselined": true,
@@ -9386,7 +9400,7 @@
      "title": "Pokemon 30th Celebration Elite Trainer 10-Box Case",
      "game": "Pokemon",
      "available": true,
-     "price": 1299.75
+     "price": 1199.75
     },
     "pokemon-30th-celebration-booster-bundle-box": {
      "title": "Pokemon 30th Celebration Booster Bundle Box",
@@ -10035,6 +10049,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 39.75
+    },
+    "riftbound-league-of-legends-gift-of-the-rift-bundle-box": {
+     "title": "Riftbound League of Legends Gift of the Rift Bundle Box",
+     "game": "Riftbound",
+     "available": true,
+     "price": 149.75
     }
    },
    "baselined": true,
@@ -10178,9 +10198,10 @@
     "scarlet-violet-prismatic-evolutions-pokemon-center-elite-trainer-box": {
      "title": "Pokemon Scarlet & Violet - Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 129.99,
-     "last_restock_alert": 1791237426
+     "last_restock_alert": 1791237426,
+     "unavail_since": 1797148541
     },
     "pokemon-mega-evolution-chaos-rising-booster-bundle": {
      "title": "Pokemon Mega Evolution - Chaos Rising Booster Bundle",
@@ -11650,9 +11671,9 @@
     "pokemon-scarlet-violet-white-flare-elite-trainer-box": {
      "title": "Pokemon Scarlet & Violet - White Flare Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 159.99,
-     "unavail_since": 1790895892
+     "last_restock_alert": 1797148541
     },
     "30th-celebration-booster-bundle-me-30th-celebration-30c": {
      "title": "Pokemon 30th Celebration - Booster Bundle",
@@ -12161,7 +12182,7 @@
      "title": "Origins Booster Box [Riftbound]",
      "game": "Riftbound",
      "available": true,
-     "price": 200.0,
+     "price": 150.0,
      "last_restock_alert": 1795125907
     },
     "unleashed-booster-box-riftbound": {
@@ -12459,7 +12480,7 @@
      "title": "Chaos Rising Booster Display [Pokemon]",
      "game": "Pokemon",
      "available": true,
-     "price": 200.0
+     "price": 175.0
     },
     "secrets-of-strixhaven-collector-booster-box-mtg": {
      "title": "Secrets of Strixhaven Collector Booster Box [MTG]",
@@ -13364,6 +13385,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 55.0
+    },
+    "gift-of-the-rift-bundle-riftbound-12-04": {
+     "title": "Gift of the Rift Bundle [Riftbound] (12/04)",
+     "game": "Riftbound",
+     "available": true,
+     "price": 120.0
     }
    },
    "baselined": true,
@@ -14170,6 +14197,13 @@
      "game": "MTG",
      "available": true,
      "price": 215.0
+    },
+    "riftbound-tcg-gift-of-the-rift-bundle": {
+     "title": "Riftbound TCG: Gift of the Rift Bundle - Limit One Per Customer",
+     "game": "Riftbound",
+     "available": false,
+     "price": 100.0,
+     "unavail_since": 1797148543
     }
    },
    "baselined": true,
@@ -14669,9 +14703,10 @@
     "riftbound-tcg-vendetta-the-vendetta-vault": {
      "title": "Riftbound TCG: Vendetta: Vault",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 34.99,
-     "last_restock_alert": 1795125907
+     "last_restock_alert": 1795125907,
+     "unavail_since": 1797148544
     },
     "riftbound-tcg-vendetta-booster-display": {
      "title": "Riftbound TCG: Vendetta: Booster Display",
@@ -15587,9 +15622,10 @@
     "riftbound-tcg-radiance-booster-display": {
      "title": "Riftbound TCG: Radiance: Booster Display",
      "game": "Riftbound",
-     "available": true,
-     "price": 119.99,
-     "last_restock_alert": 1795125907
+     "available": false,
+     "price": 94.99,
+     "last_restock_alert": 1795125907,
+     "unavail_since": 1797148543
     },
     "pokemon-tcg-celebrations-elite-trainer-box": {
      "title": "Pokemon TCG: Celebrations Elite Trainer Box",
@@ -15891,7 +15927,7 @@
      "title": "Riftbound TCG: Origins: Booster Display",
      "game": "Riftbound",
      "available": false,
-     "price": 199.99,
+     "price": 124.99,
      "unavail_since": 1791381053
     },
     "riftbound-tcg-worlds-2025-bundle": {
@@ -15981,9 +16017,10 @@
     "riftbound-tcg-radiance-vault-bundle": {
      "title": "Riftbound TCG: Radiance: Vault",
      "game": "Riftbound",
-     "available": true,
-     "price": 34.99,
-     "last_restock_alert": 1795125907
+     "available": false,
+     "price": 29.99,
+     "last_restock_alert": 1795125907,
+     "unavail_since": 1797148544
     },
     "riftbound-tcg-radiance-showdown-decks-evelynn-versus-seraphine": {
      "title": "Riftbound TCG: Radiance: Showdown Decks: Evelynn vs Seraphine",
@@ -16303,7 +16340,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 45,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
