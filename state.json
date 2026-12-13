@@ -17004,6 +17004,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 99.99
+    },
+    "spider-man-booster-box-moonshot-rips": {
+     "title": "Spider-Man Booster Box - Moonshot Rips",
+     "game": "MTG",
+     "available": false,
+     "price": 129.99,
+     "unavail_since": 1797172205
     }
    },
    "baselined": true,
@@ -18201,9 +18208,10 @@
     "riftbound-unleashed-booster-box-preorder": {
      "title": "Riftbound Unleashed Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 159.95,
-     "last_restock_alert": 1796852422
+     "last_restock_alert": 1796852422,
+     "unavail_since": 1797172208
     },
     "riftbound-spiritforged-booster-box": {
      "title": "Riftbound Spiritforged Booster Box",
@@ -19423,8 +19431,9 @@
     "pokemon-burning-shadows-booster-box": {
      "title": "Pokemon Burning Shadows Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 1249.95
+     "available": false,
+     "price": 1249.95,
+     "unavail_since": 1797172204
     },
     "lorwyn-eclipsed-draft-night-box-preorder": {
      "title": "Lorwyn Eclipsed Draft Night Box",
@@ -19701,6 +19710,13 @@
      "game": "One Piece",
      "available": true,
      "price": 42.95
+    },
+    "nauctis-the-sunken-realm-play-booster-box": {
+     "title": "Nauctis The Sunken Realm Booster Box",
+     "game": "MTG",
+     "available": false,
+     "price": 119.95,
+     "unavail_since": 1797172203
     }
    },
    "baselined": true,
@@ -22280,8 +22296,9 @@
     "pokemon-mega-evolution-flowing-fists-booster-box": {
      "title": "Pokemon - Mega Evolution - Flowing Fists - Booster Box (Pre-Order)",
      "game": "Pokemon",
-     "available": true,
-     "price": 209.95
+     "available": false,
+     "price": 209.95,
+     "unavail_since": 1797172213
     },
     "pokemon-mega-evolution-flowing-fists-booster-bundle": {
      "title": "Pokemon - Mega Evolution - Flowing Fists - Booster Bundle (Pre-Order)",
@@ -22361,6 +22378,31 @@
      "game": "MTG",
      "available": true,
      "price": 71.95
+    },
+    "pokemon-sun-moon-tag-team-gx-all-stars-japanese-booster-box": {
+     "title": "Pokemon - Sun & Moon High Class Pack Tag Team GX All Stars  - Japanese Booster Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 1599.95
+    },
+    "pokemon-aura-seeker-japanese-booster-box": {
+     "title": "Pokemon - Aura Seeker  - Japanese Booster Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 94.95
+    },
+    "mtg-battle-for-zendikar-english-booster-box": {
+     "title": "MTG - Battle for Zendikar - English Booster Box",
+     "game": "MTG",
+     "available": false,
+     "price": 389.95,
+     "unavail_since": 1797172218
+    },
+    "one-piece-card-game-eb05-heroines-edition-vol-2-extra-booster-japanese-booster-box": {
+     "title": "One Piece Card Game - EB05 - Heroines Edition Vol.2  - Extra Booster - Japanese Booster Box",
+     "game": "One Piece",
+     "available": true,
+     "price": 169.95
     }
    },
    "baselined": true,
@@ -25603,10 +25645,23 @@
      "available": false,
      "price": 1469.95,
      "unavail_since": 1797087309
+    },
+    "wave-2-one-piece-cg-op-18-booster-box-pre-order": {
+     "title": "(Wave 2) One Piece CG OP-18 Booster Box (Pre Order)",
+     "game": "One Piece",
+     "available": false,
+     "price": 269.95,
+     "unavail_since": 1797172206
+    },
+    "mtg-nauctis-the-sunken-realm-booster-display-pre-order": {
+     "title": "MTG Nauctis: The Sunken Realm Booster Display (Pre Order)",
+     "game": "MTG",
+     "available": true,
+     "price": 174.95
     }
    },
    "baselined": true,
-   "check_cursor": 53,
+   "check_cursor": 1,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28323,6 +28378,18 @@
      "game": "Pokemon",
      "available": true,
      "price": 79.95
+    },
+    "mtg-nauctis-booster-box": {
+     "title": "MTG NAUCTIS BOOSTER BOX PRE ORDER ^ JAN 29/27",
+     "game": "MTG",
+     "available": true,
+     "price": 179.95
+    },
+    "mtg-marvel-darkhold-destiny-booster-box": {
+     "title": "MTG MARVEL DARKHOLD DESTINY BOOSTER BOX PRE ORDER ^ APR 2/27",
+     "game": "MTG",
+     "available": true,
+     "price": 219.95
     }
    },
    "baselined": true,
@@ -29039,7 +29106,7 @@
      "title": "Pok\u00e9mon TCG: Poster Collection - 30th Celebration",
      "game": "Pokemon",
      "available": false,
-     "price": 19.99,
+     "price": 999.99,
      "unavail_since": 1789683920,
      "delisted": true
     },
@@ -29067,8 +29134,9 @@
     "pokemon-aura-seeker-japanese-booster-box": {
      "title": "Pok\u00e9mon Aura Seeker Japanese Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 72.99
+     "available": false,
+     "price": 72.99,
+     "unavail_since": 1797172203
     },
     "test-product-do-not-buy": {
      "title": "Test Product - Do not buy",
@@ -29079,8 +29147,9 @@
     "pokemon-tcg-mega-evolution-delta-reign-booster-box": {
      "title": "Pok\u00e9mon TCG: Mega Evolution Delta Reign - Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 155.99
+     "available": false,
+     "price": 155.99,
+     "unavail_since": 1797172203
     },
     "pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box": {
      "title": "*Damaged* Pok\u00e9mon TCG: Mega Evolution Delta Reign - Elite Trainer Box",
@@ -29101,6 +29170,13 @@
      "available": false,
      "price": 121.27,
      "unavail_since": 1796418914
+    },
+    "pokemon-tcg-elite-trainer-box-30th-celebration": {
+     "title": "Pok\u00e9mon TCG: Elite Trainer Box - 30th Celebration",
+     "game": "Pokemon",
+     "available": false,
+     "price": 49.99,
+     "unavail_since": 1797172203
     }
    },
    "baselined": true,
@@ -32961,8 +33037,8 @@
    },
    "baselined": true,
    "check_cursor": 5,
-   "error_streak": 0,
-   "last_error": ""
+   "error_streak": 1,
+   "last_error": "Common Lands: product 'champions-path-pin-collection-ballonlea-gym' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -34432,8 +34508,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 0,
-   "last_error": "",
+   "error_streak": 1,
+   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -35178,8 +35254,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 0,
-   "last_error": "",
+   "error_streak": 1,
+   "last_error": " Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 0
   }
  }
