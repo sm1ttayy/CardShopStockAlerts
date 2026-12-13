@@ -17999,8 +17999,9 @@
     "pokemon-30th-celebration-ex-tin-greninja-ex": {
      "title": "Pok\u00e9mon 30th Celebration ex Tin [Greninja ex]",
      "game": "Pokemon",
-     "available": true,
-     "price": 34.99
+     "available": false,
+     "price": 34.99,
+     "unavail_since": 1797192909
     },
     "pokemon-30th-celebration-ex-tin-sylveon-ex": {
      "title": "Pok\u00e9mon 30th Celebration ex Tin [Sylveon ex]",
@@ -25607,7 +25608,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 49,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
