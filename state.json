@@ -19464,9 +19464,10 @@
     "one-piece-the-dominance-of-god-booster-box": {
      "title": "One Piece The Dominance of God Booster Box",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 179.95,
-     "last_restock_alert": 1796764205
+     "last_restock_alert": 1796764205,
+     "unavail_since": 1797170407
     },
     "pokemon-me06-delta-reign-booster-box": {
      "title": "Pokemon ME06 Delta Reign Booster Box",
@@ -25605,7 +25606,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 49,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31938,7 +31939,7 @@
      "title": "30th Celebration Tin [Sylveon ex]",
      "game": "Pokemon",
      "available": false,
-     "price": 36.49,
+     "price": 36.75,
      "last_restock_alert": 1794063357,
      "unavail_since": 1797119422
     },
