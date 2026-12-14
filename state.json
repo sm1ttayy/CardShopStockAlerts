@@ -17049,7 +17049,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Moonshot Games: product 'riftbound-league-of-legends-tcg-radiance-booster-box' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
   },
   "https://superanimestore.com": {
    "products": {
@@ -18083,7 +18083,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Anime Store: product 'pokemon-trading-card-game-30th-celebration-ultra-premium-collection-day-me-30th-celebration-30c' failed: HTTP Error 429: Too Many Requests"
   },
   "https://geekerygames.com": {
    "products": {
@@ -19751,7 +19751,7 @@
    "baselined": true,
    "check_cursor": 2,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Geekery Games: product 'edge-of-eternities-commander-deck-bundle-preorder' failed: HTTP Error 429: Too Many Requests"
   },
   "https://store.401games.ca": {
    "products": {
@@ -20018,8 +20018,9 @@
     "riftbound-league-of-legends-unleashed-booster-box": {
      "title": "Riftbound: League of Legends - Unleashed Booster Box",
      "game": "Riftbound",
-     "available": true,
-     "price": 229.95
+     "available": false,
+     "price": 229.95,
+     "unavail_since": 1797278410
     },
     "riftbound-league-of-legends-radiance-booster-box": {
      "title": "Riftbound: League of Legends - Radiance Booster Box",
@@ -22411,7 +22412,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "401 Games: product 'mtg-modern-horizons-3-commander-deck-tricky-terrain-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://hobbiesville.com": {
    "products": {
@@ -25662,9 +25663,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 70,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Hobbiesville: product 'pokemon-tcg-mega-evolution-set-2-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.fusiongamingonline.com": {
    "products": {
@@ -26955,7 +26956,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Fusion Gaming Online: product 'teenage-mutant-ninja-turtles-play-booster-display' failed: HTTP Error 429: Too Many Requests"
   },
   "https://exorgames.com": {
    "products": {
@@ -28383,7 +28384,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Exor Games: product 'mtg-foundations-play-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://pokerand.net": {
    "products": {
@@ -29161,7 +29162,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "PokeRand: product 'pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box' failed: <urlopen error timed out>"
   },
   "https://common-lands.com": {
    "products": {
@@ -33034,8 +33035,8 @@
    },
    "baselined": true,
    "check_cursor": 5,
-   "error_streak": 1,
-   "last_error": "Common Lands: product 'aether-revolt-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "error_streak": 0,
+   "last_error": ""
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -34511,8 +34512,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 1,
-   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: <urlopen error [Errno 11001] getaddrinfo failed>",
+   "error_streak": 0,
+   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -35258,8 +35259,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 1,
-   "last_error": "uct 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: <urlopen error [Errno 11001] getaddrinfo failed>",
+   "error_streak": 0,
+   "last_error": "",
    "check_cursor": 0
   }
  }
