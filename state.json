@@ -25527,9 +25527,10 @@
     "pokemon-30th-celebration-tin-greninja-ex-pre-order": {
      "title": "Pokemon 30th Celebration Tin - Greninja Ex",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 54.95,
-     "last_restock_alert": 1797208212
+     "last_restock_alert": 1797208212,
+     "unavail_since": 1797212711
     },
     "pokemon-tcg-mega-set-6-delta-reign-build-and-battle-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign Build And Battle",
@@ -25597,9 +25598,10 @@
     "pokemon-30th-celebration-tin-sylveon-pre-order": {
      "title": "Pokemon 30th Celebration Tin - Sylveon",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 54.95,
-     "last_restock_alert": 1797208212
+     "last_restock_alert": 1797208212,
+     "unavail_since": 1797212711
     },
     "mtg-fallout-commander-deck-scrappy-survivors-pre-order": {
      "title": "MTG - Fallout - Commander Deck - Scrappy Survivors",
@@ -25617,7 +25619,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 50,
    "error_streak": 0,
    "last_error": ""
   },
