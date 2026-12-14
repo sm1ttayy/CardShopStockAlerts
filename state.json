@@ -22766,10 +22766,9 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-display-pre-order": {
      "title": "Riftbound - League of Legends TCG - Spiritforged - Booster Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 189.98,
-     "last_restock_alert": 1795834215,
-     "unavail_since": 1796771412
+     "last_restock_alert": 1797269110
     },
     "league-of-legends-riftbound-tcg-vendetta-vault-pre-order": {
      "title": "League of Legends Riftbound TCG: Vendetta Vault",
@@ -24935,10 +24934,9 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.95,
-     "last_restock_alert": 1792785327,
-     "unavail_since": 1797183008
+     "last_restock_alert": 1797269108
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -25656,7 +25654,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 46,
    "error_streak": 0,
    "last_error": ""
   },
