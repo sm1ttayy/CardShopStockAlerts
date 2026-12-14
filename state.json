@@ -19699,8 +19699,9 @@
     "one-piece-illustration-box-vol-3": {
      "title": "One Piece Illustration Box Vol. 3",
      "game": "One Piece",
-     "available": true,
-     "price": 82.95
+     "available": false,
+     "price": 82.95,
+     "unavail_since": 1797215108
     },
     "one-piece-illustration-box-vol-1": {
      "title": "One Piece Illustration Box Vol. 1",
@@ -25620,7 +25621,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 24,
+   "check_cursor": 2,
    "error_streak": 0,
    "last_error": ""
   },
