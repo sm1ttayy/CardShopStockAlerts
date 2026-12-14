@@ -25622,7 +25622,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 48,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34522,8 +34522,9 @@
     "pokemon-tcg-mega-evolution-02-5-ascended-heroes-booster-bundle": {
      "title": "Pokemon TCG Mega Evolution 02.5 Ascended Heroes Booster Bundle",
      "game": "Pokemon",
-     "available": true,
-     "price": 69.99
+     "available": false,
+     "price": 69.99,
+     "unavail_since": 1797219033
     },
     "magic-the-gathering-ccg-universes-beyond-star-trek-commander-deck-d": {
      "title": "Magic the Gathering CCG Universes Beyond Star Trek We are the Borg Commander Deck",
