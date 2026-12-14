@@ -23148,8 +23148,9 @@
     "pokemon-mega-zygarde-ex-premium-collection-pre-order": {
      "title": "Pokemon Mega Zygarde ex Premium Collection",
      "game": "Pokemon",
-     "available": true,
-     "price": 69.95
+     "available": false,
+     "price": 69.95,
+     "unavail_since": 1797261309
     },
     "mtg-magic-the-gathering-foundations-commander-deck-bundle-pre-order": {
      "title": "MTG Magic: The Gathering Foundations Commander Deck Bundle",
@@ -25655,7 +25656,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 61,
    "error_streak": 0,
    "last_error": ""
   },
