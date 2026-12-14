@@ -16768,10 +16768,11 @@
     "pokemon-tcg-30th-celebration-booster-bundle-moonshot-rips": {
      "title": "Pokemon TCG: 30th Celebration Booster Bundle (6 Packs) - Moonshot Rips (OPENED LIVE ON STREAM)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 62.99,
      "last_restock_alert": 1793577609,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797208210
     },
     "pokemon-30th-1-pack-energy-break-1": {
      "title": "Pokemon 30th: 1 pack Energy Break #1",
@@ -25427,10 +25428,9 @@
     "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-pre-order": {
      "title": "Riftbound - League of Legends TCG - Gift of The Rift Bundle",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 169.95,
-     "last_restock_alert": 1796417113,
-     "unavail_since": 1796424612
+     "last_restock_alert": 1797208213
     },
     "one-piece-card-game-super-pre-release-starter-deck-st01-straw-hat-crew": {
      "title": "One Piece Card Game - Super Pre-Release Starter Deck - ST01 - Straw Hat Crew",
@@ -25517,10 +25517,9 @@
     "pokemon-30th-celebration-tin-greninja-ex-pre-order": {
      "title": "Pokemon 30th Celebration Tin - Greninja Ex",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 54.95,
-     "last_restock_alert": 1796680215,
-     "unavail_since": 1796681115
+     "last_restock_alert": 1797208212
     },
     "pokemon-tcg-mega-set-6-delta-reign-build-and-battle-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign Build And Battle",
@@ -25588,9 +25587,9 @@
     "pokemon-30th-celebration-tin-sylveon-pre-order": {
      "title": "Pokemon 30th Celebration Tin - Sylveon",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 54.95,
-     "unavail_since": 1796947521
+     "last_restock_alert": 1797208212
     },
     "mtg-fallout-commander-deck-scrappy-survivors-pre-order": {
      "title": "MTG - Fallout - Commander Deck - Scrappy Survivors",
@@ -25608,7 +25607,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 60,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29426,7 +29425,7 @@
      "title": "Carrying On His Will Booster Box [OP13]",
      "game": "One Piece",
      "available": true,
-     "price": 393.75,
+     "price": 384.75,
      "last_restock_alert": 1796764221
     },
     "black-bolt-booster-box": {
@@ -30374,7 +30373,7 @@
      "title": "One Piece Starter Deck 4: Animal Kingdom Pirates",
      "game": "One Piece",
      "available": true,
-     "price": 28.25,
+     "price": 26.25,
      "last_restock_alert": 1793052919
     },
     "premium-card-collection-best-selection-vol-4": {
@@ -32281,7 +32280,7 @@
      "title": "Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 53.99
+     "price": 52.99
     },
     "30th-celebration-booster-bundle-wave-2": {
      "title": "30th Celebration Booster Bundle - Wave 2",
@@ -32467,7 +32466,7 @@
      "title": "30th Celebration Mini Tin [Night Pikachu]",
      "game": "Pokemon",
      "available": true,
-     "price": 24.75,
+     "price": 23.25,
      "last_restock_alert": 1793150441
     },
     "30th-celebration-mini-tin-greninja": {
@@ -32960,6 +32959,18 @@
      "game": "Pokemon",
      "available": true,
      "price": 115.49
+    },
+    "delta-reign-booster-bundle": {
+     "title": "Delta Reign Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 39.49
+    },
+    "pokemon-darkness-ablaze-elite-trainer-box": {
+     "title": "Darkness Ablaze Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 144.75
     }
    },
    "baselined": true,
