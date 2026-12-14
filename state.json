@@ -5084,7 +5084,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 34,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7369,8 +7369,9 @@
     "magic-the-gathering-reality-fracture-play-booster-box-sale": {
      "title": "Magic The Gathering: Reality Fracture Play Booster Box (SALE)",
      "game": "MTG",
-     "available": true,
-     "price": 110.0
+     "available": false,
+     "price": 110.0,
+     "unavail_since": 1797210379
     },
     "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-box": {
      "title": "Riftbound League of Legends TCG: Gift of the Rift Bundle Box (SALE)",
@@ -14065,9 +14066,8 @@
     "pokemon-tcg-me03-perfect-order-booster-box-1": {
      "title": "Pokemon TCG: ME03 Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 149.99,
-     "unavail_since": 1791381040,
      "delisted": true
     },
     "pokemon-tcg-mega-moonlit-tin-set-one-of-each-1": {
@@ -14188,7 +14188,7 @@
      "title": "One Piece TCG: OP18 Dominance of God Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 145.0,
+     "price": 165.0,
      "unavail_since": 1795045001,
      "delisted": true
     },
@@ -16340,7 +16340,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 42,
    "error_streak": 0,
    "last_error": ""
   },
