@@ -25091,9 +25091,10 @@
     "pokemon-30th-celebration-ultra-premium-collection-day-pre-order": {
      "title": "Pokemon - 30th Celebration - Ultra Premium Collection - Day",
      "game": "Pokemon",
-     "available": true,
-     "price": 409.95,
-     "last_restock_alert": 1796765713
+     "available": false,
+     "price": 389.99,
+     "last_restock_alert": 1796765713,
+     "unavail_since": 1797214810
     },
     "pokemon-mega-evolutions-ascended-heroes-elite-trainer-box-pre-order": {
      "title": "Pokemon Mega Evolutions Ascended Heroes Elite Trainer Box",
@@ -25619,7 +25620,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
