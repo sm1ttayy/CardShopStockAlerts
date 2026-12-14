@@ -1926,8 +1926,9 @@
     "pokemon-charizard-ex-special-collection-box": {
      "title": "Pokemon Charizard ex Special Collection Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 36.99
+     "available": false,
+     "price": 36.99,
+     "unavail_since": 1797246053
     },
     "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
      "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
@@ -1984,7 +1985,7 @@
      "title": "Pokemon - Mega Evolution: Ascended Heroes Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 125.0,
+     "price": 130.0,
      "last_restock_alert": 1784918947
     },
     "mega-evolution-ascended-heroes-booster-bundle": {
@@ -4391,9 +4392,10 @@
     "one-piece-the-worlds-strongest-warriors-booster-box-op-17": {
      "title": "One Piece: The World's Strongest Warriors - Booster Box [OP-17]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 245.0,
-     "last_restock_alert": 1792905755
+     "last_restock_alert": 1792905755,
+     "unavail_since": 1797246051
     },
     "pokemon-mega-evolution-ascended-heroes-collection-larry": {
      "title": "Pokemon - Mega Evolution: Ascended Heroes Collection [Larry]",
@@ -4466,7 +4468,7 @@
      "title": "One Piece - Tin Pack Vol. 1 -Monkey.D.Luffy- [TS01]",
      "game": "One Piece",
      "available": false,
-     "price": 45.0,
+     "price": 40.0,
      "unavail_since": 1792853362
     },
     "30th-celebration-ex-box-set-of-2": {
@@ -5084,7 +5086,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 6,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7166,7 +7168,7 @@
      "title": "One Piece TCG: Heroines Edition Vol.2 Extra Booster Box (EB-05) (SALE)",
      "game": "One Piece",
      "available": true,
-     "price": 200.0
+     "price": 250.0
     },
     "one-piece-tcg-mini-case-volume-3-shanks-dark-green": {
      "title": "One Piece TCG: Mini Case Volume 3 (Shanks) (Dark Green)",
@@ -9777,7 +9779,7 @@
      "title": "Pokemon Sword & Shield: Lost Origin 6-Pack Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 197.75
+     "price": 189.75
     },
     "2012-topps-magic-football-blaster-box": {
      "title": "2012 Topps Magic Football Blaster Box",
@@ -10056,6 +10058,12 @@
      "game": "Riftbound",
      "available": true,
      "price": 149.75
+    },
+    "one-piece-uta-starter-deck-11": {
+     "title": "One Piece Uta Starter Deck 11",
+     "game": "One Piece",
+     "available": true,
+     "price": 24.75
     }
    },
    "baselined": true,
@@ -14066,9 +14074,10 @@
     "pokemon-tcg-me03-perfect-order-booster-box-1": {
      "title": "Pokemon TCG: ME03 Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 149.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797246053
     },
     "pokemon-tcg-mega-moonlit-tin-set-one-of-each-1": {
      "title": "Pokemon TCG: Mega Moonlit Tin Set (one of each)",
@@ -14169,14 +14178,16 @@
     "pokemon-tcg-me06-delta-reign-elite-trainer-box": {
      "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 58.99
+     "available": false,
+     "price": 52.99,
+     "unavail_since": 1797246053
     },
     "pokemon-tcg-30th-anniversary-booster-bundle": {
      "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
      "game": "Pokemon",
-     "available": true,
-     "price": 52.0
+     "available": false,
+     "price": 52.0,
+     "unavail_since": 1797246053
     },
     "pokemon-tcg-first-partner-illustration-collection-series-1-2-3-bundle": {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 1 + 2 + 3 Bundle",
@@ -14204,6 +14215,26 @@
      "available": false,
      "price": 100.0,
      "unavail_since": 1797148543
+    },
+    "pokemon-tcg-mega-forces-tin-case-2-sets-of-tins": {
+     "title": "Pokemon TCG: Mega Forces Tin Case (2 Sets of tins)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 99.99
+    },
+    "pokemon-tcg-30th-anniversary-day-ultra-premium": {
+     "title": "Pokemon TCG: 30th Anniversary Day Ultra Premium",
+     "game": "Pokemon",
+     "available": false,
+     "price": 285.0,
+     "unavail_since": 1797246053
+    },
+    "pokemon-tcg-sv10-5-unova-heavy-hitters-premium-collection": {
+     "title": "Pokemon TCG: SV10.5 Unova Heavy Hitters Premium Collection",
+     "game": "Pokemon",
+     "available": false,
+     "price": 85.0,
+     "unavail_since": 1797246054
     }
    },
    "baselined": true,
@@ -16340,7 +16371,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
