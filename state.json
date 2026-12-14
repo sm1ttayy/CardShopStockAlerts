@@ -17005,6 +17005,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 99.99
+    },
+    "pokemon-30th-1-pack-energy-break-7": {
+     "title": "Pokemon 30th: 1 pack Energy Break #7",
+     "game": "Pokemon",
+     "available": false,
+     "price": 45.0,
+     "unavail_since": 1797208825
     }
    },
    "baselined": true,
@@ -25607,7 +25614,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 18,
    "error_streak": 0,
    "last_error": ""
   },
@@ -30283,7 +30290,7 @@
      "title": "Paldea Evolved Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 477.75
+     "price": 477.49
     },
     "mtg-ikoria-booster-box": {
      "title": "Ikoria: Lair of Behemoths Booster Box",
@@ -32927,7 +32934,7 @@
      "title": "Shining Fates Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 148.75
+     "price": 147.99
     },
     "mega-venusaur-ex-premium-collection": {
      "title": "Mega Venusaur EX Premium Collection",
