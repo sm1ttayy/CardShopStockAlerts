@@ -16574,7 +16574,7 @@
      "title": "Chaos Rising Bundle - Moonshot Rips",
      "game": "Pokemon",
      "available": false,
-     "price": 37.99,
+     "price": 40.99,
      "unavail_since": 1794794408,
      "delisted": true
     },
@@ -16886,7 +16886,7 @@
      "title": "Riftbound: League of Legends TCG: Radiance - Showdown Deck: Evelynn vs Seraphine",
      "game": "Riftbound",
      "available": true,
-     "price": 34.99
+     "price": 22.99
     },
     "halloween-surprise-pokemon-bundle-moonshot-rips-opened-live-on-stream": {
      "title": "Halloween Surprise - Pokemon Bundle - Moonshot Rips (OPENED LIVE ON STREAM)",
@@ -17049,7 +17049,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Moonshot Games: product 'riftbound-league-of-legends-tcg-radiance-booster-box' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
+   "last_error": ""
   },
   "https://superanimestore.com": {
    "products": {
@@ -18083,7 +18083,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "oduct 'pokemon-trading-card-game-30th-celebration-ultra-premium-collection-day-me-30th-celebration-30c' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
+   "last_error": ""
   },
   "https://geekerygames.com": {
    "products": {
@@ -19650,8 +19650,9 @@
     "riftbound-gift-of-the-rift-bundle": {
      "title": "Riftbound Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": true,
-     "price": 109.95
+     "available": false,
+     "price": 109.95,
+     "unavail_since": 1797259214
     },
     "pokemon-sv-black-bolt-unova-heavy-hitters-premium-collection": {
      "title": "Pokemon SV: Black Bolt Unova Heavy Hitters Premium Collection",
@@ -19750,7 +19751,7 @@
    "baselined": true,
    "check_cursor": 2,
    "error_streak": 0,
-   "last_error": "Geekery Games: product 'edge-of-eternities-commander-deck-bundle-preorder' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
+   "last_error": ""
   },
   "https://store.401games.ca": {
    "products": {
@@ -22410,7 +22411,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": "401 Games: product 'mtg-modern-horizons-3-english-play-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://hobbiesville.com": {
    "products": {
@@ -25472,9 +25473,10 @@
     "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-pre-order": {
      "title": "Riftbound - League of Legends TCG - Gift of The Rift Bundle",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 169.95,
-     "last_restock_alert": 1797208213
+     "last_restock_alert": 1797208213,
+     "unavail_since": 1797259214
     },
     "one-piece-card-game-super-pre-release-starter-deck-st01-straw-hat-crew": {
      "title": "One Piece Card Game - Super Pre-Release Starter Deck - ST01 - Straw Hat Crew",
@@ -25653,9 +25655,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 48,
+   "check_cursor": 26,
    "error_streak": 0,
-   "last_error": "Hobbiesville: product 'pokemon-30th-celebration-poster-collection-pre-order' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.fusiongamingonline.com": {
    "products": {
@@ -26946,7 +26948,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Fusion Gaming Online: product 'teenage-mutant-ninja-turtles-play-booster-display' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
+   "last_error": ""
   },
   "https://exorgames.com": {
    "products": {
@@ -28375,7 +28377,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": "Exor Games: product 'mtg-foundations-play-booster-box' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
+   "last_error": ""
   },
   "https://pokerand.net": {
    "products": {
@@ -29115,7 +29117,7 @@
      "title": "Pok\u00e9mon Aura Seeker Japanese Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 72.99
+     "price": 54.99
     },
     "test-product-do-not-buy": {
      "title": "Test Product - Do not buy",
@@ -29153,7 +29155,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "PokeRand: product 'pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box' failed: <urlopen error [Errno 11001] getaddrinfo failed>"
+   "last_error": ""
   },
   "https://common-lands.com": {
    "products": {
@@ -30162,7 +30164,7 @@
      "title": "Prismatic Evolutions Super-Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 240.75,
+     "price": 245.99,
      "last_restock_alert": 1788207114
     },
     "crimson-invasion-booster-box": {
@@ -30183,7 +30185,7 @@
      "title": "Paradox Rift Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 281.99,
+     "price": 286.99,
      "last_restock_alert": 1792852845
     },
     "mtg-ravnica-remastered-collector-booster-box": {
@@ -30481,7 +30483,7 @@
      "title": "Pitch Black Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 75.75
+     "price": 76.75
     },
     "chaos-rising-elite-trainer-box": {
      "title": "Chaos Rising Elite Trainer Box",
@@ -30512,7 +30514,7 @@
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 126.99
+     "price": 127.49
     },
     "destined-rivals-elite-trainer-box": {
      "title": "Destined Rivals Elite Trainer Box",
@@ -30536,7 +30538,7 @@
      "title": "Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 79.75
+     "price": 80.75
     },
     "ascended-heroes-booster-bundle": {
      "title": "Ascended Heroes Booster Bundle",
@@ -30629,7 +30631,7 @@
      "title": "Pitch Black Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 42.75,
+     "price": 43.75,
      "last_restock_alert": 1789084248
     },
     "riftbound-worlds-bundle-2025": {
@@ -32409,7 +32411,7 @@
      "title": "Reality Fracture Commander Deck - Multiverse Reforged",
      "game": "MTG",
      "available": true,
-     "price": 55.99
+     "price": 57.75
     },
     "crown-zenith-pin-collection-rillaboom": {
      "title": "Crown Zenith Pin Collection [Rillaboom]",
@@ -32574,7 +32576,7 @@
      "title": "Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 169.75,
+     "price": 178.75,
      "last_restock_alert": 1793915554
     },
     "streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -32786,7 +32788,7 @@
      "title": "Star Trek Bundle",
      "game": "MTG",
      "available": true,
-     "price": 44.75
+     "price": 45.75
     },
     "teenage-mutant-ninja-turtles-commander-deck-turtle-power": {
      "title": "Teenage Mutant Ninja Turtles Commander Deck - Turtle Power!",
@@ -32810,7 +32812,7 @@
      "title": "Star Trek Commander Deck - Klingon Fury",
      "game": "MTG",
      "available": true,
-     "price": 35.49
+     "price": 35.75
     },
     "star-trek-commander-deck-we-are-the-borg": {
      "title": "Star Trek Commander Deck - We Are the Borg",
@@ -32882,7 +32884,7 @@
      "title": "30th Celebration Classic Collection Pack",
      "game": "Pokemon",
      "available": true,
-     "price": 65.75
+     "price": 69.49
     },
     "pokemon-gyarados-ex-premium-collection": {
      "title": "Gyarados ex Premium Collection",
@@ -32912,7 +32914,7 @@
      "title": "Gift of the Rift Bundle",
      "game": "Riftbound",
      "available": true,
-     "price": 106.99
+     "price": 109.75
     },
     "extra-booster-one-piece-heroines-edition-vol-2-booster-box": {
      "title": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
@@ -32925,7 +32927,7 @@
      "title": "Unova Victini Illustration Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 64.75
+     "price": 65.75
     },
     "edge-of-eternities-play-booster-display": {
      "title": "Edge of Eternities - Play Booster Display",
@@ -32949,7 +32951,7 @@
      "title": "Delta Reign Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 69.75
+     "price": 71.75
     },
     "pokemon-journey-together-elite-trainer-box": {
      "title": "Journey Together Elite Trainer Box",
@@ -32961,7 +32963,7 @@
      "title": "White Flare Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 144.75
+     "price": 149.75
     },
     "pokemon-s-y-paldea-evolved-elite-trainer-box": {
      "title": "Paldea Evolved Elite Trainer Box",
@@ -32985,7 +32987,7 @@
      "title": "Charizard ex Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 102.75
+     "price": 103.99
     },
     "secrets-of-strixhaven-bundle": {
      "title": "Secrets of Strixhaven - Bundle",
@@ -33010,7 +33012,7 @@
      "title": "Delta Reign Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 39.49
+     "price": 40.99
     },
     "pokemon-darkness-ablaze-elite-trainer-box": {
      "title": "Darkness Ablaze Elite Trainer Box",
@@ -33022,7 +33024,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": "Common Lands: product 'champions-path-pin-collection-ballonlea-gym' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -34489,11 +34491,17 @@
      "game": "One Piece",
      "available": true,
      "price": 14.95
+    },
+    "pokemon-league-battle-deck-mega-greninja-ex": {
+     "title": "Pokemon League Battle Deck [Mega Greninja ex]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 19.95
     }
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-draft-night-pre-order' failed: HTTP Error 429: Too Many Requests",
+   "last_error": "",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -35176,10 +35184,9 @@
     "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box": {
      "title": "Pokemon TCG Mega Evolution Delta Reign (ME06) Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 59.99,
-     "last_restock_alert": 1796947546,
-     "unavail_since": 1797025539
+     "last_restock_alert": 1797259235
     },
     "pokemon-tcg-30th-celebration-elite-trainer-box-10ct": {
      "title": "Pokemon TCG 30Th Celebration Elite Trainer Box",
@@ -35241,7 +35248,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": " Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 429: Too Many Requests",
+   "last_error": "",
    "check_cursor": 0
   }
  }
