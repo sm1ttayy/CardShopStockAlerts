@@ -25622,7 +25622,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34735,9 +34735,10 @@
     "riftbound-tcg-league-of-legends-set-1-origins-booster-24ct-display": {
      "title": "Riftbound TCG League Of Legends Set 1 Origins Booster (24Ct Display)",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 139.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797219635
     },
     "magic-the-gathering-universes-beyond-marvel-super-heroes-jumpstart-booster-display-24-ct": {
      "title": "Magic The Gathering Universes Beyond Marvel Super Heroes Jumpstart Booster Display ( 24 Ct)",
