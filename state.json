@@ -20018,9 +20018,8 @@
     "riftbound-league-of-legends-unleashed-booster-box": {
      "title": "Riftbound: League of Legends - Unleashed Booster Box",
      "game": "Riftbound",
-     "available": false,
-     "price": 229.95,
-     "unavail_since": 1797278410
+     "available": true,
+     "price": 229.95
     },
     "riftbound-league-of-legends-radiance-booster-box": {
      "title": "Riftbound: League of Legends - Radiance Booster Box",
@@ -25663,7 +25662,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33035,8 +33034,8 @@
    },
    "baselined": true,
    "check_cursor": 5,
-   "error_streak": 0,
-   "last_error": ""
+   "error_streak": 1,
+   "last_error": "Common Lands: product 'aether-revolt-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -34512,8 +34511,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 0,
-   "last_error": "",
+   "error_streak": 1,
+   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: <urlopen error [Errno 11001] getaddrinfo failed>",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -35259,8 +35258,8 @@
     }
    },
    "baselined": true,
-   "error_streak": 0,
-   "last_error": "",
+   "error_streak": 1,
+   "last_error": "uct 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: <urlopen error [Errno 11001] getaddrinfo failed>",
    "check_cursor": 0
   }
  }
