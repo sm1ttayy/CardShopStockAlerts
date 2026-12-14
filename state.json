@@ -20018,8 +20018,9 @@
     "riftbound-league-of-legends-unleashed-booster-box": {
      "title": "Riftbound: League of Legends - Unleashed Booster Box",
      "game": "Riftbound",
-     "available": true,
-     "price": 229.95
+     "available": false,
+     "price": 229.95,
+     "unavail_since": 1797278410
     },
     "riftbound-league-of-legends-radiance-booster-box": {
      "title": "Riftbound: League of Legends - Radiance Booster Box",
@@ -25662,7 +25663,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 54,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
