@@ -25656,12 +25656,13 @@
     "mtg-nauctis-the-sunken-realm-premium-edition-commander-deck-bundle-pre-order": {
      "title": "MTG Nauctis: The Sunken Realm Premium Edition Commander Deck Bundle (Pre Order)",
      "game": "MTG",
-     "available": true,
-     "price": 409.95
+     "available": false,
+     "price": 409.95,
+     "unavail_since": 1797277513
     }
    },
    "baselined": true,
-   "check_cursor": 61,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
