@@ -19554,10 +19554,9 @@
     "pokemon-30th-ultra-premium-collection-night": {
      "title": "Pokemon 30th Ultra-Premium Collection - Night",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 329.95,
-     "last_restock_alert": 1796947518,
-     "unavail_since": 1797210608
+     "last_restock_alert": 1797351013
     },
     "pokemon-mega-battle-deck-mega-diancie-ex": {
      "title": "Pokemon Mega Battle Deck: Mega Diancie ex",
@@ -25680,7 +25679,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 6,
    "error_streak": 0,
    "last_error": ""
   },
