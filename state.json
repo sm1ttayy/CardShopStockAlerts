@@ -24515,10 +24515,9 @@
     "pokemon-30th-celebration-poster-collection-pre-order": {
      "title": "Pokemon 30th Celebration Poster Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 39.95,
-     "last_restock_alert": 1794761709,
-     "unavail_since": 1795834213
+     "last_restock_alert": 1797350117
     },
     "mtg-universes-beyond-the-hobbit-draft-night-pre-order": {
      "title": "MTG - Universes Beyond: The Hobbit Draft Night",
@@ -25682,7 +25681,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 32,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34119,9 +34118,10 @@
     "pokemon-tcg-30th-celebration-elite-trainer-box-anniversary-etb": {
      "title": "Pokemon TCG 30th Celebration Elite Trainer Box Anniversary (ETB)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 119.95,
-     "last_restock_alert": 1797346230
+     "last_restock_alert": 1797346230,
+     "unavail_since": 1797350126
     },
     "funko-pop-one-piece-smoker-glow-chase-exclusive-1914": {
      "title": "Funko Pop! One Piece Smoker Glow Chase Exclusive #1914",
