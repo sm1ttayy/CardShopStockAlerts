@@ -23381,8 +23381,9 @@
     "pokemon-tcg-scarlet-violet-twilight-masquerade-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG: Scarlet & Violet - Twilight Masquerade Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 159.99
+     "available": false,
+     "price": 159.99,
+     "unavail_since": 1797348612
     },
     "pokemon-mega-venusaur-ex-premium-collection-pre-order": {
      "title": "Pokemon Mega Venusaur ex Premium Collection",
@@ -25681,7 +25682,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
