@@ -19362,10 +19362,9 @@
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 124.95,
-     "last_restock_alert": 1796764210,
-     "unavail_since": 1797346211
+     "last_restock_alert": 1797350710
     },
     "riftbound-radiance-booster-box": {
      "title": "Riftbound Radiance Booster Box",
@@ -25681,7 +25680,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 50,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
