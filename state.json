@@ -23570,10 +23570,9 @@
     "mtg-star-trek-play-booster-box-pre-order": {
      "title": "MTG Star Trek Play Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 154.95,
-     "last_restock_alert": 1795790714,
-     "unavail_since": 1795910117
+     "last_restock_alert": 1797297622
     },
     "pokemon-tcg-scarlet-violet-elite-trainer-box-koraidon-pre-order": {
      "title": "Pok\u00e9mon TCG: Scarlet And Violet Elite Trainer Box (Koraidon)",
@@ -25658,7 +25657,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
