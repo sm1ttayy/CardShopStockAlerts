@@ -25041,10 +25041,9 @@
     "app-exclusive-wave-2-pokemon-30th-celebration-booster-bundle-pre-order": {
      "title": "(Wave 2) Pokemon 30th Celebration Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 79.95,
      "last_restock_alert": 1791731113,
-     "unavail_since": 1792179909,
      "delisted": true
     },
     "pokemon-shinning-fates-24-pack-bundle": {
@@ -25696,7 +25695,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 46,
    "error_streak": 0,
    "last_error": ""
   },
