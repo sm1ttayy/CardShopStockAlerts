@@ -24888,10 +24888,9 @@
     "pokemon-tcg-scarlet-violet-151-booster-bundle-pre-order": {
      "title": "Pokemon TCG: Scarlet & Violet-151 Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 249.95,
-     "last_restock_alert": 1790628012,
-     "unavail_since": 1790806821
+     "last_restock_alert": 1797296713
     },
     "pokemon-iono-s-bellibolt-ex-premium-collection": {
      "title": "Pokemon - Iono\u2019s Bellibolt ex Premium Collection",
@@ -25659,7 +25658,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 53,
    "error_streak": 0,
    "last_error": ""
   },
