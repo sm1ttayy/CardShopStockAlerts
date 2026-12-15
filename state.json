@@ -2018,9 +2018,10 @@
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 155.0,
-     "last_restock_alert": 1793899731
+     "last_restock_alert": 1793899731,
+     "unavail_since": 1797317351
     },
     "riftbound-league-of-legends-tcg-vendetta-booster-box": {
      "title": "Riftbound: League of Legends TCG - Vendetta Booster Box",
@@ -2362,9 +2363,10 @@
     "magic-the-gathering-marvel-super-heroes-jumpstart-booster-box": {
      "title": "Magic: The Gathering - Marvel Super Heroes Jumpstart Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 99.0,
-     "last_restock_alert": 1797124710
+     "last_restock_alert": 1797124710,
+     "unavail_since": 1797317351
     },
     "magic-the-gathering-secrets-of-strixhaven-collector-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Collector Booster Box",
@@ -2466,7 +2468,7 @@
      "title": "One Piece Royal Blood Booster Box [OP10]",
      "game": "One Piece",
      "available": true,
-     "price": 240.0,
+     "price": 230.0,
      "last_restock_alert": 1795829399
     },
     "magic-the-gathering-aetherdrift-play-booster-box": {
@@ -3410,7 +3412,7 @@
      "title": "Dominaria United Set Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 280.0,
+     "price": 290.0,
      "unavail_since": 1784083329
     },
     "the-brothers-war-collector-booster-box-display": {
@@ -3465,7 +3467,7 @@
      "title": "Unfinity Draft Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 165.0,
+     "price": 170.0,
      "last_restock_alert": 1795887540
     },
     "unfinity-collector-booster-box-display": {
@@ -5083,6 +5085,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 60.0
+    },
+    "one-piece-the-best-premium-booster-box-prb-01": {
+     "title": "One Piece: The Best - Premium Booster Box [PRB-01]",
+     "game": "One Piece",
+     "available": true,
+     "price": 860.0
     }
    },
    "baselined": true,
@@ -7168,7 +7176,7 @@
      "title": "One Piece TCG: Heroines Edition Vol.2 Extra Booster Box (EB-05) (SALE)",
      "game": "One Piece",
      "available": true,
-     "price": 250.0
+     "price": 200.0
     },
     "one-piece-tcg-mini-case-volume-3-shanks-dark-green": {
      "title": "One Piece TCG: Mini Case Volume 3 (Shanks) (Dark Green)",
@@ -7371,9 +7379,9 @@
     "magic-the-gathering-reality-fracture-play-booster-box-sale": {
      "title": "Magic The Gathering: Reality Fracture Play Booster Box (SALE)",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 110.0,
-     "unavail_since": 1797210379
+     "last_restock_alert": 1797317350
     },
     "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-box": {
      "title": "Riftbound League of Legends TCG: Gift of the Rift Bundle Box (SALE)",
@@ -9636,9 +9644,10 @@
     "pokemon-mega-evolution-delta-reign-booster-box": {
      "title": "Pokemon Mega Evolution Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 179.75,
-     "last_restock_alert": 1796684448
+     "last_restock_alert": 1796684448,
+     "unavail_since": 1797317351
     },
     "pokemon-mega-evolution-delta-reign-6-pack-booster-bundle-case-25-ct": {
      "title": "Pokemon Mega Evolution: Delta Reign 6-Pack Booster Bundle Case (25 Ct.)",
@@ -16371,7 +16380,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
