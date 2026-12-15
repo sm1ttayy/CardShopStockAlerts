@@ -19264,10 +19264,9 @@
     "the-hobbit-gift-bundle-preorder": {
      "title": "The Hobbit Gift Bundle",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 89.95,
-     "last_restock_alert": 1790628062,
-     "unavail_since": 1795137322
+     "last_restock_alert": 1797376813
     },
     "modern-horizons-3-graveyard-overdrive-commander-deck": {
      "title": "Modern Horizons 3 Graveyard Overdrive Commander Deck",
@@ -25695,7 +25694,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
