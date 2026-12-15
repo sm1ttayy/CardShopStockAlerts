@@ -25679,7 +25679,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 46,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31202,9 +31202,10 @@
     "pitch-black-elite-trainer-box-pokemon-center": {
      "title": "Pitch Black Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 112.75,
-     "last_restock_alert": 1797276022
+     "last_restock_alert": 1797276022,
+     "unavail_since": 1797351327
     },
     "vendetta-booster-display": {
      "title": "Vendetta Booster Display",
