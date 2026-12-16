@@ -25757,7 +25757,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 55,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
@@ -30633,8 +30633,9 @@
     "pokemon-s-v-prismatic-evolutions-elite-trainer-box": {
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 109.99
+     "available": false,
+     "price": 109.99,
+     "unavail_since": 1797444323
     },
     "destined-rivals-elite-trainer-box": {
      "title": "Destined Rivals Elite Trainer Box",
