@@ -18903,9 +18903,9 @@
     "marvel-super-heroes-avengers-assemble-commander-deck-preorder": {
      "title": "Marvel Super Heroes Avengers Assemble Commander Deck",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 49.95,
-     "unavail_since": 1794603934
+     "last_restock_alert": 1797382522
     },
     "marvel-super-heroes-gift-bundle-preorder": {
      "title": "Marvel Super Heroes Gift Bundle",
@@ -25700,7 +25700,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 54,
+   "check_cursor": 36,
    "error_streak": 0,
    "last_error": ""
   },
