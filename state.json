@@ -40,9 +40,10 @@
     "one-piece-tcg-eb-05-extra-booster-box": {
      "title": "One Piece TCG: (EB-05) Heroines Edition vol.2 - Extra Booster Box",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 184.95,
-     "last_restock_alert": 1797101906
+     "last_restock_alert": 1797101906,
+     "unavail_since": 1797393249
     },
     "one-piece-tcg-eb-04-egghead-crisis-booster-box-japanese": {
      "title": "One Piece TCG: [EB-04] Egghead Crisis - Booster Box [Japanese]",
@@ -762,7 +763,7 @@
      "title": "Pok\u00e9mon TCG: Mega Evolution 5: Pitch Black - Booster Display",
      "game": "Pokemon",
      "available": false,
-     "price": 164.06,
+     "price": 168.34,
      "last_restock_alert": 1788361674,
      "unavail_since": 1791645205
     },
@@ -2193,7 +2194,7 @@
      "title": "Pokemon - Salamence ex & Reshiram ex Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 95.0,
+     "price": 80.0,
      "last_restock_alert": 1784855603
     },
     "mega-evolution-ascended-heroes-first-partners-deluxe-pin-collection": {
@@ -4477,7 +4478,7 @@
      "title": "Pok\u00e9mon: 30th Celebration - Greninja & Sylveon ex Box [Set of 2]",
      "game": "Pokemon",
      "available": true,
-     "price": 95.0,
+     "price": 93.0,
      "last_restock_alert": 1790347158
     },
     "30th-celebration-alolan-exeggutor-and-lucario-tech-sticker-collection-set-of-2": {
@@ -4551,7 +4552,7 @@
      "title": "Black Bolt Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 95.0,
+     "price": 100.0,
      "last_restock_alert": 1790085914
     },
     "one-piece-tin-pack-set-vol-2-set-of-3-ts02": {
@@ -4959,8 +4960,9 @@
     "mega-evolution-delta-reign-elite-trainer-box": {
      "title": "Mega Evolution: Delta Reign - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 65.0
+     "available": false,
+     "price": 65.0,
+     "unavail_since": 1797393252
     },
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon: 30th Celebration - Booster Bundle",
@@ -4972,9 +4974,10 @@
     "preorder-pokemon-30th-celebration-ultra-premium-collection-night": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Night]",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 315.0,
-     "last_restock_alert": 1795923491
+     "last_restock_alert": 1795923491,
+     "unavail_since": 1797393253
     },
     "preorder-pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pok\u00e9mon: 30th Celebration - Ditto Premium Collection",
@@ -4985,8 +4988,9 @@
     "pokemon-30th-celebration-ultra-premium-collection-day": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Day]",
      "game": "Pokemon",
-     "available": true,
-     "price": 289.0
+     "available": false,
+     "price": 289.0,
+     "unavail_since": 1797393253
     },
     "pokemon-30th-celebration-mini-tin-display": {
      "title": "Pok\u00e9mon: 30th Celebration - Mini Tin Display",
@@ -5091,10 +5095,22 @@
      "game": "One Piece",
      "available": true,
      "price": 860.0
+    },
+    "mega-evolution-flowing-fists-booster-bundle": {
+     "title": "[PREORDER] Mega Evolution: Flowing Fists - Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 36.0
+    },
+    "pokemon-30th-celebration-ex-battle-deck-set-of-2": {
+     "title": "Pok\u00e9mon: 30th Celebration - ex Battle Deck [Set of 2]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 47.0
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5307,7 +5323,7 @@
      "title": "Pokemon Scarlet and Violet: Shrouded Fable Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 58.0,
+     "price": 57.0,
      "last_restock_alert": 1795125905
     },
     "pokemon-2024-trick-or-trade-booster-bundle-pre-order": {
@@ -6473,7 +6489,7 @@
      "title": "One Piece TCG: Red Monkey.D.Luffy Starter Deck EX (ST-31)",
      "game": "One Piece",
      "available": true,
-     "price": 27.0
+     "price": 28.0
     },
     "one-piece-tcg-green-roronoa-zoro-starter-deck-ex-st-32": {
      "title": "One Piece TCG: Green Roronoa Zoro Starter Deck EX (ST-32)",
@@ -6774,10 +6790,10 @@
      "price": 27.0
     },
     "pokemon-tcg-30th-celebration-sylveon-ex-box": {
-     "title": "Pokemon TCG: 30th Celebration Sylveon EX Box",
+     "title": "Pokemon TCG: 30th Celebration Sylveon EX Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 68.0
+     "price": 40.0
     },
     "pokemon-tcg-30th-celebration-knock-out-collection-box": {
      "title": "Pokemon TCG: 30th Celebration Knock Out Collection Box (SALE)",
@@ -7212,7 +7228,7 @@
      "title": "Pokemon TCG: 30th Celebration Ditto Premium Collection Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 75.0
+     "price": 70.0
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-box-night-sale": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Night) (SALE)",
@@ -7224,7 +7240,7 @@
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Day) (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 280.0
+     "price": 300.0
     },
     "pokemon-tcg-vmax-dragons-premium-collection-box": {
      "title": "Pokemon TCG: VMAX Dragons Premium Collection Box",
@@ -7374,7 +7390,7 @@
      "title": "Pokemon Scarlet and Violet: Unova Heavy Hitters Premium Collection Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 110.0
+     "price": 105.0
     },
     "magic-the-gathering-reality-fracture-play-booster-box-sale": {
      "title": "Magic The Gathering: Reality Fracture Play Booster Box (SALE)",
@@ -9589,7 +9605,7 @@
      "title": "Pokemon 30th Celebration Mini Tin 10-Tin Box",
      "game": "Pokemon",
      "available": true,
-     "price": 349.75
+     "price": 299.75
     },
     "magic-the-gathering-the-hobbit-gift-bundle-box": {
      "title": "Magic the Gathering The Hobbit Gift Bundle Box",
@@ -9676,9 +9692,8 @@
     "pokemon-30th-celebration-ultra-premium-collection-4-box-case": {
      "title": "Pokemon 30th Celebration Ultra Premium Collection 4-Box Case",
      "game": "Pokemon",
-     "available": false,
-     "price": 1399.75,
-     "unavail_since": 1797101910
+     "available": true,
+     "price": 1399.75
     },
     "pok-mon-go-team-pin-collectors-box": {
      "title": "Pok\u00e9mon Go Team INSTINCT Pin Collectors Box",
@@ -10256,9 +10271,10 @@
     "prismatic-evolutions-booster-bundle": {
      "title": "Pokemon Scarlet & Violet - Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 74.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797393253
     },
     "pokemon-mega-evolution-perfect-order-booster-bundle": {
      "title": "Pokemon Mega Evolution - Perfect Order Booster Bundle",
@@ -10413,7 +10429,7 @@
      "title": "Pokemon TCG: First Partner Illustration Collection (Series 2)",
      "game": "Pokemon",
      "available": true,
-     "price": 29.99
+     "price": 26.99
     },
     "prismatic-evolutions-super-premium-collection": {
      "title": "Pokemon Scarlet & Violet - Prismatic Evolutions Super Premium Collection",
@@ -11288,7 +11304,7 @@
      "title": "Pokemon Mega Evolution - Perfect Order Pokemon Center Elite Trainer Box (Exclusive)",
      "game": "Pokemon",
      "available": true,
-     "price": 122.99
+     "price": 114.99
     },
     "mega-evolution-pokemon-center-elite-trainer-box-exclusive-mega-gardevoir-me01-mega-evolution-meg": {
      "title": "Pokemon Mega Evolution - Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir] - ME01: Mega Evolution (MEG)",
@@ -11695,9 +11711,10 @@
     "pokemon-scarlet-violet-white-flare-elite-trainer-box": {
      "title": "Pokemon Scarlet & Violet - White Flare Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 159.99,
-     "last_restock_alert": 1797148541
+     "last_restock_alert": 1797148541,
+     "unavail_since": 1797393252
     },
     "30th-celebration-booster-bundle-me-30th-celebration-30c": {
      "title": "Pokemon 30th Celebration - Booster Bundle",
@@ -11890,7 +11907,7 @@
      "title": "Pokemon Mega Evolution - Chaos Rising Pokemon Center Elite Trainer Box (Exclusive)",
      "game": "Pokemon",
      "available": true,
-     "price": 129.99
+     "price": 119.99
     },
     "pokemon-scarlet-violet-black-bolt-booster-bundle": {
      "title": "Pokemon Scarlet & Violet - Black Bolt Booster Bundle",
@@ -11993,6 +12010,18 @@
      "game": "Pokemon",
      "available": true,
      "price": 129.99
+    },
+    "pokemon-30th-celebration-ditto-premium-collection-30c": {
+     "title": "Pokemon 30th Celebration - Ditto Premium Collection (30C)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 89.99
+    },
+    "pokemon-30th-celebration-ex-tin": {
+     "title": "Pokemon 30th Celebration - EX Tin",
+     "game": "Pokemon",
+     "available": true,
+     "price": 39.99
     }
    },
    "baselined": true,
@@ -14805,7 +14834,7 @@
      "title": "Pok\u00e9mon TCG: Chaos Rising: Booster Display",
      "game": "Pokemon",
      "available": false,
-     "price": 184.99,
+     "price": 169.99,
      "last_restock_alert": 1790371676,
      "unavail_since": 1795023409
     },
@@ -15177,9 +15206,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 224.99,
-     "last_restock_alert": 1797101906
+     "last_restock_alert": 1797101906,
+     "unavail_since": 1797393249
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -15239,10 +15269,9 @@
     "pokemon-tcg-perfect-order-booster-display": {
      "title": "Pok\u00e9mon TCG: Perfect Order: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 164.99,
-     "last_restock_alert": 1788271985,
-     "unavail_since": 1789084799
+     "last_restock_alert": 1797393252
     },
     "pokemon-tcg-mega-evolution-booster-display": {
      "title": "Pok\u00e9mon TCG: Mega Evolution: Enhanced Booster Display",
@@ -15414,7 +15443,7 @@
      "title": "Pok\u00e9mon TCG: Mega Evolution: Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 109.99,
+     "price": 119.99,
      "last_restock_alert": 1790371682,
      "unavail_since": 1790783427
     },
@@ -15605,10 +15634,9 @@
     "pokemon-tcg-30th-celebration-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 99.99,
-     "last_restock_alert": 1795045004,
-     "unavail_since": 1795737501
+     "available": true,
+     "price": 119.99,
+     "last_restock_alert": 1797393252
     },
     "pokemon-tcg-team-rockets-mewtwo-ex-league-battle-deck": {
      "title": "Pok\u00e9mon TCG: Team Rocket's Mewtwo ex League Battle Deck",
@@ -15619,10 +15647,9 @@
     "pokemon-tcg-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 54.99,
-     "last_restock_alert": 1795669732,
-     "unavail_since": 1795923492
+     "available": true,
+     "price": 59.99,
+     "last_restock_alert": 1797393252
     },
     "magic-the-gathering-the-hobbit-play-booster-display": {
      "title": "Magic the Gathering: Reality Fracture: Play Booster Display",
@@ -15689,14 +15716,14 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Ex Box",
      "game": "Pokemon",
      "available": true,
-     "price": 39.99,
+     "price": 44.99,
      "last_restock_alert": 1795579443
     },
     "pokemon-tcg-30th-celebration-tech-sticker-collection": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Tech Sticker Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 27.99,
+     "price": 29.99,
      "last_restock_alert": 1795737502,
      "unavail_since": 1796597862
     },
@@ -15704,7 +15731,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Poster Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 24.99,
+     "price": 29.99,
      "last_restock_alert": 1795125906,
      "unavail_since": 1795313019
     },
@@ -15732,9 +15759,9 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": false,
-     "price": 189.99,
-     "unavail_since": 1791225266
+     "available": true,
+     "price": 174.99,
+     "last_restock_alert": 1797393252
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
@@ -15965,7 +15992,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Ultra Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 299.99,
+     "price": 279.99,
      "last_restock_alert": 1795669732
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection-box": {
@@ -16245,7 +16272,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: ex Tin",
      "game": "Pokemon",
      "available": false,
-     "price": 21.99,
+     "price": 49.99,
      "unavail_since": 1794366543
     },
     "pokemon-tcg-black-bolt-booster-bundle": {
@@ -16272,9 +16299,9 @@
     "pokemon-tcg-surging-sparks-booster-display": {
      "title": "Pok\u00e9mon TCG: Surging Sparks Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 289.99,
-     "unavail_since": 1794627423
+     "last_restock_alert": 1797393252
     },
     "one-piece-tcg-english-version-2nd-anniversary-set": {
      "title": "One Piece TCG: 2nd Anniversary Set (English)",
@@ -16286,14 +16313,14 @@
      "title": "Pok\u00e9mon TCG: Delta Reign: Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 64.99,
+     "price": 69.99,
      "last_restock_alert": 1796877634
     },
     "pokemon-tcg-delta-reign-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 41.99,
+     "price": 37.99,
      "last_restock_alert": 1796877635
     },
     "pokemon-tcg-unova-poster-collection": {
@@ -16356,7 +16383,7 @@
      "title": "Pok\u00e9mon TCG: Charizard ex Special Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 44.99
+     "price": 39.99
     },
     "magic-the-gathering-star-trek-commander-deck-landing-party": {
      "title": "Magic the Gathering: Star Trek: Commander Deck: Landing Party",
