@@ -25625,8 +25625,9 @@
     "pokemon-aura-seeker-japanese-booster-box": {
      "title": "Pokemon Aura Seeker Japanese Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 84.95
+     "available": false,
+     "price": 84.95,
+     "unavail_since": 1797441911
     },
     "one-piece-illustration-box-11-pre-order": {
      "title": "One Piece Illustration Box 11 (Pre Order)",
@@ -25755,7 +25756,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
