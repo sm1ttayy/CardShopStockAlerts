@@ -1833,9 +1833,9 @@
     "one-piece-tcg-op-18-the-dominance-of-god-display-box-english": {
      "title": "One Piece TCG: [OP-18] The Dominance of God - Display Box [English]",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 174.23,
-     "unavail_since": 1795125902
+     "last_restock_alert": 1797434162
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
      "title": "Pokemon TCG: Scarlet & Violet 10.5: Unova Poster Collection",
@@ -5110,10 +5110,16 @@
      "game": "Pokemon",
      "available": true,
      "price": 47.0
+    },
+    "pokemon-30th-celebration-ex-tin-set-of-2": {
+     "title": "Pok\u00e9mon: 30th Celebration - ex Tin [Set of 2]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 105.0
     }
    },
    "baselined": true,
-   "check_cursor": 14,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -6486,13 +6492,13 @@
      "title": "One Piece TCG: Blue Kuzan Starter Deck EX (ST-33)",
      "game": "One Piece",
      "available": true,
-     "price": 16.0
+     "price": 18.0
     },
     "one-piece-tcg-red-monkey-d-luffy-starter-deck-ex-st-31": {
      "title": "One Piece TCG: Red Monkey.D.Luffy Starter Deck EX (ST-31)",
      "game": "One Piece",
      "available": true,
-     "price": 28.0
+     "price": 32.0
     },
     "one-piece-tcg-green-roronoa-zoro-starter-deck-ex-st-32": {
      "title": "One Piece TCG: Green Roronoa Zoro Starter Deck EX (ST-32)",
@@ -6692,7 +6698,7 @@
      "title": "Pokemon Scarlet and Violet: Surging Sparks Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 140.0
+     "price": 141.0
     },
     "pokemon-scarlet-and-violet-journey-together-elite-trainer-box-pre-order": {
      "title": "Pokemon Scarlet and Violet: Journey Together Elite Trainer Box",
@@ -9500,7 +9506,7 @@
      "title": "Pokemon Sword & Shield Silver Tempest Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 189.75
+     "price": 174.75
     },
     "pokemon-30th-celebration-knock-out-collection-24-box-case": {
      "title": "Pokemon 30th Celebration Knock Out Collection 24-Box Case",
