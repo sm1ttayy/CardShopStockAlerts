@@ -2165,9 +2165,10 @@
     "magic-the-gathering-foundations-jumpstart-booster-box": {
      "title": "Magic: The Gathering Foundations Jumpstart Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 109.0,
-     "last_restock_alert": 1796195036
+     "last_restock_alert": 1796195036,
+     "unavail_since": 1797395087
     },
     "magic-the-gathering-secrets-of-strixhaven-play-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Play Booster Box",
@@ -3383,9 +3384,10 @@
     "dominaria-remastered-draft-booster-box-display": {
      "title": "Dominaria Remastered Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 270.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1797395088
     },
     "commander-legends-baldurs-gate-set-booster-box-display": {
      "title": "Commander Legends: Battle for Baldur's Gate Set Booster Box Display",
@@ -3467,9 +3469,10 @@
     "unfinity-draft-booster-box-display": {
      "title": "Unfinity Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 170.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1797395088
     },
     "unfinity-collector-booster-box-display": {
      "title": "Unfinity Collector Booster Box Display",
@@ -5110,7 +5113,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 14,
    "error_streak": 0,
    "last_error": ""
   },
@@ -14230,14 +14233,16 @@
      "game": "Pokemon",
      "available": false,
      "price": 52.99,
-     "unavail_since": 1797246053
+     "unavail_since": 1797246053,
+     "delisted": true
     },
     "pokemon-tcg-30th-anniversary-booster-bundle": {
      "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
      "game": "Pokemon",
      "available": false,
      "price": 52.0,
-     "unavail_since": 1797246053
+     "unavail_since": 1797246053,
+     "delisted": true
     },
     "pokemon-tcg-first-partner-illustration-collection-series-1-2-3-bundle": {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 1 + 2 + 3 Bundle",
@@ -14264,7 +14269,8 @@
      "game": "Riftbound",
      "available": false,
      "price": 100.0,
-     "unavail_since": 1797148543
+     "unavail_since": 1797148543,
+     "delisted": true
     },
     "pokemon-tcg-mega-forces-tin-case-2-sets-of-tins": {
      "title": "Pokemon TCG: Mega Forces Tin Case (2 Sets of tins)",
@@ -14277,14 +14283,16 @@
      "game": "Pokemon",
      "available": false,
      "price": 285.0,
-     "unavail_since": 1797246053
+     "unavail_since": 1797246053,
+     "delisted": true
     },
     "pokemon-tcg-sv10-5-unova-heavy-hitters-premium-collection": {
      "title": "Pokemon TCG: SV10.5 Unova Heavy Hitters Premium Collection",
      "game": "Pokemon",
      "available": false,
      "price": 85.0,
-     "unavail_since": 1797246054
+     "unavail_since": 1797246054,
+     "delisted": true
     }
    },
    "baselined": true,
@@ -16419,7 +16427,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 23,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
