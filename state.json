@@ -19770,8 +19770,9 @@
     "one-piece-starter-deck-32-green-roronoa-zoro-st-32": {
      "title": "One Piece Starter Deck 32: Green Roronoa Zoro - ST-32",
      "game": "One Piece",
-     "available": true,
-     "price": 22.95
+     "available": false,
+     "price": 22.95,
+     "unavail_since": 1797447905
     },
     "one-piece-starter-deck-31-red-monkey-d-luffy-st-31": {
      "title": "One Piece Starter Deck 31: Red Monkey.D.Luffy - ST-31",
@@ -25770,7 +25771,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 37,
+   "check_cursor": 14,
    "error_streak": 0,
    "last_error": ""
   },
