@@ -1094,10 +1094,10 @@
     "one-piece-tcg-ib-10-illustration-box-vol-10-english": {
      "title": "One Piece TCG: [IB-10] Illustration Box Vol. 10 [English]",
      "game": "One Piece",
-     "available": false,
-     "price": 39.34,
-     "unavail_since": 1784083333,
-     "note": "Illustration Box Vol. 10 @ $22.99"
+     "available": true,
+     "price": 38.54,
+     "note": "Illustration Box Vol. 10 @ $22.99",
+     "last_restock_alert": 1797475946
     },
     "one-piece-tcg-ib-07-illustration-box-volume-7-english": {
      "title": "One Piece TCG: [IB-07] Illustration Box Vol. 7 [English]",
@@ -5115,7 +5115,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 43,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
@@ -16429,7 +16429,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 44,
    "error_streak": 0,
    "last_error": ""
   },
