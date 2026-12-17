@@ -1087,10 +1087,11 @@
     "one-piece-tcg-ib-08-illustration-box-volume-8-english": {
      "title": "One Piece TCG: [IB-08] Illustration Box Vol. 8 [English]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 40.76,
      "note": "Illustration Box Vol. 8 @ $22.99 (releases 7/31)",
-     "last_restock_alert": 1797460817
+     "last_restock_alert": 1797460817,
+     "unavail_since": 1797539800
     },
     "one-piece-tcg-ib-10-illustration-box-vol-10-english": {
      "title": "One Piece TCG: [IB-10] Illustration Box Vol. 10 [English]",
@@ -5118,7 +5119,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 43,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5331,7 +5332,7 @@
      "title": "Pokemon Scarlet and Violet: Shrouded Fable Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 57.0,
+     "price": 55.0,
      "last_restock_alert": 1795125905
     },
     "pokemon-2024-trick-or-trade-booster-bundle-pre-order": {
@@ -6697,7 +6698,7 @@
      "title": "Pokemon Scarlet and Violet: Surging Sparks Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 141.0
+     "price": 140.0
     },
     "pokemon-scarlet-and-violet-journey-together-elite-trainer-box-pre-order": {
      "title": "Pokemon Scarlet and Violet: Journey Together Elite Trainer Box",
@@ -11619,10 +11620,9 @@
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 124.99,
-     "last_restock_alert": 1792073641,
-     "unavail_since": 1796597861
+     "last_restock_alert": 1797539803
     },
     "pokemon-30th-celebration-ultra-premium-collection": {
      "title": "Pokemon 30th Celebration - Ultra-Premium Collection",
@@ -14238,8 +14238,9 @@
     "pokemon-tcg-30th-anniversary-elite-trainer-box-1": {
      "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 99.99
+     "available": false,
+     "price": 79.99,
+     "unavail_since": 1797539803
     },
     "pokemon-tcg-me06-delta-reign-elite-trainer-box": {
      "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box",
@@ -14252,9 +14253,8 @@
     "pokemon-tcg-30th-anniversary-booster-bundle": {
      "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 52.0,
-     "unavail_since": 1797246053,
      "delisted": true
     },
     "pokemon-tcg-first-partner-illustration-collection-series-1-2-3-bundle": {
@@ -14339,6 +14339,37 @@
      "available": false,
      "price": 680.0,
      "unavail_since": 1797523541
+    },
+    "pokemon-tcg-me06-delta-reign-booster-bundle-case-2": {
+     "title": "Pokemon TCG: ME06 Delta Reign Booster Bundle - Case",
+     "game": "Pokemon",
+     "available": true,
+     "price": 679.99
+    },
+    "pokemon-tcg-30th-anniversary-ditto-collection-box-1": {
+     "title": "Pokemon TCG: 30th Anniversary Ditto Collection Box",
+     "game": "Pokemon",
+     "available": false,
+     "price": 55.0,
+     "unavail_since": 1797539803
+    },
+    "pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2": {
+     "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night",
+     "game": "Pokemon",
+     "available": true,
+     "price": 600.0
+    },
+    "pokemon-tcg-30th-anniversary-battle-deck-set-1": {
+     "title": "Pokemon TCG: 30th Anniversary Battle Deck Set",
+     "game": "Pokemon",
+     "available": true,
+     "price": 35.0
+    },
+    "pokemon-tcg-30th-anniversary-poster-collection-box-1": {
+     "title": "Pokemon TCG: 30th Anniversary Poster Collection Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 20.0
     }
    },
    "baselined": true,
@@ -14851,9 +14882,10 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 359.99,
-     "last_restock_alert": 1797101909
+     "last_restock_alert": 1797101909,
+     "unavail_since": 1797539804
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -16050,9 +16082,9 @@
     "pokemon-tcg-30th-celebration-ditto-premium-collection-box": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Ditto Premium Collection Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 79.99,
-     "unavail_since": 1791381047
+     "last_restock_alert": 1797539806
     },
     "riftbound-league-of-legends-tcg-origins-booster-box": {
      "title": "Riftbound TCG: Origins: Booster Display",
