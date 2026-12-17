@@ -19908,8 +19908,9 @@
     "pokemon-30th-celebration-greninja-ex-box": {
      "title": "Pokemon 30th Celebration Greninja ex Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 44.95
+     "available": false,
+     "price": 44.95,
+     "unavail_since": 1797547807
     },
     "pokemon-30th-celebration-sylveon-ex-box": {
      "title": "Pokemon 30th Celebration Sylveon ex Box",
@@ -25872,7 +25873,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 60,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
