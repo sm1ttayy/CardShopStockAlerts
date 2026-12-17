@@ -1998,8 +1998,9 @@
     "sword-shield-evolving-skies-booster-box-display": {
      "title": "Pokemon: Sword & Shield: Evolving Skies - Booster Box Display",
      "game": "Pokemon",
-     "available": true,
-     "price": 2340.0
+     "available": false,
+     "price": 2340.0,
+     "unavail_since": 1797522802
     },
     "mega-evolution-phantasmal-flames-booster-bundle": {
      "title": "Mega Evolution: Phantasmal Flames Booster Bundle - Pokemon",
@@ -2011,9 +2012,10 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 155.0,
-     "last_restock_alert": 1796579968
+     "last_restock_alert": 1796579968,
+     "unavail_since": 1797522800
     },
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
@@ -2163,10 +2165,9 @@
     "magic-the-gathering-foundations-jumpstart-booster-box": {
      "title": "Magic: The Gathering Foundations Jumpstart Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 109.0,
-     "last_restock_alert": 1796195036,
-     "unavail_since": 1797395087
+     "last_restock_alert": 1797522801
     },
     "magic-the-gathering-secrets-of-strixhaven-play-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Play Booster Box",
@@ -4579,7 +4580,7 @@
      "title": "One Piece: Starter Deck 33 - BLUE Kuzan [ST-33]",
      "game": "One Piece",
      "available": false,
-     "price": 18.0,
+     "price": 15.0,
      "unavail_since": 1796229704
     },
     "one-piece-starter-deck-31-red-monkey-d-luffy-st-31": {
@@ -5117,7 +5118,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 3,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7131,7 +7132,7 @@
      "title": "Riftbound League of Legends TCG: Radiance Booster Box",
      "game": "Riftbound",
      "available": false,
-     "price": 98.0,
+     "price": 97.0,
      "last_restock_alert": 1795551262,
      "unavail_since": 1796579969
     },
@@ -11369,8 +11370,9 @@
     "copy-of-dominaria-united-set-booster-box-frank-sons": {
      "title": "Magic: The Gathering - Dominaria United Set Booster Box",
      "game": "MTG",
-     "available": true,
-     "price": 299.99
+     "available": false,
+     "price": 299.99,
+     "unavail_since": 1797522803
     },
     "copy-of-dominaria-united-draft-booster-box-1": {
      "title": "Magic: The Gathering - Dominaria United Draft Booster Box",
@@ -11400,8 +11402,9 @@
     "march-of-the-machine-set-booster-box": {
      "title": "Magic: The Gathering - March of the Machine Set Booster Box",
      "game": "MTG",
-     "available": true,
-     "price": 299.99
+     "available": false,
+     "price": 299.99,
+     "unavail_since": 1797522803
     },
     "crown-zenith-elite-trainer-box": {
      "title": "Pokemon Sword & Shield - Crown Zenith Elite Trainer Box",
@@ -14327,7 +14330,8 @@
      "game": "Pokemon",
      "available": false,
      "price": 140.0,
-     "unavail_since": 1797500153
+     "unavail_since": 1797500153,
+     "delisted": true
     }
    },
    "baselined": true,
@@ -16460,7 +16464,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 5,
    "error_streak": 0,
    "last_error": ""
   },
