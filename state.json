@@ -25864,7 +25864,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
@@ -35159,8 +35159,9 @@
     "pokemon-tcg-scarlet-violet-journey-together-enhanced-booster-display-36": {
      "title": "Pokemon TCG Scarlet & Violet  Journey Together Booster Display (36) - Non Enhanced",
      "game": "Pokemon",
-     "available": true,
-     "price": 209.99
+     "available": false,
+     "price": 199.99,
+     "unavail_since": 1797543937
     },
     "magic-the-gathering-fra-reality-fracture-draft-night": {
      "title": "Magic The Gathering: FRA Reality Fracture Draft Night",
