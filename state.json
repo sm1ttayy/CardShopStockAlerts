@@ -18857,7 +18857,7 @@
      "title": "Secrets of Strixhaven Bundle",
      "game": "MTG",
      "available": true,
-     "price": 42.95
+     "price": 44.95
     },
     "avatar-the-last-airbender-bundle-preorder": {
      "title": "Avatar The Last Airbender Bundle",
@@ -19584,18 +19584,16 @@
     "pokemon-30th-ultra-premium-collection-day": {
      "title": "Pokemon 30th Ultra-Premium Collection - Day",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 299.95,
-     "last_restock_alert": 1793997910,
-     "unavail_since": 1797365409
+     "last_restock_alert": 1797478509
     },
     "pokemon-30th-ultra-premium-collection-night": {
      "title": "Pokemon 30th Ultra-Premium Collection - Night",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 329.95,
-     "last_restock_alert": 1797351013,
-     "unavail_since": 1797366307
+     "last_restock_alert": 1797478509
     },
     "pokemon-mega-battle-deck-mega-diancie-ex": {
      "title": "Pokemon Mega Battle Deck: Mega Diancie ex",
@@ -19830,6 +19828,12 @@
      "game": "One Piece",
      "available": true,
      "price": 17.95
+    },
+    "pokemon-30th-celebration-greninja-ex-box": {
+     "title": "Pokemon 30th Celebration Greninja ex Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 44.95
     }
    },
    "baselined": true,
@@ -21186,8 +21190,9 @@
     "mtg-starter-commander-deck-draconic-destruction": {
      "title": "MTG - Starter Commander Deck - Draconic Destruction",
      "game": "MTG",
-     "available": true,
-     "price": 59.95
+     "available": false,
+     "price": 59.95,
+     "unavail_since": 1797478515
     },
     "mtg-tarkir-dragonstorm-commander-decks-set-of-5": {
      "title": "MTG - Tarkir: Dragonstorm - Commander Decks - Set of 5",
@@ -22360,7 +22365,7 @@
      "title": "One Piece Card Game - Heroines Gift Collection Box",
      "game": "One Piece",
      "available": true,
-     "price": 119.95,
+     "price": 109.95,
      "last_restock_alert": 1795741219
     },
     "mtg-theros-beyond-death-english-booster-box": {
@@ -23614,9 +23619,10 @@
     "one-piece-cg-illustration-box-vol-10-pre-order": {
      "title": "One Piece CG - Illustration Box Vol. 10",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 69.95,
-     "last_restock_alert": 1797373503
+     "last_restock_alert": 1797373503,
+     "unavail_since": 1797478505
     },
     "one-piece-cg-illustration-box-vol-9-pre-order": {
      "title": "One Piece CG - Illustration Box Vol. 9",
@@ -25204,9 +25210,10 @@
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.95,
-     "last_restock_alert": 1796852421
+     "last_restock_alert": 1796852421,
+     "unavail_since": 1797478510
     },
     "mtg-commander-masters-english-set-booster-box-pre-order-1": {
      "title": "MTG - Commander Masters - English Set Booster Box",
@@ -25510,15 +25517,16 @@
     "pokemon-tcg-mega-set-6-delta-reign-booster-bundle-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 42.95,
-     "last_restock_alert": 1797449108
+     "last_restock_alert": 1797449108,
+     "unavail_since": 1797478510
     },
     "pokemon-tcg-charizard-ex-special-collection": {
      "title": "Pokemon TCG: Charizard ex Special Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 69.95,
+     "price": 59.95,
      "last_restock_alert": 1794977197
     },
     "mtg-star-trek-commander-deck-landing-party-pre-order": {
@@ -25577,10 +25585,9 @@
     "riftbound-league-of-legends-tcg-gift-of-the-rift-bundle-pre-order": {
      "title": "Riftbound - League of Legends TCG - Gift of The Rift Bundle",
      "game": "Riftbound",
-     "available": false,
-     "price": 129.95,
-     "last_restock_alert": 1797296444,
-     "unavail_since": 1797304835
+     "available": true,
+     "price": 139.95,
+     "last_restock_alert": 1797478512
     },
     "one-piece-card-game-super-pre-release-starter-deck-st01-straw-hat-crew": {
      "title": "One Piece Card Game - Super Pre-Release Starter Deck - ST01 - Straw Hat Crew",
@@ -25764,10 +25771,16 @@
      "available": false,
      "price": 409.95,
      "unavail_since": 1797277513
+    },
+    "mtg-star-trek-commander-deck-federation-fleet-pre-order": {
+     "title": "MTG Star Trek Commander Deck - Federation Fleet",
+     "game": "MTG",
+     "available": true,
+     "price": 74.95
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 50,
    "error_streak": 0,
    "last_error": ""
   },
@@ -27061,6 +27074,12 @@
      "game": "MTG",
      "available": true,
      "price": 169.99
+    },
+    "rival-battle-deck-marnie": {
+     "title": "Rival Battle Deck (Marnie)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 79.99
     }
    },
    "baselined": true,
@@ -29519,7 +29538,7 @@
      "title": "Aetherdrift Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 101.75,
+     "price": 101.49,
      "last_restock_alert": 1792106126
     },
     "foundations-jumpstart-booster-display": {
@@ -29742,7 +29761,7 @@
      "title": "Paramount War Booster Box [OP02]",
      "game": "One Piece",
      "available": true,
-     "price": 401.75,
+     "price": 397.75,
      "last_restock_alert": 1796764221
     },
     "premium-booster-booster-box-prb01": {
@@ -29978,7 +29997,7 @@
      "title": "Mega Evolution Enhanced Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 279.75,
+     "price": 279.49,
      "last_restock_alert": 1787168758
     },
     "japanese-violet-ex-booster-box": {
@@ -30040,7 +30059,7 @@
      "title": "Romance Dawn Booster Box [OP01] [Wave 2 - White]",
      "game": "One Piece",
      "available": true,
-     "price": 1059.75
+     "price": 1008.75
     },
     "unbroken-bonds-booster-box": {
      "title": "Unbroken Bonds Booster Box",
@@ -30081,7 +30100,7 @@
      "title": "Surging Sparks Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 297.75,
+     "price": 294.75,
      "last_restock_alert": 1787505026
     },
     "japanese-sky-legend-booster-box": {
@@ -30193,7 +30212,7 @@
      "title": "Obsidian Flames Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 369.75,
+     "price": 364.75,
      "last_restock_alert": 1792852845
     },
     "final-fantasy-play-booster-box": {
@@ -30280,7 +30299,7 @@
      "title": "Scarlet & Violet Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 304.75,
+     "price": 300.75,
      "last_restock_alert": 1792852845
     },
     "cosmic-eclipse-booster-box": {
@@ -30419,7 +30438,7 @@
      "title": "Temporal Forces Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 395.64,
+     "price": 326.99,
      "last_restock_alert": 1792853514
     },
     "pokemon-japanese-clay-burst-booster-box": {
@@ -30474,7 +30493,7 @@
      "title": "Stellar Crown Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 302.75,
+     "price": 298.75,
      "last_restock_alert": 1793045740
     },
     "sun-moon-base-booster-box": {
@@ -30613,7 +30632,7 @@
      "title": "Pitch Black Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 75.75
+     "price": 73.75
     },
     "chaos-rising-elite-trainer-box": {
      "title": "Chaos Rising Elite Trainer Box",
@@ -30669,13 +30688,13 @@
      "title": "Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 79.99
+     "price": 79.75
     },
     "ascended-heroes-booster-bundle": {
      "title": "Ascended Heroes Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 79.49,
+     "price": 73.99,
      "last_restock_alert": 1787961356
     },
     "destined-rivals-booster-bundle": {
@@ -31123,7 +31142,7 @@
      "title": "Surging Sparks Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 72.49,
+     "price": 72.25,
      "last_restock_alert": 1792852850
     },
     "dungeons-of-death-commander-deck": {
@@ -31564,7 +31583,7 @@
      "title": "The Hobbit Play Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 137.25
+     "price": 135.25
     },
     "mega-symphonia-booster-box": {
      "title": "Mega Symphonia Booster Box",
@@ -32014,14 +32033,14 @@
      "title": "White Flare Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 89.75,
+     "price": 84.99,
      "last_restock_alert": 1789592443
     },
     "mega-evolution-booster-bundle": {
      "title": "Mega Evolution Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 64.75
+     "price": 62.49
     },
     "pokemon-celebrations-deluxe-pin-collection-zacian-lv-x": {
      "title": "Celebrations Deluxe Pin Collection [Zacian LV. X]",
@@ -32082,7 +32101,7 @@
      "title": "Double Pack Set Vol. 10",
      "game": "One Piece",
      "available": true,
-     "price": 36.25,
+     "price": 35.49,
      "last_restock_alert": 1793052638
     },
     "phantasmal-flames-booster-bundle": {
@@ -32459,7 +32478,7 @@
      "title": "Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 52.75
+     "price": 52.49
     },
     "30th-celebration-booster-bundle-wave-2": {
      "title": "30th Celebration Booster Bundle - Wave 2",
@@ -32707,7 +32726,7 @@
      "title": "Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 175.99,
+     "price": 173.75,
      "last_restock_alert": 1793915554
     },
     "streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -32913,7 +32932,7 @@
      "title": "Shrouded Fable Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 53.99
+     "price": 53.75
     },
     "star-trek-bundle": {
      "title": "Star Trek Bundle",
@@ -32967,7 +32986,7 @@
      "title": "MEGA Expansion 30th Celebration Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 147.75
+     "price": 144.75
     },
     "pokemon-mythical-squishy-premium-collection": {
      "title": "Mythical Squishy Premium Collection",
@@ -33044,8 +33063,9 @@
     "gift-of-the-rift-bundle": {
      "title": "Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": true,
-     "price": 106.75
+     "available": false,
+     "price": 104.25,
+     "unavail_since": 1797478523
     },
     "extra-booster-one-piece-heroines-edition-vol-2-booster-box": {
      "title": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
@@ -33082,7 +33102,7 @@
      "title": "Delta Reign Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 70.75
+     "price": 69.25
     },
     "pokemon-journey-together-elite-trainer-box": {
      "title": "Journey Together Elite Trainer Box",
@@ -33143,13 +33163,13 @@
      "title": "Delta Reign Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 39.75
+     "price": 38.99
     },
     "pokemon-darkness-ablaze-elite-trainer-box": {
      "title": "Darkness Ablaze Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 144.75
+     "price": 139.75
     },
     "pokemon-sun-and-moon-base-set-booster-pack-1x-random-art": {
      "title": "Sun & Moon Base Set Booster Pack",
@@ -33865,9 +33885,9 @@
     "one-piece-tcg-op-17-the-worlds-strongest-warriors-english-booster-box-24-packs": {
      "title": "One Piece TCG OP-17  The World's Strongest Warriors English Booster Box (24 Packs)",
      "game": "One Piece",
-     "available": false,
-     "price": 324.95,
-     "unavail_since": 1785509141
+     "available": true,
+     "price": 239.95,
+     "last_restock_alert": 1797478525
     },
     "funko-pop-one-piece-donquixote-doflamingo-og-box-dual-signed-autographed-by-robert-mccollum-and-hideyuki-tanaka-400-swau-certified": {
      "title": "Funko Pop! One Piece Donquixote Doflamingo (OG Box) Dual Signed Autographed by Robert McCollum and Hideyuki Tanaka #400 (SWAU Certified)",
