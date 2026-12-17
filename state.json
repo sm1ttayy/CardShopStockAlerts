@@ -18413,9 +18413,10 @@
     "riftbound-vendetta-vault-bundle": {
      "title": "Riftbound Vendetta Vault Bundle",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 37.95,
-     "last_restock_alert": 1796852422
+     "last_restock_alert": 1796852422,
+     "unavail_since": 1797546910
     },
     "riftbound-vendetta-showdown-decks-zed-vs-shen": {
      "title": "Riftbound Vendetta Showdown Decks: Zed vs Shen",
@@ -25864,7 +25865,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
