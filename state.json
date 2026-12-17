@@ -19914,8 +19914,9 @@
     "pokemon-30th-celebration-sylveon-ex-box": {
      "title": "Pokemon 30th Celebration Sylveon ex Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 44.95
+     "available": false,
+     "price": 44.95,
+     "unavail_since": 1797550807
     }
    },
    "baselined": true,
@@ -25134,10 +25135,9 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.95,
-     "last_restock_alert": 1797269108,
-     "unavail_since": 1797447008
+     "last_restock_alert": 1797550808
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -25233,10 +25233,9 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 219.95,
-     "last_restock_alert": 1797280806,
-     "unavail_since": 1797452106
+     "last_restock_alert": 1797550807
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -25872,7 +25871,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 59,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
