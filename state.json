@@ -21950,9 +21950,9 @@
     "one-piece-card-game-starter-deck-st18-monkey-d-luffy": {
      "title": "One Piece Card Game - Starter Deck - ST18 - Monkey D. Luffy",
      "game": "One Piece",
-     "available": false,
-     "price": 199.95,
-     "unavail_since": 1790432111
+     "available": true,
+     "price": 119.95,
+     "last_restock_alert": 1797546604
     },
     "mtg-universes-beyond-teenage-mutant-ninja-turtles-play-booster-box": {
      "title": "MTG - Universes Beyond: Teenage Mutant Ninja Turtles - Play Booster Box",
@@ -25864,7 +25864,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 5,
    "error_streak": 0,
    "last_error": ""
   },
