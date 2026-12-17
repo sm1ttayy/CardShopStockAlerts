@@ -25740,9 +25740,10 @@
     "one-piece-illustration-box-11-pre-order": {
      "title": "One Piece Illustration Box 11 (Pre Order)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 59.95,
-     "last_restock_alert": 1796678712
+     "last_restock_alert": 1796678712,
+     "unavail_since": 1797547507
     },
     "one-piece-illustration-box-12-pre-order": {
      "title": "One Piece Illustration Box 12 (Pre Order)",
@@ -25871,7 +25872,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 60,
    "error_streak": 0,
    "last_error": ""
   },
