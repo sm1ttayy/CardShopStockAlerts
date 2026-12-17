@@ -18859,7 +18859,7 @@
      "title": "Pokemon SV: Black Bolt Unova Poster Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 35.95,
+     "price": 32.95,
      "last_restock_alert": 1796856009
     },
     "ascended-heroes-tech-sticker-collection-gastly": {
@@ -22870,9 +22870,10 @@
     "pokemon-scarlet-violet-prismatic-evolutions-booster-bundle-pre-order": {
      "title": "Pokemon Scarlet & Violet Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 139.99,
-     "last_restock_alert": 1788897911
+     "last_restock_alert": 1788897911,
+     "unavail_since": 1797540312
     },
     "pokemon-tcg-mega-evolution-phantasmal-flames-booster-bundle-max-6-pre-order": {
      "title": "Pokemon TCG Mega Evolution Phantasmal Flames Booster Bundle",
@@ -25862,7 +25863,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
