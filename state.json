@@ -931,9 +931,10 @@
     "riftbound-tcg-league-of-legends-radiance-display-box": {
      "title": "Riftbound TCG: League of Legends: Radiance - Display Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 86.68,
-     "last_restock_alert": 1797148543
+     "last_restock_alert": 1797148543,
+     "unavail_since": 1797500154
     },
     "one-piece-tcg-op-18-title-tba-display-box-english": {
      "title": "One Piece TCG: [OP-18] TITLE TBA - Display Box [English] (Pre-Order)",
@@ -1220,9 +1221,10 @@
     "one-piece-tcg-starter-deck-blue-kuzan-st-33": {
      "title": "One Piece TCG: Starter Deck Blue - Kuzan (ST-33)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 10.77,
-     "last_restock_alert": 1797460818
+     "last_restock_alert": 1797460818,
+     "unavail_since": 1797500150
     },
     "one-piece-tcg-starter-deck-red-monkey-d-luffy-st-31": {
      "title": "One Piece TCG: Starter Deck Red - Monkey.D.Luffy (ST-31)",
@@ -1931,9 +1933,9 @@
     "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
      "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": false,
-     "price": 97.68,
-     "unavail_since": 1797148543
+     "available": true,
+     "price": 103.78,
+     "last_restock_alert": 1797500154
     }
    },
    "baselined": true,
@@ -2016,10 +2018,9 @@
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 155.0,
-     "last_restock_alert": 1793899731,
-     "unavail_since": 1797317351
+     "last_restock_alert": 1797500154
     },
     "riftbound-league-of-legends-tcg-vendetta-booster-box": {
      "title": "Riftbound: League of Legends TCG - Vendetta Booster Box",
@@ -2033,7 +2034,7 @@
      "title": "Riftbound: League of Legends TCG - Origins Booster Display Box",
      "game": "Riftbound",
      "available": false,
-     "price": 129.0,
+     "price": 179.0,
      "last_restock_alert": 1794366543,
      "unavail_since": 1797124710
     },
@@ -2756,8 +2757,9 @@
     "emperors-in-the-new-world-booster-box-op09": {
      "title": "Emperors in the New World Booster Box [OP09]",
      "game": "One Piece",
-     "available": true,
-     "price": 579.0
+     "available": false,
+     "price": 579.0,
+     "unavail_since": 1797500151
     },
     "innistrad-remastered-collector-booster-box": {
      "title": "Innistrad Remastered Collector Booster Box",
@@ -4755,7 +4757,7 @@
      "title": "Riftbound: League of Legends TCG - Spiritforged Champion Deck [Fiora]",
      "game": "Riftbound",
      "available": true,
-     "price": 35.0,
+     "price": 39.0,
      "last_restock_alert": 1797148543
     },
     "magic-the-gathering-lorwyn-eclipsed-bundle": {
@@ -4959,9 +4961,9 @@
     "mega-evolution-delta-reign-elite-trainer-box": {
      "title": "Mega Evolution: Delta Reign - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 65.0,
-     "unavail_since": 1797393252
+     "last_restock_alert": 1797500152
     },
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon: 30th Celebration - Booster Bundle",
@@ -4987,16 +4989,16 @@
     "pokemon-30th-celebration-ultra-premium-collection-day": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Day]",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 289.0,
-     "unavail_since": 1797393253
+     "last_restock_alert": 1797500153
     },
     "pokemon-30th-celebration-mini-tin-display": {
      "title": "Pok\u00e9mon: 30th Celebration - Mini Tin Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 165.0,
-     "unavail_since": 1797101910
+     "last_restock_alert": 1797500153
     },
     "one-piece-extra-booster-anime-25th-collection-box-eb-02": {
      "title": "One Piece Extra Booster: Anime 25th Collection Box [EB-02]",
@@ -5115,7 +5117,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 27,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7409,6 +7411,12 @@
      "game": "Riftbound",
      "available": true,
      "price": 105.0
+    },
+    "pkm_slvertempst_etb": {
+     "title": "Pokemon TCG: Sword and Shield - Silver Tempest Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 180.0
     }
    },
    "baselined": true,
@@ -11659,9 +11667,10 @@
     "pokemon-30th-celebration-poster-collection": {
      "title": "Pokemon 30th Celebration - Poster Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 34.99,
-     "last_restock_alert": 1790813504
+     "last_restock_alert": 1790813504,
+     "unavail_since": 1797500153
     },
     "paldean-fates-great-tusk-ex-iron-treads-ex-premium-collection-sv-paldean-fates-paf": {
      "title": "Paldean Fates Great Tusk ex & Iron Treads ex Premium Collection",
@@ -13535,10 +13544,9 @@
     "pokemon-tcg-30th-anniversary-elite-trainer-box": {
      "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 150.0,
-     "delisted": true,
-     "unavail_since": 1784850181
+     "available": true,
+     "price": 79.85,
+     "delisted": true
     },
     "pokemon-tcg-me05-pitch-black-elite-trainer-box": {
      "title": "Pokemon TCG: ME05 Pitch Black Elite Trainer Box",
@@ -14295,6 +14303,31 @@
      "price": 85.0,
      "unavail_since": 1797246054,
      "delisted": true
+    },
+    "pokemon-tcg-30th-anniversary-booster-bundle-1": {
+     "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 52.0
+    },
+    "pokemon-tcg-30th-anniversary-ditto-collection-box": {
+     "title": "Pokemon TCG: 30th Anniversary Ditto Collection Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 50.0
+    },
+    "pokemon-tcg-30th-anniversary-battle-deck-set": {
+     "title": "Pokemon TCG: 30th Anniversary Battle Deck Set",
+     "game": "Pokemon",
+     "available": true,
+     "price": 30.0
+    },
+    "pokemon-tcg-30th-anniversary-mini-tin-display-sealed": {
+     "title": "Pokemon TCG: 30th Anniversary Mini Tin Display Sealed",
+     "game": "Pokemon",
+     "available": false,
+     "price": 140.0,
+     "unavail_since": 1797500153
     }
    },
    "baselined": true,
@@ -14369,10 +14402,9 @@
     "pokemon-tcg-prismatic-evolution-elite-trainer-box-1": {
      "title": "Pok\u00e9mon TCG: Prismatic Evolutions: Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 119.99,
-     "last_restock_alert": 1793850132,
-     "unavail_since": 1795923491
+     "last_restock_alert": 1797500152
     },
     "pokemon-tcg-perfect-order-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: Perfect Order: Elite Trainer Box",
@@ -14770,10 +14802,9 @@
     "pokemon-tcg-pitch-black-booster-display": {
      "title": "Pok\u00e9mon TCG: Pitch Black: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 169.99,
-     "last_restock_alert": 1792506213,
-     "unavail_since": 1793850132
+     "last_restock_alert": 1797500152
     },
     "pokemon-tcg-pitch-black-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Pitch Black: Booster Bundle",
@@ -14810,7 +14841,7 @@
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 379.99,
+     "price": 359.99,
      "last_restock_alert": 1797101909
     },
     "lost-origin-booster-display": {
@@ -16429,7 +16460,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 44,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
