@@ -25292,18 +25292,16 @@
     "pokemon-30th-celebration-mew-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mew Collection",
      "game": "Pokemon",
-     "available": false,
-     "price": 59.95,
-     "last_restock_alert": 1796856023,
-     "unavail_since": 1797537613
+     "available": true,
+     "price": 64.95,
+     "last_restock_alert": 1797551410
     },
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
      "game": "Pokemon",
-     "available": false,
-     "price": 59.95,
-     "last_restock_alert": 1796852421,
-     "unavail_since": 1797478510
+     "available": true,
+     "price": 64.95,
+     "last_restock_alert": 1797551410
     },
     "mtg-commander-masters-english-set-booster-box-pre-order-1": {
      "title": "MTG - Commander Masters - English Set Booster Box",
@@ -25872,7 +25870,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 49,
    "error_streak": 0,
    "last_error": ""
   },
