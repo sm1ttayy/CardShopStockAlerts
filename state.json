@@ -19659,9 +19659,10 @@
     "pokemon-30th-ultra-premium-collection-day": {
      "title": "Pokemon 30th Ultra-Premium Collection - Day",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 299.95,
-     "last_restock_alert": 1797478509
+     "last_restock_alert": 1797478509,
+     "unavail_since": 1797542406
     },
     "pokemon-30th-ultra-premium-collection-night": {
      "title": "Pokemon 30th Ultra-Premium Collection - Night",
@@ -25863,7 +25864,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 62,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
