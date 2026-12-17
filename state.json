@@ -17048,9 +17048,10 @@
     "pokemon-tcg-30th-celebration-classic-collection-1x-pack-moonshot-rips-opened-live-on-stream": {
      "title": "Pokemon TCG: 30th Celebration Classic Collection 1x Pack - Moonshot Rips (OPENED LIVE ON STREAM)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797537614
     },
     "star-trek-play-box-moonshot-rips": {
      "title": "Star Trek Play Box - Moonshot Rips (OPENED LIVE ON STREAM)",
@@ -19873,6 +19874,12 @@
     },
     "pokemon-30th-celebration-greninja-ex-box": {
      "title": "Pokemon 30th Celebration Greninja ex Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 44.95
+    },
+    "pokemon-30th-celebration-sylveon-ex-box": {
+     "title": "Pokemon 30th Celebration Sylveon ex Box",
      "game": "Pokemon",
      "available": true,
      "price": 44.95
@@ -25245,9 +25252,10 @@
     "pokemon-30th-celebration-mew-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mew Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.95,
-     "last_restock_alert": 1796856023
+     "last_restock_alert": 1796856023,
+     "unavail_since": 1797537613
     },
     "pokemon-30th-celebration-mewtwo-collection-pre-order": {
      "title": "Pokemon 30th Celebration Mewtwo Collection",
@@ -25822,7 +25830,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 7,
+   "check_cursor": 47,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29775,7 +29783,7 @@
      "title": "March of the Machine Set Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 236.75,
+     "price": 244.75,
      "last_restock_alert": 1795551335
     },
     "the-brothers-war-set-booster-box": {
@@ -30404,7 +30412,7 @@
      "title": "Murders at Karlov Manor Play Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 145.99,
+     "price": 149.25,
      "unavail_since": 1795799433
     },
     "mtg-wilds-of-eldraine-set-booster-box": {
@@ -30680,7 +30688,7 @@
      "title": "Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 73.75
+     "price": 72.75
     },
     "pokemon-go-elite-trainer-box": {
      "title": "Pokemon GO Elite Trainer Box",
@@ -31625,13 +31633,13 @@
      "title": "The Hobbit Play Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 135.25
+     "price": 137.25
     },
     "mega-symphonia-booster-box": {
      "title": "Mega Symphonia Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 79.25
+     "price": 73.75
     },
     "march-of-the-machine-the-aftermath-epilogue-booster-display": {
      "title": "March of the Machine: The Aftermath - Epilogue Booster Display",
@@ -32811,7 +32819,7 @@
      "title": "The World's Strongest Warriors Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 252.75,
+     "price": 243.75,
      "unavail_since": 1794755123
     },
     "radiance-showdown-decks-evelynn-vs-seraphine": {
@@ -32980,7 +32988,7 @@
      "title": "Star Trek Bundle",
      "game": "MTG",
      "available": true,
-     "price": 46.75
+     "price": 47.75
     },
     "teenage-mutant-ninja-turtles-commander-deck-turtle-power": {
      "title": "Teenage Mutant Ninja Turtles Commander Deck - Turtle Power!",
@@ -33016,7 +33024,7 @@
      "title": "Star Trek Commander Deck - Landing Party",
      "game": "MTG",
      "available": true,
-     "price": 53.99
+     "price": 55.99
     },
     "30th-celebration-mini-tin-moltres": {
      "title": "30th Celebration Mini Tin [Moltres]",
@@ -33058,7 +33066,7 @@
      "title": "A Fist of Divine Speed Booster Box [OP11]",
      "game": "One Piece",
      "available": true,
-     "price": 485.75
+     "price": 486.99
     },
     "evolving-skies-pokemon-center-elite-trainer-box-espeon-sylveon-vaporeon-glaceon": {
      "title": "Evolving Skies Pokemon Center Elite Trainer Box [Espeon, Sylveon, Vaporeon, Glaceon]",
@@ -33126,7 +33134,7 @@
      "title": "Edge of Eternities - Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 228.25
+     "price": 229.75
     },
     "paramount-war-booster-pack": {
      "title": "Paramount War - Booster Pack",
@@ -33150,7 +33158,7 @@
      "title": "Journey Together Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 139.99
+     "price": 138.75
     },
     "white-flare-elite-trainer-box": {
      "title": "White Flare Elite Trainer Box",
@@ -33180,7 +33188,7 @@
      "title": "Charizard ex Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 103.75
+     "price": 103.99
     },
     "secrets-of-strixhaven-bundle": {
      "title": "Secrets of Strixhaven - Bundle",
@@ -33205,7 +33213,7 @@
      "title": "Delta Reign Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 38.99
+     "price": 39.75
     },
     "pokemon-darkness-ablaze-elite-trainer-box": {
      "title": "Darkness Ablaze Elite Trainer Box",
@@ -33223,7 +33231,7 @@
      "title": "Scarlet & Violet Elite Trainer Box [Koraidon]",
      "game": "Pokemon",
      "available": true,
-     "price": 144.75
+     "price": 144.99
     }
    },
    "baselined": true,
@@ -34343,10 +34351,9 @@
     "pokemon-tcg-30th-celebration-booster-bundle-6-booster-packs-pre-order": {
      "title": "Pokemon TCG 30th Celebration Booster Bundle (6 Booster Packs)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 58.95,
-     "last_restock_alert": 1796339127,
-     "unavail_since": 1796339129
+     "last_restock_alert": 1797537632
     },
     "pokemon-tcg-30th-celebration-poster-collection-pre-order": {
      "title": "Pokemon TCG 30th Celebration Poster Collection",
@@ -34522,19 +34529,18 @@
      "last_restock_alert": 1794974433
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-pre-order": {
-     "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Day Espeon UPC (Wave 2 Late Nov)",
+     "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Day Espeon UPC",
      "game": "Pokemon",
      "available": true,
-     "price": 334.95,
+     "price": 294.95,
      "last_restock_alert": 1794974433
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-pre-order": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Night Umbreon UPC",
      "game": "Pokemon",
-     "available": false,
-     "price": 359.95,
-     "last_restock_alert": 1794974433,
-     "unavail_since": 1796764231
+     "available": true,
+     "price": 309.95,
+     "last_restock_alert": 1797537632
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection-pre-order": {
      "title": "Pokemon TCG: 30th Celebration Ditto Premium Collection",
@@ -35451,7 +35457,7 @@
      "title": "One Piece TCG The Dominance Of God Booster Display (OP-18) (24CT) OP-18-BB",
      "game": "One Piece",
      "available": true,
-     "price": 199.99,
+     "price": 169.99,
      "delisted": true
     },
     "the-op-usaopoly-clue-one-piece-edition-board-game-officially-licensed-anime-mystery-game-usa-cl113-879": {
