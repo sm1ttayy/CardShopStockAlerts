@@ -24343,9 +24343,10 @@
     "riftbound-league-of-legends-legacy-booster-box-pre-order": {
      "title": "Riftbound: League of Legends - Legacy Booster Box (Pre Order)",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 199.95,
-     "last_restock_alert": 1797552317
+     "last_restock_alert": 1797552317,
+     "unavail_since": 1797559212
     },
     "one-piece-tcg-op07-booster-box-pre-order": {
      "title": "One Piece TCG OP07 500 Years In The Future Booster Box",
@@ -25872,7 +25873,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 57,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
