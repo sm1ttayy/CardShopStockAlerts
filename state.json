@@ -17183,7 +17183,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Moonshot Games: sweep page 1 failed: HTTP Error 429: Too Many Requests"
   },
   "https://superanimestore.com": {
    "products": {
@@ -18217,7 +18217,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Anime Store: product 'pokemon-trading-card-game-30th-celebration-ultra-premium-collection-day-me-30th-celebration-30c' failed: HTTP Error 429: Too Many Requests"
   },
   "https://geekerygames.com": {
    "products": {
@@ -19922,7 +19922,7 @@
    "baselined": true,
    "check_cursor": 2,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Geekery Games: product 'edge-of-eternities-commander-deck-bundle-preorder' failed: HTTP Error 429: Too Many Requests"
   },
   "https://store.401games.ca": {
    "products": {
@@ -22611,7 +22611,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "401 Games: product 'mtg-modern-horizons-3-commander-deck-tricky-terrain-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://hobbiesville.com": {
    "products": {
@@ -25873,9 +25873,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 53,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Hobbiesville: product 'pokemon-battle-partners-japanese-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.fusiongamingonline.com": {
    "products": {
@@ -27179,7 +27179,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Fusion Gaming Online: product 'teenage-mutant-ninja-turtles-play-booster-display' failed: HTTP Error 429: Too Many Requests"
   },
   "https://exorgames.com": {
    "products": {
@@ -28625,7 +28625,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Exor Games: product 'mtg-foundations-play-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://pokerand.net": {
    "products": {
@@ -29403,7 +29403,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "PokeRand: product 'pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://common-lands.com": {
    "products": {
@@ -31114,7 +31114,7 @@
      "title": "Unfinity - Draft Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 184.75,
+     "price": 184.99,
      "last_restock_alert": 1794088527,
      "unavail_since": 1794864045
     },
@@ -32544,7 +32544,7 @@
      "title": "Reality Fracture Secret Lair Bundle",
      "game": "MTG",
      "available": false,
-     "price": 132.75,
+     "price": 129.75,
      "unavail_since": 1795801536
     },
     "celebrations-mini-tin-1x-assorted-art": {
@@ -32930,7 +32930,7 @@
      "title": "Starter Deck 36: YELLOW Eustass\u201dCaptain\u201dKid",
      "game": "One Piece",
      "available": false,
-     "price": 13.49,
+     "price": 14.49,
      "unavail_since": 1793569822
     },
     "starter-deck-35-red-black-sabo": {
@@ -33299,7 +33299,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Common Lands: product 'champions-path-pin-collection-ballonlea-gym' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -34804,7 +34804,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "",
+   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-klingon-fury-commander-deck-pre-order' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -35571,7 +35571,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "",
+   "last_error": " Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 0
   }
  }
