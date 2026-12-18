@@ -22799,9 +22799,9 @@
     "pre-order-pokemon-shining-fates-elite-trainer-box-february-2021": {
      "title": "Pokemon Shining Fates Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 249.95,
-     "unavail_since": 1796678714
+     "last_restock_alert": 1797552018
     },
     "pre-order-pokemon-brilliant-star-elite-trainer-box": {
      "title": "Pokemon Brilliant Stars Elite Trainer Box",
@@ -23558,9 +23558,9 @@
     "pokemon-tcg-scarlet-violet-twilight-masquerade-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG: Scarlet & Violet - Twilight Masquerade Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 159.99,
-     "unavail_since": 1797348612
+     "last_restock_alert": 1797552018
     },
     "pokemon-mega-venusaur-ex-premium-collection-pre-order": {
      "title": "Pokemon Mega Venusaur ex Premium Collection",
@@ -25135,10 +25135,9 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.95,
-     "last_restock_alert": 1797550808,
-     "unavail_since": 1797551107
+     "last_restock_alert": 1797550808
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -25400,9 +25399,10 @@
     "pokemon-tcg-mega-set-7-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Elite trainer box  (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 99.95,
-     "last_restock_alert": 1796771213
+     "last_restock_alert": 1796771213,
+     "unavail_since": 1797552018
     },
     "mtg-starter-commander-deck-chaos-incarnate": {
      "title": "MTG - Starter Commander Deck - Chaos Incarnate",
@@ -25870,7 +25870,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 23,
+   "check_cursor": 63,
    "error_streak": 0,
    "last_error": ""
   },
