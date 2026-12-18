@@ -18543,9 +18543,10 @@
     "spider-man-play-booster-display-preorder": {
      "title": "Spider-Man Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 114.95,
-     "last_restock_alert": 1789427721
+     "last_restock_alert": 1789427721,
+     "unavail_since": 1797614411
     },
     "preorder-spider-man-collector-booster-display": {
      "title": "Spider-Man Collector Booster Box",
@@ -20510,7 +20511,7 @@
      "title": "Pokemon - Mega Zygarde ex Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 69.95
+     "price": 59.95
     },
     "pokemon-first-partner-illustration-collection-series-2": {
      "title": "Pokemon - First Partner Illustration Collection - Series 2",
@@ -25242,10 +25243,9 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 219.95,
-     "last_restock_alert": 1797613806,
-     "unavail_since": 1797614107
+     "last_restock_alert": 1797613806
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -25880,7 +25880,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 55,
+   "check_cursor": 27,
    "error_streak": 0,
    "last_error": ""
   },
