@@ -25876,10 +25876,17 @@
      "game": "MTG",
      "available": true,
      "price": 74.95
+    },
+    "mtg-star-trek-beam-me-up-bundle-pre-order": {
+     "title": "MTG Star Trek Beam Me Up Bundle",
+     "game": "MTG",
+     "available": false,
+     "price": 149.95,
+     "unavail_since": 1797626413
     }
    },
    "baselined": true,
-   "check_cursor": 29,
+   "check_cursor": 2,
    "error_streak": 0,
    "last_error": ""
   },
