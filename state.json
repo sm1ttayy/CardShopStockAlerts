@@ -24102,10 +24102,9 @@
     "mtg-star-trek-bundle-pre-order": {
      "title": "MTG Star Trek Bundle",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 69.95,
-     "last_restock_alert": 1795790715,
-     "unavail_since": 1796050217
+     "last_restock_alert": 1797615913
     },
     "mtg-marvel-super-heroes-commander-deck-bundle-pre-order": {
      "title": "MTG - Marvel Super Heroes Commander Deck Bundle",
@@ -25879,7 +25878,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 51,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
