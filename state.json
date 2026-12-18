@@ -17008,10 +17008,9 @@
     "riftbound-league-of-legends-tcg-radiance-booster-box": {
      "title": "Riftbound: League of Legends TCG: Radiance - Booster Box",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 97.99,
-     "last_restock_alert": 1797537915,
-     "unavail_since": 1797606310
+     "last_restock_alert": 1797610809
     },
     "riftbound-league-of-legends-tcg-radiance-vault": {
      "title": "Riftbound: League of Legends TCG: Radiance - Vault",
@@ -25881,7 +25880,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 59,
+   "check_cursor": 29,
    "error_streak": 0,
    "last_error": ""
   },
