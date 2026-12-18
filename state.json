@@ -19152,7 +19152,7 @@
      "title": "Marvel Super Heroes Draft Night Box",
      "game": "MTG",
      "available": true,
-     "price": 89.95
+     "price": 79.95
     },
     "lost-caverns-of-ixalan-blood-rites-commander-deck": {
      "title": "Lost Caverns of Ixalan Blood Rites Commander Deck",
@@ -25342,9 +25342,10 @@
     "pokemon-30th-celebration-ultra-premium-collection-day-pre-order": {
      "title": "Pokemon - 30th Celebration - Ultra Premium Collection - Day",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 389.99,
-     "last_restock_alert": 1797632410
+     "last_restock_alert": 1797632410,
+     "unavail_since": 1797633610
     },
     "pokemon-mega-evolutions-ascended-heroes-elite-trainer-box-pre-order": {
      "title": "Pokemon Mega Evolutions Ascended Heroes Elite Trainer Box",
@@ -25894,7 +25895,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 67,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
