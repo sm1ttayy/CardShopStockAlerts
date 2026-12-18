@@ -4459,9 +4459,10 @@
     "preorder-magic-the-gathering-reality-fracture-booster-box": {
      "title": "Magic: The Gathering - Reality Fracture Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 109.0,
-     "last_restock_alert": 1790347143
+     "last_restock_alert": 1790347143,
+     "unavail_since": 1797609094
     },
     "tin-pack-set-vol-1-gol-d-roger-ts01": {
      "title": "One Piece - Tin Pack Vol. 1 -Gol.D.Roger- [TS01]",
@@ -5119,7 +5120,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -14240,7 +14241,8 @@
      "game": "Pokemon",
      "available": false,
      "price": 79.99,
-     "unavail_since": 1797539803
+     "unavail_since": 1797539803,
+     "delisted": true
     },
     "pokemon-tcg-me06-delta-reign-elite-trainer-box": {
      "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box",
@@ -14338,7 +14340,8 @@
      "game": "Pokemon",
      "available": false,
      "price": 680.0,
-     "unavail_since": 1797523541
+     "unavail_since": 1797523541,
+     "delisted": true
     },
     "pokemon-tcg-me06-delta-reign-booster-bundle-case-2": {
      "title": "Pokemon TCG: ME06 Delta Reign Booster Bundle - Case",
@@ -16503,7 +16506,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 42,
    "error_streak": 0,
    "last_error": ""
   },
