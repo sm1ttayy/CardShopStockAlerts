@@ -24343,10 +24343,9 @@
     "riftbound-league-of-legends-legacy-booster-box-pre-order": {
      "title": "Riftbound: League of Legends - Legacy Booster Box (Pre Order)",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 199.95,
-     "last_restock_alert": 1797025517,
-     "unavail_since": 1797275110
+     "last_restock_alert": 1797552317
     },
     "one-piece-tcg-op07-booster-box-pre-order": {
      "title": "One Piece TCG OP07 500 Years In The Future Booster Box",
@@ -25135,9 +25134,10 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 44.95,
-     "last_restock_alert": 1797550808
+     "last_restock_alert": 1797550808,
+     "unavail_since": 1797552315
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -25205,11 +25205,10 @@
     "app-exclusive-wave-2-pokemon-30th-celebration-booster-bundle-pre-order": {
      "title": "(Wave 2) Pokemon 30th Celebration Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 79.95,
      "last_restock_alert": 1791731113,
-     "delisted": true,
-     "unavail_since": 1797372908
+     "delisted": true
     },
     "pokemon-shinning-fates-24-pack-bundle": {
      "title": "Pokemon Shining Fates 24 Pack Bundle",
@@ -25399,10 +25398,9 @@
     "pokemon-tcg-mega-set-7-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Elite trainer box  (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 99.95,
-     "last_restock_alert": 1796771213,
-     "unavail_since": 1797552018
+     "last_restock_alert": 1797552314
     },
     "mtg-starter-commander-deck-chaos-incarnate": {
      "title": "MTG - Starter Commander Deck - Chaos Incarnate",
@@ -25870,7 +25868,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 63,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
