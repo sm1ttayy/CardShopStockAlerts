@@ -20036,7 +20036,7 @@
      "title": "Pokemon - Mega Evolution - Pitch Black - Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 239.95
+     "price": 229.95
     },
     "pokemon-mega-evolution-chaos-rising-booster-box": {
      "title": "Pokemon - Mega Evolution - Chaos Rising - Booster Box",
@@ -21238,7 +21238,7 @@
      "title": "Pokemon - Combined Powers Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 179.95
+     "price": 149.95
     },
     "pokemon-sword-shield-ultra-premium-collection-charizard": {
      "title": "Pokemon - Sword & Shield - Ultra Premium Collection - Charizard",
@@ -25143,10 +25143,9 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.95,
-     "last_restock_alert": 1797550808,
-     "unavail_since": 1797552315
+     "last_restock_alert": 1797614707
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -25880,7 +25879,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 67,
    "error_streak": 0,
    "last_error": ""
   },
