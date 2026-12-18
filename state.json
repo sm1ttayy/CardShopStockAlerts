@@ -25873,7 +25873,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 3,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33171,8 +33171,9 @@
     "unova-victini-illustration-collection": {
      "title": "Unova Victini Illustration Collection",
      "game": "Pokemon",
-     "available": true,
-     "price": 67.25
+     "available": false,
+     "price": 67.25,
+     "unavail_since": 1797559520
     },
     "edge-of-eternities-play-booster-display": {
      "title": "Edge of Eternities - Play Booster Display",
