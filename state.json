@@ -25891,7 +25891,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 64,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -30980,9 +30980,10 @@
     "marvel-superheroes-play-booster-bundle": {
      "title": "Marvel Super Heroes Play Booster Bundle",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 41.75,
-     "last_restock_alert": 1796679937
+     "last_restock_alert": 1796679937,
+     "unavail_since": 1797630025
     },
     "final-fantasy-gift-bundle": {
      "title": "Final Fantasy Gift Bundle",
