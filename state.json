@@ -19661,9 +19661,10 @@
     "pokemon-30th-ultra-premium-collection-day": {
      "title": "Pokemon 30th Ultra-Premium Collection - Day",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 299.95,
-     "last_restock_alert": 1797548707
+     "last_restock_alert": 1797548707,
+     "unavail_since": 1797608109
     },
     "pokemon-30th-ultra-premium-collection-night": {
      "title": "Pokemon 30th Ultra-Premium Collection - Night",
@@ -25877,7 +25878,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
@@ -35248,9 +35249,10 @@
     "magic-the-gathering-ccg-universes-beyond-final-fantasy-commander-deck-scions-spellcraft-mtg-finalfantasy-cdc-b": {
      "title": "Magic: The Gathering Final Fantasy Commander Deck: Scions & Spellcraft",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 49.95,
-     "last_restock_alert": 1797025545
+     "last_restock_alert": 1797025545,
+     "unavail_since": 1797608138
     },
     "magic-the-gathering-ccg-fallout-commander-deck-carton-4-mtg-flt-dc": {
      "title": "Magic the Gathering CCG Fallout Commander Deck Carton (4) MTG-FLT-DC",
