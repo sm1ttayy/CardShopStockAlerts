@@ -25891,7 +25891,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 50,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29469,7 +29469,7 @@
      "title": "Marvel Super Heroes Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 105.99
+     "price": 104.99
     },
     "team-up-booster-box": {
      "title": "Team Up Booster Box",
@@ -31332,9 +31332,9 @@
     "core-set-2020-booster-box": {
      "title": "Core Set 2020 - Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 162.49,
-     "unavail_since": 1791120625
+     "available": true,
+     "price": 170.49,
+     "last_restock_alert": 1797629431
     },
     "stellar-crown-pokemon-center-elite-trainer-box": {
      "title": "Stellar Crown Pokemon Center Elite Trainer Box",
