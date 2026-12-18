@@ -18221,6 +18221,12 @@
      "game": "One Piece",
      "available": true,
      "price": 39.99
+    },
+    "tomy-pokemon-pocket-monster-collection-blastoise-super-action-model-kit": {
+     "title": "TOMY: Pokemon Pocket Monster Collection - Blastoise Super Action Model Kit",
+     "game": "Pokemon",
+     "available": true,
+     "price": 29.99
     }
    },
    "baselined": true,
@@ -24280,9 +24286,10 @@
     "reprint-pokemon-scarlet-and-violet-destined-rivals-elite-trainer-box-pre-order": {
      "title": "Pokemon - Scarlet and Violet - Destined Rivals Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 139.95,
-     "last_restock_alert": 1797115878
+     "last_restock_alert": 1797115878,
+     "unavail_since": 1797632409
     },
     "reprint-pokemon-scarlet-and-violet-journey-together-non-enhanced-booster-box-pre-order": {
      "title": "Pokemon - Scarlet and Violet - Journey Together non enhanced Booster Box",
@@ -25337,10 +25344,9 @@
     "pokemon-30th-celebration-ultra-premium-collection-day-pre-order": {
      "title": "Pokemon - 30th Celebration - Ultra Premium Collection - Day",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 389.99,
-     "last_restock_alert": 1796765713,
-     "unavail_since": 1797214810
+     "last_restock_alert": 1797632410
     },
     "pokemon-mega-evolutions-ascended-heroes-elite-trainer-box-pre-order": {
      "title": "Pokemon Mega Evolutions Ascended Heroes Elite Trainer Box",
@@ -25890,7 +25896,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 45,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
