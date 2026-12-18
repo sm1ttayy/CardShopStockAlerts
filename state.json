@@ -25891,7 +25891,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 37,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33151,8 +33151,9 @@
     "30th-celebration-classic-collection-pack": {
      "title": "30th Celebration Classic Collection Pack",
      "game": "Pokemon",
-     "available": true,
-     "price": 72.25
+     "available": false,
+     "price": 71.49,
+     "unavail_since": 1797630321
     },
     "pokemon-gyarados-ex-premium-collection": {
      "title": "Gyarados ex Premium Collection",
