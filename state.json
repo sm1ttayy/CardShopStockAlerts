@@ -18275,10 +18275,9 @@
     "pokemon-perfect-order-booster-box": {
      "title": "Pokemon ME03 Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 169.95,
-     "last_restock_alert": 1792708826,
-     "unavail_since": 1792887012
+     "last_restock_alert": 1797633309
     },
     "pokemon-rebel-clash-booster-box": {
      "title": "Pokemon Rebel Clash Booster Box",
@@ -18297,10 +18296,9 @@
     "pokemon-me05-pitch-black-booster-box": {
      "title": "Pokemon ME05 Pitch Black Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 184.95,
-     "last_restock_alert": 1789079109,
-     "unavail_since": 1789309512
+     "available": true,
+     "price": 174.95,
+     "last_restock_alert": 1797633309
     },
     "pokemon-me04-chaos-rising-elite-trainer-box": {
      "title": "Pokemon ME04 Chaos Rising Elite Trainer Box",
@@ -19664,7 +19662,7 @@
      "title": "Pokemon ME06 Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 184.95
+     "price": 179.95
     },
     "pokemon-me06-delta-reign-booster-bundle": {
      "title": "Pokemon ME06 Delta Reign Booster Bundle",
@@ -25896,7 +25894,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 67,
    "error_streak": 0,
    "last_error": ""
   },
