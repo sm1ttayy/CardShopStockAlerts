@@ -25241,9 +25241,10 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 219.95,
-     "last_restock_alert": 1797613806
+     "last_restock_alert": 1797613806,
+     "unavail_since": 1797619507
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -25877,7 +25878,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29525,7 +29526,7 @@
      "title": "Pitch Black Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 177.75,
+     "price": 173.99,
      "last_restock_alert": 1797562822
     },
     "adventure-on-kamis-island-booster-box": {
@@ -29602,7 +29603,7 @@
      "title": "Chaos Rising Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 174.25,
+     "price": 170.99,
      "last_restock_alert": 1784328023
     },
     "inferno-x-booster-box": {
@@ -29864,7 +29865,7 @@
      "title": "Paramount War Booster Box [OP02]",
      "game": "One Piece",
      "available": true,
-     "price": 397.75,
+     "price": 394.75,
      "last_restock_alert": 1796764221
     },
     "premium-booster-booster-box-prb01": {
@@ -30100,7 +30101,7 @@
      "title": "Mega Evolution Enhanced Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 279.49,
+     "price": 275.75,
      "last_restock_alert": 1787168758
     },
     "japanese-violet-ex-booster-box": {
@@ -30315,7 +30316,7 @@
      "title": "Obsidian Flames Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 364.75,
+     "price": 364.25,
      "last_restock_alert": 1792852845
     },
     "final-fantasy-play-booster-box": {
@@ -30791,7 +30792,7 @@
      "title": "Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 79.75
+     "price": 77.75
     },
     "ascended-heroes-booster-bundle": {
      "title": "Ascended Heroes Booster Bundle",
@@ -30811,7 +30812,7 @@
      "title": "Paldean Fates Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 179.75
+     "price": 163.75
     },
     "paldea-evolved-booster-bundle": {
      "title": "Paldea Evolved Booster Bundle",
@@ -32829,7 +32830,7 @@
      "title": "Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 173.75,
+     "price": 168.25,
      "last_restock_alert": 1793915554
     },
     "streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -33017,7 +33018,7 @@
      "title": "Star Trek Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 112.99
+     "price": 104.75
     },
     "tarkir-dragonstorm-commander-deck-mardu-surge": {
      "title": "Tarkir: Dragonstorm Commander Deck - Mardu Surge",
@@ -33035,7 +33036,7 @@
      "title": "Shrouded Fable Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 53.75
+     "price": 51.75
     },
     "star-trek-bundle": {
      "title": "Star Trek Bundle",
