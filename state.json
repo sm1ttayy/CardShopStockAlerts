@@ -25156,9 +25156,10 @@
     "league-of-legends-riftbound-tcg-the-reckoning-booster-box-pre-order": {
      "title": "League of Legends Riftbound TCG - The Reckoning Booster Box (Pre Order)",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 179.95,
-     "last_restock_alert": 1795556709
+     "last_restock_alert": 1795556709,
+     "unavail_since": 1797554710
     },
     "mtg-fallout-commander-deck-science-pre-order": {
      "title": "MTG - Fallout - Commander Deck - Science",
@@ -25871,7 +25872,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 32,
    "error_streak": 0,
    "last_error": ""
   },
