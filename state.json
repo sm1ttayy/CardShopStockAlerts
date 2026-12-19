@@ -293,7 +293,7 @@
      "title": "Magic: The Gathering | Marvel Super Heroes - Play Booster Display Box",
      "game": "MTG",
      "available": true,
-     "price": 149.99
+     "price": 98.99
     },
     "magic-the-gathering-secrets-of-strixhaven-play-booster-display-box": {
      "title": "Magic: The Gathering | Secrets of Strixhaven - Play Booster Display Box",
@@ -341,15 +341,16 @@
      "title": "Magic: The Gathering | The Hobbit - Play Booster Display Box",
      "game": "MTG",
      "available": true,
-     "price": 151.99,
+     "price": 131.99,
      "last_restock_alert": 1788356674
     },
     "magic-the-gathering-reality-fracture-play-booster-display-box": {
      "title": "Magic: The Gathering | Reality Fracture - Play Booster Display Box",
      "game": "MTG",
-     "available": true,
-     "price": 130.18,
-     "last_restock_alert": 1791440068
+     "available": false,
+     "price": 109.99,
+     "last_restock_alert": 1791440068,
+     "unavail_since": 1797695274
     },
     "magic-the-gathering-lord-of-the-rings-tales-of-middle-earth-special-edition-collector-booster-box": {
      "title": "Magic: The Gathering - The Lord of the Rings: Tales of Middle-earth Special Edition Collector Booster Box",
@@ -1167,7 +1168,7 @@
      "title": "Magic: The Gathering | Star Trek - Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 149.99,
+     "price": 120.2,
      "last_restock_alert": 1795125908
     },
     "magic-the-gathering-universes-beyond-assassins-creed-beyond-booster-pre-order": {
@@ -1583,9 +1584,9 @@
     "magic-the-gathering-marvels-spider-man-booster-display": {
      "title": "Magic: The Gathering: Marvel's Spider-Man Play Booster Display",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 149.99,
-     "unavail_since": 1790204725
+     "last_restock_alert": 1797695274
     },
     "phyrexia-all-will-be-one-bundle": {
      "title": "Magic: the Gathering: Phyrexia All Will be One - Bundle",
@@ -1934,9 +1935,10 @@
     "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
      "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 103.78,
-     "last_restock_alert": 1797500154
+     "last_restock_alert": 1797500154,
+     "unavail_since": 1797695273
     },
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display-box": {
      "title": "Magic: The Gathering | Nauctis: The Sunken Realm - Booster Display Box (Pre-Order)",
@@ -1944,6 +1946,27 @@
      "available": false,
      "price": 164.7,
      "unavail_since": 1797692607
+    },
+    "pokemon-tcg-sv08-surging-sparks-elite-trainer-box": {
+     "title": "Pokemon TCG: SV08 - Surging Sparks - Elite Trainer Box",
+     "game": "Pokemon",
+     "available": false,
+     "price": 128.5,
+     "unavail_since": 1797695271
+    },
+    "pokemon-tcg-journey-together-checklane-booster-bundle-standard": {
+     "title": "Pokemon TCG: Journey Together Booster Bundle",
+     "game": "Pokemon",
+     "available": false,
+     "price": 45.88,
+     "unavail_since": 1797695271
+    },
+    "pokemon-tcg-sv08-surging-sparks-booster-bundle": {
+     "title": "Pokemon TCG: SV08 - Surging Sparks Booster Bundle",
+     "game": "Pokemon",
+     "available": false,
+     "price": 61.82,
+     "unavail_since": 1797695271
     }
    },
    "baselined": true,
@@ -3005,7 +3028,7 @@
      "title": "Bloomburrow Play Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 220.0,
+     "price": 225.0,
      "last_restock_alert": 1790085904
     },
     "paramount-war-booster-box-op02": {
@@ -3125,7 +3148,7 @@
      "title": "Murders at Karlov Manor Play Booster Box Display",
      "game": "MTG",
      "available": true,
-     "price": 135.0,
+     "price": 145.0,
      "last_restock_alert": 1790259333
     },
     "double-masters-2022-draft-booster-box-display": {
@@ -4451,7 +4474,7 @@
      "title": "Scarlet & Violet: Prismatic Evolutions - Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 72.0,
+     "price": 77.0,
      "last_restock_alert": 1790006212
     },
     "30th-celebration-knockout-collection": {
@@ -5121,10 +5144,17 @@
      "game": "Pokemon",
      "available": true,
      "price": 105.0
+    },
+    "riftbound-league-of-legends-tcg-gift-to-the-rift-bundle": {
+     "title": "Riftbound: League of Legends TCG - Gift of the Rift Bundle",
+     "game": "Riftbound",
+     "available": false,
+     "price": 105.0,
+     "unavail_since": 1797695272
     }
    },
    "baselined": true,
-   "check_cursor": 12,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7138,7 +7168,7 @@
      "title": "Riftbound League of Legends TCG: Radiance Booster Box",
      "game": "Riftbound",
      "available": false,
-     "price": 97.0,
+     "price": 96.0,
      "last_restock_alert": 1795551262,
      "unavail_since": 1796579969
     },
@@ -7248,7 +7278,7 @@
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Night) (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 300.0
+     "price": 315.0
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-box-day-sale": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Box (Day) (SALE)",
@@ -9521,9 +9551,8 @@
     "pokemon-30th-celebration-knock-out-collection-24-box-case": {
      "title": "Pokemon 30th Celebration Knock Out Collection 24-Box Case",
      "game": "Pokemon",
-     "available": false,
-     "price": 834.75,
-     "unavail_since": 1790096503
+     "available": true,
+     "price": 599.75
     },
     "pokemon-30th-celebration-greninja-ex-box": {
      "title": "Pokemon 30th Celebration Sylveon Greninja ex Box",
@@ -9535,7 +9564,7 @@
      "title": "Pokemon 30th Celebration Poster Collection Box",
      "game": "Pokemon",
      "available": true,
-     "price": 39.75
+     "price": 34.75
     },
     "pokemon-30th-celebration-tech-sticker-12-collection-case": {
      "title": "Pokemon 30th Celebration Tech Sticker 12-Collection Case",
@@ -9699,7 +9728,7 @@
      "title": "Pokemon 30th Celebration Ultra Premium Collection Box",
      "game": "Pokemon",
      "available": true,
-     "price": 349.75
+     "price": 374.75
     },
     "pokemon-30th-celebration-ditto-premium-collection-box": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection Box",
@@ -10295,10 +10324,9 @@
     "prismatic-evolutions-booster-bundle": {
      "title": "Pokemon Scarlet & Violet - Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 74.99,
-     "delisted": true,
-     "unavail_since": 1797393253
+     "delisted": true
     },
     "pokemon-mega-evolution-perfect-order-booster-bundle": {
      "title": "Pokemon Mega Evolution - Perfect Order Booster Bundle",
@@ -11402,7 +11430,7 @@
      "title": "Pokemon Mega Evolution - Ascended Heroes Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 189.0
+     "price": 129.99
     },
     "ravnica-remastered-draft-booster-box": {
      "title": "Magic: The Gathering - Ravnica Remastered Draft Booster Box",
@@ -11623,9 +11651,10 @@
     "pokemon-30th-celebration-ex-box": {
      "title": "Pokemon 30th Celebration - EX Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 44.99,
-     "last_restock_alert": 1791161078
+     "last_restock_alert": 1791161078,
+     "unavail_since": 1797695272
     },
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration - Elite Trainer Box",
@@ -12030,7 +12059,7 @@
      "title": "Pokemon Scarlet & Violet - Charizard ex Special Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 49.99
+     "price": 42.99
     },
     "the-charizard-ex-super-premium-collection": {
      "title": "Pokemon TCG: Charizard ex Super-Premium Collection",
@@ -12042,7 +12071,7 @@
      "title": "Pokemon 30th Celebration - Ditto Premium Collection (30C)",
      "game": "Pokemon",
      "available": true,
-     "price": 89.99
+     "price": 79.99
     },
     "pokemon-30th-celebration-ex-tin": {
      "title": "Pokemon 30th Celebration - EX Tin",
@@ -12055,6 +12084,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 6999.99
+    },
+    "scarlet-violet-stellar-crown-pokemon-center-elite-trainer-box-exclusive": {
+     "title": "Pokemon Scarlet & Violet - Stellar Crown Pokemon Center Elite Trainer Box (Exclusive)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 144.99
     }
    },
    "baselined": true,
@@ -12343,7 +12378,7 @@
      "title": "Final Fantasy Play Booster Box (Universes Beyond) [MTG]",
      "game": "MTG",
      "available": true,
-     "price": 245.0
+     "price": 300.0
     },
     "outlaws-of-thunder-junction-collector-booster-box": {
      "title": "Outlaws of Thunder Junction Collector Booster Box [MTG]",
@@ -14469,9 +14504,10 @@
     "pokemon-tcg-prismatic-evolution-elite-trainer-box-1": {
      "title": "Pok\u00e9mon TCG: Prismatic Evolutions: Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 119.99,
-     "last_restock_alert": 1797500152
+     "last_restock_alert": 1797500152,
+     "unavail_since": 1797695271
     },
     "pokemon-tcg-perfect-order-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: Perfect Order: Elite Trainer Box",
@@ -16198,9 +16234,9 @@
     "pokemon-tcg-30th-celebration-battle-deck": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Battle Deck",
      "game": "Pokemon",
-     "available": false,
-     "price": 19.99,
-     "unavail_since": 1791440059
+     "available": true,
+     "price": 22.99,
+     "last_restock_alert": 1797695272
     },
     "riftbound-tcg-radiance-vault-bundle": {
      "title": "Riftbound TCG: Radiance: Vault",
@@ -16532,6 +16568,12 @@
      "available": false,
      "price": 16.99,
      "unavail_since": 1797658122
+    },
+    "pokemon-tcg-30th-celebration-mini-tin-display-of-10": {
+     "title": "Pok\u00e9mon TCG: 30th Celebration: Mini Tin (Display of 10)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 174.99
     }
    },
    "baselined": true,
