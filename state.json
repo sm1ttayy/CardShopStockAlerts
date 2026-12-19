@@ -21240,7 +21240,7 @@
      "title": "Pokemon - Celebrations - Ultra Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 1799.95
+     "price": 1499.95
     },
     "pokemon-combined-powers-premium-collection": {
      "title": "Pokemon - Combined Powers Premium Collection",
@@ -22261,7 +22261,7 @@
      "title": "Pokemon - 30th Celebration - Battle Deck - Umbreon ex",
      "game": "Pokemon",
      "available": true,
-     "price": 31.95,
+     "price": 29.95,
      "last_restock_alert": 1796160311
     },
     "mtg-tarkir-dragonstorm-commander-decks-mardu-surge": {
@@ -25150,9 +25150,10 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 44.95,
-     "last_restock_alert": 1797614707
+     "last_restock_alert": 1797614707,
+     "unavail_since": 1797640809
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -25893,7 +25894,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 24,
+   "check_cursor": 64,
    "error_streak": 0,
    "last_error": ""
   },
