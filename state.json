@@ -1958,7 +1958,7 @@
      "title": "One Piece The Time of Battle Booster Box [OP-16]",
      "game": "One Piece",
      "available": true,
-     "price": 185.0,
+     "price": 180.0,
      "last_restock_alert": 1787097043
     },
     "one-piece-the-azure-seas-seven-booster-box-op-14": {
@@ -1973,7 +1973,7 @@
      "title": "One Piece Extra Booster: Heroines Edition Box [EB-03]",
      "game": "One Piece",
      "available": true,
-     "price": 249.0,
+     "price": 245.0,
      "last_restock_alert": 1788391878
     },
     "one-piece-legacy-of-the-master-booster-box-op12": {
@@ -2408,7 +2408,7 @@
      "title": "One Piece Carrying On His Will Booster Box [OP-13]",
      "game": "One Piece",
      "available": true,
-     "price": 395.0,
+     "price": 380.0,
      "last_restock_alert": 1795481134
     },
     "magic-the-gathering-universes-beyond-avatar-the-last-airbender-play-booster-box": {
@@ -4044,7 +4044,7 @@
      "title": "Starter Deck 24: GREEN Jewelry Bonney [ST-24]",
      "game": "One Piece",
      "available": false,
-     "price": 30.0,
+     "price": 25.0,
      "last_restock_alert": 1788398658,
      "unavail_since": 1788631690
     },
@@ -4074,7 +4074,7 @@
      "title": "Starter Deck 15: Red Edward.Newgate [ST-15]",
      "game": "One Piece",
      "available": false,
-     "price": 50.0,
+     "price": 40.0,
      "unavail_since": 1784083331
     },
     "starter-deck-06-absolute-justice-st-06": {
@@ -4400,7 +4400,7 @@
      "title": "One Piece: The World's Strongest Warriors - Booster Box [OP-17]",
      "game": "One Piece",
      "available": true,
-     "price": 245.0,
+     "price": 230.0,
      "last_restock_alert": 1797460817
     },
     "pokemon-mega-evolution-ascended-heroes-collection-larry": {
@@ -4576,7 +4576,7 @@
      "title": "One Piece: Starter Deck 35 - RED/BLACK Sabo [ST-35]",
      "game": "One Piece",
      "available": true,
-     "price": 14.0
+     "price": 12.0
     },
     "one-piece-starter-deck-33-blue-kuzan-st-33": {
      "title": "One Piece: Starter Deck 33 - BLUE Kuzan [ST-33]",
@@ -4596,7 +4596,7 @@
      "title": "One Piece: Starter Deck 32 - GREEN Roronoa Zoro [ST-32]",
      "game": "One Piece",
      "available": true,
-     "price": 27.0
+     "price": 23.0
     },
     "double-pack-set-volume-7-dp07": {
      "title": "One Piece: A Fist of Divine Speed Double Pack Set Volume 7 [DP07]",
@@ -4622,7 +4622,7 @@
      "title": "One Piece: Starter Deck 36 - YELLOW Eustace \"Captain\" Kid [ST-36]",
      "game": "One Piece",
      "available": true,
-     "price": 14.0
+     "price": 12.0
     },
     "starter-deck-17-blue-donquixote-doflamingo-display-st-17": {
      "title": "Starter Deck 17: BLUE Donquixote Doflamingo Display [ST-17]",
@@ -5120,7 +5120,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
@@ -16509,10 +16509,17 @@
      "available": false,
      "price": 22.99,
      "unavail_since": 1797101909
+    },
+    "one-piece-tcg-the-desert-princess-starter-deck": {
+     "title": "One Piece TCG: The Desert Princess: Starter Deck",
+     "game": "One Piece",
+     "available": false,
+     "price": 16.99,
+     "unavail_since": 1797658122
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
