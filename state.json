@@ -2601,7 +2601,7 @@
      "title": "Mega Evolution: Perfect Order - Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 165.0
+     "price": 160.0
     },
     "conspiracy-take-the-crown-booster-box": {
      "title": "Conspiracy: Take the Crown Booster Box",
@@ -5120,7 +5120,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 12,
    "error_streak": 0,
    "last_error": ""
   },
@@ -5587,7 +5587,7 @@
      "title": "One Piece TCG: Monkey D Luffy Starter Deck (ST-18)",
      "game": "One Piece",
      "available": true,
-     "price": 147.0
+     "price": 152.0
     },
     "2023-one-piece-starter-deck-st05-one-piece-film-edition-shanks-psa-10": {
      "title": "2023 One Piece Starter Deck St05-One Piece Film Edition Shanks PSA 10",
@@ -6493,13 +6493,13 @@
      "title": "One Piece TCG: Blue Kuzan Starter Deck EX (ST-33)",
      "game": "One Piece",
      "available": true,
-     "price": 18.0
+     "price": 17.0
     },
     "one-piece-tcg-red-monkey-d-luffy-starter-deck-ex-st-31": {
      "title": "One Piece TCG: Red Monkey.D.Luffy Starter Deck EX (ST-31)",
      "game": "One Piece",
      "available": true,
-     "price": 30.0
+     "price": 27.0
     },
     "one-piece-tcg-green-roronoa-zoro-starter-deck-ex-st-32": {
      "title": "One Piece TCG: Green Roronoa Zoro Starter Deck EX (ST-32)",
@@ -6996,7 +6996,7 @@
      "title": "Pokemon TCG: 30th Celebration Booster Bundle Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 70.0
+     "price": 60.0
     },
     "pokemon-trading-card-game-pikachu-amp-zekrom-gx-premium-collection": {
      "title": "Pokemon TCG: Pikachu and Zekrom GX Premium Collection",
@@ -7569,10 +7569,9 @@
     "pokemon-mega-evolution-chaos-rising-booster-box": {
      "title": "Pokemon Mega Evolution Chaos Rising Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 179.75,
-     "last_restock_alert": 1784410153,
-     "unavail_since": 1797124712
+     "available": true,
+     "price": 167.75,
+     "last_restock_alert": 1797677847
     },
     "2022-pok-mon-silver-tempest-booster-box": {
      "title": "Pokemon Sword & Shield Silver Tempest Booster Box",
@@ -9676,10 +9675,9 @@
     "pokemon-mega-evolution-delta-reign-booster-box": {
      "title": "Pokemon Mega Evolution Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 179.75,
-     "last_restock_alert": 1796684448,
-     "unavail_since": 1797317351
+     "last_restock_alert": 1797677847
     },
     "pokemon-mega-evolution-delta-reign-6-pack-booster-bundle-case-25-ct": {
      "title": "Pokemon Mega Evolution: Delta Reign 6-Pack Booster Bundle Case (25 Ct.)",
@@ -10694,9 +10692,10 @@
     "pokemon-mega-evolution-perfect-order-booster-box": {
      "title": "Pokemon Mega Evolution - Perfect Order Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 169.99,
-     "last_restock_alert": 1796377640
+     "last_restock_alert": 1796377640,
+     "unavail_since": 1797677848
     },
     "pokemon-tcg-fusion-strike-booster-box": {
      "title": "Pokemon TCG: Fusion Strike Booster Box",
@@ -14379,6 +14378,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 20.0
+    },
+    "pokemon-tcg-30th-anniversary-booster-bundle-case": {
+     "title": "Pokemon TCG: 30th Celebration Booster Bundle - Case Double Boxed",
+     "game": "Pokemon",
+     "available": false,
+     "price": 1300.0,
+     "unavail_since": 1797677847
     }
    },
    "baselined": true,
@@ -14891,10 +14897,9 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 359.99,
-     "last_restock_alert": 1797101909,
-     "unavail_since": 1797539804
+     "last_restock_alert": 1797677848
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -15852,9 +15857,10 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": true,
-     "price": 174.99,
-     "last_restock_alert": 1797393252
+     "available": false,
+     "price": 159.99,
+     "last_restock_alert": 1797393252,
+     "unavail_since": 1797677848
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
