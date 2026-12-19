@@ -25250,10 +25250,9 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 219.95,
-     "last_restock_alert": 1797613806,
-     "unavail_since": 1797619507
+     "last_restock_alert": 1797646807
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -25417,9 +25416,10 @@
     "pokemon-tcg-mega-set-7-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Elite trainer box  (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 99.95,
-     "last_restock_alert": 1797617708
+     "last_restock_alert": 1797617708,
+     "unavail_since": 1797646807
     },
     "mtg-starter-commander-deck-chaos-incarnate": {
      "title": "MTG - Starter Commander Deck - Chaos Incarnate",
@@ -25901,7 +25901,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 63,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
