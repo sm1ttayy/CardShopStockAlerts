@@ -25901,7 +25901,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 1,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33101,8 +33101,9 @@
     "star-trek-commander-deck-landing-party": {
      "title": "Star Trek Commander Deck - Landing Party",
      "game": "MTG",
-     "available": true,
-     "price": 56.99
+     "available": false,
+     "price": 56.99,
+     "unavail_since": 1797642923
     },
     "30th-celebration-mini-tin-moltres": {
      "title": "30th Celebration Mini Tin [Moltres]",
