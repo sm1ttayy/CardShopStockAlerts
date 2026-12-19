@@ -25970,7 +25970,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34720,9 +34720,10 @@
     "pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-pre-order": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Day Espeon UPC",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 294.95,
-     "last_restock_alert": 1794974433
+     "last_restock_alert": 1794974433,
+     "unavail_since": 1797706825
     },
     "pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-pre-order": {
      "title": "Pokemon TCG: 30th Celebration Ultra Premium Collection Night Umbreon UPC",
