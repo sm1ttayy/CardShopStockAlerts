@@ -4198,7 +4198,7 @@
      "title": "Scarlet & Violet: Prismatic Evolutions - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 125.0,
+     "price": 130.0,
      "last_restock_alert": 1796322577
     },
     "scarlet-violet-surging-sparks-elite-trainer-box": {
@@ -4257,7 +4257,7 @@
      "title": "White Flare Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 90.0,
+     "price": 80.0,
      "last_restock_alert": 1790096498
     },
     "scarlet-and-violet-151-booster-bundle": {
@@ -5019,9 +5019,10 @@
     "pokemon-30th-celebration-ultra-premium-collection-day": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Day]",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 289.0,
-     "last_restock_alert": 1797500153
+     "last_restock_alert": 1797500153,
+     "unavail_since": 1797719346
     },
     "pokemon-30th-celebration-mini-tin-display": {
      "title": "Pok\u00e9mon: 30th Celebration - Mini Tin Display",
@@ -5079,7 +5080,7 @@
      "title": "Pokemon: Charizard ex Special Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 38.0
+     "price": 40.0
     },
     "ultra-deck-the-three-captains-st-10": {
      "title": "Ultra Deck: The Three Captains [ST-10]",
@@ -5154,7 +5155,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 48,
+   "check_cursor": 43,
    "error_streak": 0,
    "last_error": ""
   },
@@ -13413,7 +13414,7 @@
      "title": "Double Pack Set 13 - The Dominance of God OP-18 [One Piece] (11/20)",
      "game": "One Piece",
      "available": true,
-     "price": 30.0
+     "price": 25.0
     },
     "30th-celebration-tin-international-pokemon": {
      "title": "30th Celebration Tin (International) [Pok\u00e9mon]",
@@ -13524,6 +13525,12 @@
      "game": "One Piece",
      "available": true,
      "price": 20.0
+    },
+    "delta-reign-build-battle-pokemon": {
+     "title": "Delta Reign Build & Battle [Pok\u00e9mon]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 35.0
     }
    },
    "baselined": true,
