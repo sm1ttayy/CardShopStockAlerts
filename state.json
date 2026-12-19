@@ -1937,6 +1937,13 @@
      "available": true,
      "price": 103.78,
      "last_restock_alert": 1797500154
+    },
+    "magic-the-gathering-nauctis-the-sunken-realm-booster-display-box": {
+     "title": "Magic: The Gathering | Nauctis: The Sunken Realm - Booster Display Box (Pre-Order)",
+     "game": "MTG",
+     "available": false,
+     "price": 164.7,
+     "unavail_since": 1797692607
     }
    },
    "baselined": true,
@@ -2013,10 +2020,9 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 155.0,
-     "last_restock_alert": 1796579968,
-     "unavail_since": 1797522800
+     "last_restock_alert": 1797692608
     },
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
@@ -2107,14 +2113,14 @@
      "title": "Magic: The Gathering Edge of Eternities Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 210.0,
+     "price": 215.0,
      "last_restock_alert": 1786016207
     },
     "magic-the-gathering-foundations-play-booster-box": {
      "title": "Magic: The Gathering Foundations Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 185.0,
+     "price": 190.0,
      "last_restock_alert": 1790259333
     },
     "magic-the-gathering-lorwyn-eclipsed-play-booster-box": {
@@ -2167,7 +2173,7 @@
      "title": "Magic: The Gathering Foundations Jumpstart Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 109.0,
+     "price": 129.0,
      "last_restock_alert": 1797522801
     },
     "magic-the-gathering-secrets-of-strixhaven-play-booster-box": {
@@ -2365,10 +2371,9 @@
     "magic-the-gathering-marvel-super-heroes-jumpstart-booster-box": {
      "title": "Magic: The Gathering - Marvel Super Heroes Jumpstart Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 99.0,
-     "last_restock_alert": 1797124710,
-     "unavail_since": 1797317351
+     "available": true,
+     "price": 110.0,
+     "last_restock_alert": 1797692607
     },
     "magic-the-gathering-secrets-of-strixhaven-collector-booster-box": {
      "title": "Magic: The Gathering - Secrets of Strixhaven Collector Booster Box",
@@ -2634,7 +2639,7 @@
      "title": "Mega Evolution: Phantasmal Flames Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 360.0,
+     "price": 350.0,
      "last_restock_alert": 1790040812
     },
     "the-best-vol-2-premium-booster-booster-box-englishprb-02": {
@@ -2703,7 +2708,7 @@
      "title": "The Dark Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 5000.0,
+     "price": 4700.0,
      "unavail_since": 1784083329
     },
     "scourge-booster-box-display": {
@@ -2717,7 +2722,7 @@
      "title": "Apocalypse Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 1600.0,
+     "price": 1400.0,
      "unavail_since": 1792848240
     },
     "scarlet-violet-journey-together-booster-box-display": {
@@ -2731,7 +2736,7 @@
      "title": "Kingdoms of Intrigue Booster Box [OP04]",
      "game": "One Piece",
      "available": false,
-     "price": 445.0,
+     "price": 430.0,
      "last_restock_alert": 1788442812,
      "unavail_since": 1792025831
     },
@@ -2874,7 +2879,7 @@
      "title": "Chronicles Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 1100.0,
+     "price": 1000.0,
      "unavail_since": 1784083329
     },
     "homelands-booster-box-display": {
@@ -4459,10 +4464,9 @@
     "preorder-magic-the-gathering-reality-fracture-booster-box": {
      "title": "Magic: The Gathering - Reality Fracture Play Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 109.0,
-     "last_restock_alert": 1790347143,
-     "unavail_since": 1797609094
+     "available": true,
+     "price": 115.0,
+     "last_restock_alert": 1797692607
     },
     "tin-pack-set-vol-1-gol-d-roger-ts01": {
      "title": "One Piece - Tin Pack Vol. 1 -Gol.D.Roger- [TS01]",
@@ -12045,6 +12049,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 39.99
+    },
+    "pokemon-furious-fists-booster-box-xy-furious-fists-ffi": {
+     "title": "Pokemon TCG: Furious Fists Booster Box (FFI)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 6999.99
     }
    },
    "baselined": true,
@@ -16525,7 +16535,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
