@@ -26032,7 +26032,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 45,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31599,10 +31599,9 @@
     "pitch-black-elite-trainer-box-pokemon-center": {
      "title": "Pitch Black Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 111.25,
-     "last_restock_alert": 1797276022,
-     "unavail_since": 1797351327
+     "last_restock_alert": 1797793821
     },
     "vendetta-booster-display": {
      "title": "Vendetta Booster Display",
@@ -33486,6 +33485,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 131.75
+    },
+    "pokemon-scarlet-violet-elite-trainer-box-miraidon": {
+     "title": "Scarlet & Violet Elite Trainer Box [Miraidon]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 148.99
     }
    },
    "baselined": true,
