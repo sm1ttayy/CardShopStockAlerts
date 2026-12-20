@@ -5027,9 +5027,10 @@
     "pokemon-30th-celebration-mini-tin-display": {
      "title": "Pok\u00e9mon: 30th Celebration - Mini Tin Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 165.0,
-     "last_restock_alert": 1797500153
+     "last_restock_alert": 1797500153,
+     "unavail_since": 1797729699
     },
     "one-piece-extra-booster-anime-25th-collection-box-eb-02": {
      "title": "One Piece Extra Booster: Anime 25th Collection Box [EB-02]",
@@ -5155,7 +5156,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 43,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
@@ -6825,7 +6826,7 @@
      "title": "Pokemon TCG: 30th Celebration Greninja EX Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 45.0,
+     "price": 40.0,
      "last_restock_alert": 1795125910
     },
     "pokemon-tcg-30th-celebration-poster-collection-box": {
@@ -10148,6 +10149,12 @@
      "game": "One Piece",
      "available": true,
      "price": 59.75
+    },
+    "pokemon-knock-out-collection-toxtricity-duraludon-sandaconda": {
+     "title": "Pok\u00e9mon Knock Out Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 69.75
     }
    },
    "baselined": true,
@@ -15916,10 +15923,9 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 159.99,
-     "last_restock_alert": 1797393252,
-     "unavail_since": 1797677848
+     "last_restock_alert": 1797729697
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
@@ -16163,9 +16169,9 @@
     "riftbound-league-of-legends-tcg-origins-booster-box": {
      "title": "Riftbound TCG: Origins: Booster Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 124.99,
-     "unavail_since": 1791381053
+     "last_restock_alert": 1797729700
     },
     "riftbound-tcg-worlds-2025-bundle": {
      "title": "Riftbound TCG: Worlds 2025 Bundle",
