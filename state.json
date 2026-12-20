@@ -1967,6 +1967,13 @@
      "available": false,
      "price": 61.82,
      "unavail_since": 1797695271
+    },
+    "pokemon-perfect-order-pokemon-center-elite-trainer-box-me03": {
+     "title": "Pokemon: Perfect Order - Pokemon Center Elite Trainer Box - ME03",
+     "game": "Pokemon",
+     "available": false,
+     "price": 63.0,
+     "unavail_since": 1797772202
     }
    },
    "baselined": true,
@@ -5156,7 +5163,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7456,6 +7463,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 180.0
+    },
+    "pkm_ss_vividvolt_elite": {
+     "title": "Pokemon TCG: Sword and Shield - Vivid Voltage Gigantamax Pikachu Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 168.0
     }
    },
    "baselined": true,
@@ -9741,8 +9754,9 @@
     "pokemon-30th-celebration-ultra-premium-collection-4-box-case": {
      "title": "Pokemon 30th Celebration Ultra Premium Collection 4-Box Case",
      "game": "Pokemon",
-     "available": true,
-     "price": 1399.75
+     "available": false,
+     "price": 1399.75,
+     "unavail_since": 1797772203
     },
     "pok-mon-go-team-pin-collectors-box": {
      "title": "Pok\u00e9mon Go Team INSTINCT Pin Collectors Box",
@@ -14325,9 +14339,10 @@
     "pokemon-tcg-30th-anniversary-booster-bundle": {
      "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 52.0,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797772202
     },
     "pokemon-tcg-first-partner-illustration-collection-series-1-2-3-bundle": {
      "title": "Pokemon TCG: First Partner Illustration Collection - Series 1 + 2 + 3 Bundle",
@@ -16170,9 +16185,10 @@
     "riftbound-league-of-legends-tcg-origins-booster-box": {
      "title": "Riftbound TCG: Origins: Booster Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 124.99,
-     "last_restock_alert": 1797729700
+     "last_restock_alert": 1797729700,
+     "unavail_since": 1797772205
     },
     "riftbound-tcg-worlds-2025-bundle": {
      "title": "Riftbound TCG: Worlds 2025 Bundle",
