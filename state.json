@@ -19774,16 +19774,18 @@
     "pokemon-30th-ultra-premium-collection-day": {
      "title": "Pokemon 30th Ultra-Premium Collection - Day",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 299.95,
-     "last_restock_alert": 1797632709
+     "last_restock_alert": 1797632709,
+     "unavail_since": 1797777913
     },
     "pokemon-30th-ultra-premium-collection-night": {
      "title": "Pokemon 30th Ultra-Premium Collection - Night",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 329.95,
-     "last_restock_alert": 1797478509
+     "last_restock_alert": 1797478509,
+     "unavail_since": 1797777913
     },
     "pokemon-mega-battle-deck-mega-diancie-ex": {
      "title": "Pokemon Mega Battle Deck: Mega Diancie ex",
@@ -22928,9 +22930,10 @@
     "pre-order-pokemon-shining-fates-elite-trainer-box-february-2021": {
      "title": "Pokemon Shining Fates Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 249.95,
-     "last_restock_alert": 1797552018
+     "last_restock_alert": 1797552018,
+     "unavail_since": 1797777911
     },
     "pre-order-pokemon-brilliant-star-elite-trainer-box": {
      "title": "Pokemon Brilliant Stars Elite Trainer Box",
@@ -22985,9 +22988,10 @@
     "pre-order-pokemon-tcg-pokemon-go-elite-trainer-box-summer-2022": {
      "title": "Pokemon TCG - Pokemon GO Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 239.95,
-     "last_restock_alert": 1796862062
+     "last_restock_alert": 1796862062,
+     "unavail_since": 1797777911
     },
     "pokemon-paldean-fates-booster-bundle-pre-order": {
      "title": "Pokemon Paldean Fates Booster Bundle",
@@ -26018,7 +26022,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 32,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29678,7 +29682,7 @@
      "title": "Pitch Black Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 175.75,
+     "price": 176.99,
      "last_restock_alert": 1797562822
     },
     "adventure-on-kamis-island-booster-box": {
@@ -29755,7 +29759,7 @@
      "title": "Chaos Rising Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 170.99,
+     "price": 173.75,
      "last_restock_alert": 1784328023
     },
     "inferno-x-booster-box": {
@@ -30253,7 +30257,7 @@
      "title": "Mega Evolution Enhanced Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 275.75,
+     "price": 277.75,
      "last_restock_alert": 1787168758
     },
     "japanese-violet-ex-booster-box": {
@@ -30356,7 +30360,7 @@
      "title": "Surging Sparks Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 299.75,
+     "price": 304.99,
      "last_restock_alert": 1787505026
     },
     "japanese-sky-legend-booster-box": {
@@ -30919,7 +30923,7 @@
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 132.99,
+     "price": 134.75,
      "last_restock_alert": 1797742524
     },
     "destined-rivals-elite-trainer-box": {
@@ -31952,7 +31956,7 @@
      "title": "Surging Sparks Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 131.99
+     "price": 134.75
     },
     "ascended-heroes-first-partners-deluxe-pin-collection": {
      "title": "Ascended Heroes First Partners Deluxe Pin Collection",
@@ -32701,7 +32705,7 @@
      "title": "Reality Fracture Secret Lair Bundle",
      "game": "MTG",
      "available": false,
-     "price": 126.25,
+     "price": 124.49,
      "unavail_since": 1795801536
     },
     "celebrations-mini-tin-1x-assorted-art": {
@@ -32804,7 +32808,7 @@
      "title": "30th Celebration Tech Sticker Collection [Lucario]",
      "game": "Pokemon",
      "available": true,
-     "price": 27.75,
+     "price": 29.25,
      "last_restock_alert": 1791330349
     },
     "crown-zenith-pin-collection-cinderace": {
@@ -32817,7 +32821,7 @@
      "title": "Reality Fracture Commander Deck - Multiverse Reforged",
      "game": "MTG",
      "available": true,
-     "price": 57.49
+     "price": 57.99
     },
     "crown-zenith-pin-collection-rillaboom": {
      "title": "Crown Zenith Pin Collection [Rillaboom]",
@@ -33025,7 +33029,7 @@
      "title": "The World's Strongest Warriors Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 237.75,
+     "price": 219.75,
      "last_restock_alert": 1797563119,
      "unavail_since": 1797692117
     },
@@ -33151,7 +33155,7 @@
      "title": "Shining Legends Pin Collection [Pikachu]",
      "game": "Pokemon",
      "available": false,
-     "price": 649.75,
+     "price": 649.99,
      "unavail_since": 1793494224
     },
     "starter-deck-5-film-edition": {
@@ -33195,7 +33199,7 @@
      "title": "Star Trek Bundle",
      "game": "MTG",
      "available": true,
-     "price": 43.75
+     "price": 44.75
     },
     "teenage-mutant-ninja-turtles-commander-deck-turtle-power": {
      "title": "Teenage Mutant Ninja Turtles Commander Deck - Turtle Power!",
@@ -33466,6 +33470,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 148.75
+    },
+    "pokemon-s-v-paradox-rift-pokemon-center-elite-trainer-box-iron-valiant": {
+     "title": "Paradox Rift Elite Trainer Box [Iron Valiant]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 131.75
     }
    },
    "baselined": true,
