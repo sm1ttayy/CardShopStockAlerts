@@ -25302,10 +25302,9 @@
     "league-of-legends-riftbound-tcg-the-reckoning-booster-box-pre-order": {
      "title": "League of Legends Riftbound TCG - The Reckoning Booster Box (Pre Order)",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 179.95,
-     "last_restock_alert": 1795556709,
-     "unavail_since": 1797554710
+     "last_restock_alert": 1797798314
     },
     "mtg-fallout-commander-deck-science-pre-order": {
      "title": "MTG - Fallout - Commander Deck - Science",
@@ -25380,10 +25379,9 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 219.95,
-     "last_restock_alert": 1797646807,
-     "unavail_since": 1797794409
+     "last_restock_alert": 1797798311
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -26033,7 +26031,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 60,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
