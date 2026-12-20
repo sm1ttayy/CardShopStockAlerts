@@ -20203,7 +20203,7 @@
      "title": "Pokemon - Celebrations - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 519.95
+     "price": 419.95
     },
     "pokemon-scarlet-violet-journey-together-elite-trainer-box": {
      "title": "Pokemon - Scarlet and Violet - Journey Together - Elite Trainer Box",
@@ -22705,6 +22705,18 @@
      "game": "One Piece",
      "available": true,
      "price": 109.95
+    },
+    "one-piece-card-game-starter-deck-straw-hat-crew": {
+     "title": "One Piece Card Game - Starter Deck - ST01 - Straw Hat Crew",
+     "game": "One Piece",
+     "available": true,
+     "price": 69.95
+    },
+    "mtg-aetherdrift-commander-decks-living-energy": {
+     "title": "MTG - Aetherdrift - Commander Deck - Living Energy",
+     "game": "MTG",
+     "available": true,
+     "price": 42.95
     }
    },
    "baselined": true,
@@ -25989,7 +26001,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 45,
+   "check_cursor": 18,
    "error_streak": 0,
    "last_error": ""
   },
@@ -27891,7 +27903,7 @@
      "title": "MTG TEENAGE MUTANT NINJA TURTLES PLAY BOOSTER BOX",
      "game": "MTG",
      "available": true,
-     "price": 189.95
+     "price": 209.95
     },
     "pokemon-swsh3-darkness-ablaze-booster": {
      "title": "POKEMON SWSH3 DARKNESS ABLAZE BOOSTER BOX",
@@ -30889,9 +30901,9 @@
     "pokemon-s-v-prismatic-evolutions-elite-trainer-box": {
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 109.99,
-     "unavail_since": 1797444323
+     "available": true,
+     "price": 132.99,
+     "last_restock_alert": 1797742524
     },
     "destined-rivals-elite-trainer-box": {
      "title": "Destined Rivals Elite Trainer Box",
@@ -31014,9 +31026,8 @@
     "riftbound-worlds-bundle-2025": {
      "title": "Riftbound Worlds Bundle 2025",
      "game": "Riftbound",
-     "available": false,
-     "price": 914.75,
-     "unavail_since": 1784083350
+     "available": true,
+     "price": 617.75
     },
     "origins-proving-grounds-box-set": {
      "title": "Origins - Proving Grounds Box Set",
