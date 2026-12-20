@@ -5156,7 +5156,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -15923,9 +15923,10 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 159.99,
-     "last_restock_alert": 1797729697
+     "last_restock_alert": 1797729697,
+     "unavail_since": 1797749975
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
@@ -16596,7 +16597,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
