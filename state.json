@@ -2852,7 +2852,7 @@
      "title": "Pillars of Strength Booster Box [OP03]",
      "game": "One Piece",
      "available": false,
-     "price": 430.0,
+     "price": 410.0,
      "last_restock_alert": 1793203751,
      "unavail_since": 1794505141
     },
@@ -3042,7 +3042,7 @@
      "title": "Paramount War Booster Box [OP02]",
      "game": "One Piece",
      "available": false,
-     "price": 410.0,
+     "price": 390.0,
      "unavail_since": 1784083330
     },
     "universes-beyond-assassins-creed-collector-booster-box": {
@@ -3076,9 +3076,10 @@
     "modern-horizons-3-play-booster-box": {
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
-     "available": true,
-     "price": 300.0,
-     "last_restock_alert": 1797124712
+     "available": false,
+     "price": 315.0,
+     "last_restock_alert": 1797124712,
+     "unavail_since": 1797779941
     },
     "modern-horizons-3-collector-booster-box": {
      "title": "Modern Horizons 3 Collector Booster Box",
@@ -3283,7 +3284,7 @@
      "title": "Scarlet and Violet: Obsidian Flames - Booster Box Display",
      "game": "Pokemon",
      "available": false,
-     "price": 375.0,
+     "price": 360.0,
      "last_restock_alert": 1795887540,
      "unavail_since": 1796322576
     },
@@ -3330,7 +3331,7 @@
      "title": "Commander Masters Draft Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 530.0
+     "price": 540.0
     },
     "pre-order-march-of-the-machine-the-aftermath-collector-booster-display": {
      "title": "March of the Machine: The Aftermath Collector Booster Display",
@@ -3444,7 +3445,7 @@
      "title": "Dominaria United Draft Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 180.0,
+     "price": 190.0,
      "unavail_since": 1784083329
     },
     "dominaria-united-set-booster-box-display": {
@@ -3563,7 +3564,7 @@
      "title": "Core Set 2020 Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 160.0,
+     "price": 165.0,
      "unavail_since": 1784083329
     },
     "zendikar-draft-booster-box-display": {
@@ -3768,14 +3769,14 @@
      "title": "Alara Reborn Draft Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 850.0,
+     "price": 795.0,
      "unavail_since": 1784083329
     },
     "core-set-2021-booster-box-display": {
      "title": "Core Set 2021 Draft Booster Box Display - Magic: The Gathering",
      "game": "MTG",
      "available": false,
-     "price": 185.0,
+     "price": 170.0,
      "unavail_since": 1784083329
     },
     "core-set-2019-booster-box-display": {
@@ -4058,7 +4059,7 @@
      "title": "Innistrad: Crimson Vow Draft Booster Box Display",
      "game": "MTG",
      "available": false,
-     "price": 139.0,
+     "price": 145.0,
      "unavail_since": 1784083329
     },
     "innistrad-crimson-vow-set-booster-box": {
@@ -5163,7 +5164,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 24,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7618,9 +7619,10 @@
     "pokemon-mega-evolution-chaos-rising-booster-box": {
      "title": "Pokemon Mega Evolution Chaos Rising Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 167.75,
-     "last_restock_alert": 1797677847
+     "last_restock_alert": 1797677847,
+     "unavail_since": 1797779940
     },
     "2022-pok-mon-silver-tempest-booster-box": {
      "title": "Pokemon Sword & Shield Silver Tempest Booster Box",
@@ -9723,9 +9725,10 @@
     "pokemon-mega-evolution-delta-reign-booster-box": {
      "title": "Pokemon Mega Evolution Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 179.75,
-     "last_restock_alert": 1797677847
+     "last_restock_alert": 1797677847,
+     "unavail_since": 1797779939
     },
     "pokemon-mega-evolution-delta-reign-6-pack-booster-bundle-case-25-ct": {
      "title": "Pokemon Mega Evolution: Delta Reign 6-Pack Booster Bundle Case (25 Ct.)",
@@ -16613,7 +16616,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 11,
    "error_streak": 0,
    "last_error": ""
   },
