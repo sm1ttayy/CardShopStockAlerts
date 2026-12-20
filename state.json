@@ -20656,8 +20656,9 @@
     "mtg-duskmourn-house-of-horror-play-booster-box-pre-order": {
      "title": "MTG - Duskmourn: House of Horror - Play Booster Box",
      "game": "MTG",
-     "available": true,
-     "price": 299.95
+     "available": false,
+     "price": 299.95,
+     "unavail_since": 1797792014
     },
     "mtg-starter-commander-deck-set-of-5-decks": {
      "title": "MTG - Starter Commander Deck - Set of 5 Decks",
@@ -22464,9 +22465,10 @@
     "pokemon-mega-evolution-delta-reign-elite-trainer-box": {
      "title": "Pokemon - Mega Evolution - Delta Reign - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 94.95,
-     "last_restock_alert": 1796764211
+     "last_restock_alert": 1796764211,
+     "unavail_since": 1797792009
     },
     "mtg-universes-beyond-teenage-mutant-ninja-turtles-commander-deck-turtle-power": {
      "title": "MTG - Universes Beyond: Teenage Mutant Ninja Turtles - Commander Deck - Turtle Power!",
@@ -26031,7 +26033,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 3,
+   "check_cursor": 43,
    "error_streak": 0,
    "last_error": ""
   },
