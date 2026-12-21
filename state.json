@@ -23494,9 +23494,10 @@
     "pokemon-prismatic-evolutions-super-premium-collection-pre-order": {
      "title": "Pokemon Prismatic Evolutions Super-Premium Collection",
      "game": "Pokemon",
-     "available": true,
-     "price": 319.95,
-     "last_restock_alert": 1788465914
+     "available": false,
+     "price": 289.95,
+     "last_restock_alert": 1788465914,
+     "unavail_since": 1797824709
     },
     "pokemon-scarlet-violet-151-poster-collection": {
      "title": "Pokemon Scarlet & Violet\u2014151 Poster Collection",
@@ -26067,7 +26068,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 52,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
