@@ -17185,8 +17185,9 @@
     "merry-moonshot-magic-kit-bundler": {
      "title": "(Better) Merry Moonshot Magic Kit Bundler",
      "game": "MTG",
-     "available": true,
-     "price": 99.99
+     "available": false,
+     "price": 99.99,
+     "unavail_since": 1797865818
     },
     "merry-moonshot-pokemon-holiday-mega-bundle": {
      "title": "(Best) Merry Moonshot Pokemon Holiday Mega Bundle",
@@ -22783,6 +22784,13 @@
      "game": "MTG",
      "available": true,
      "price": 62.95
+    },
+    "mtg-murders-at-karlov-manor-commander-deck-deep-clue-sea": {
+     "title": "MTG - Murders at Karlov Manor - Commander Deck - Deep Clue Sea",
+     "game": "MTG",
+     "available": false,
+     "price": 129.95,
+     "unavail_since": 1797865818
     }
    },
    "baselined": true,
@@ -24636,9 +24644,10 @@
     "pokemon-storm-emeralda-japanese-booster-box": {
      "title": "Pokemon - Storm Emeralda - Japanese Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 129.95,
-     "last_restock_alert": 1797636377
+     "last_restock_alert": 1797636377,
+     "unavail_since": 1797865811
     },
     "pokemon-paldean-fates-tech-sticker-collection-fidough-pre-order": {
      "title": "Pokemon Paldean Fates Tech Sticker Collection Fidough",
@@ -26068,7 +26077,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 23,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28860,7 +28869,7 @@
      "title": "Pok\u00e9mon Ninja Spinner M4 Japanese Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 64.99,
+     "price": 49.99,
      "last_restock_alert": 1788465913
     },
     "pokemon-nihil-zero-m3-japanese-booster-box": {
@@ -29421,7 +29430,7 @@
      "title": "Pokemon Mega Dream ex M2A Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 81.99,
+     "price": 83.99,
      "last_restock_alert": 1790887812
     },
     "pokemon-mega-brave-m1l-japanese-booster-box": {
@@ -29435,7 +29444,7 @@
      "title": "Pok\u00e9mon Battle Partners Booster Box SV9",
      "game": "Pokemon",
      "available": true,
-     "price": 74.99
+     "price": 68.99
     },
     "722297": {
      "title": "ACE 9   - Blacksmith - 88a/106 - Flashfire - Pokemon - Premium Trainer's XY Collection",
@@ -29502,7 +29511,7 @@
      "title": "Pok\u00e9mon Storm Emeralda M6 Japanese Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 69.99,
+     "price": 54.99,
      "last_restock_alert": 1794864010
     },
     "japanese-hiroshima-special-box": {
@@ -29528,7 +29537,7 @@
      "title": "Pok\u00e9mon 30th Celebration M6A Japanese Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 124.99,
+     "price": 114.99,
      "last_restock_alert": 1794431110
     },
     "pokemon-tcg-ex-tin-greninja-30th-celebration": {
@@ -29658,7 +29667,7 @@
      "title": "Marvel Super Heroes Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 104.99
+     "price": 107.25
     },
     "team-up-booster-box": {
      "title": "Team Up Booster Box",
@@ -29685,7 +29694,7 @@
      "title": "TMNT Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 109.75,
+     "price": 112.75,
      "last_restock_alert": 1795551335
     },
     "spiderman-play-booster-box": {
@@ -30039,7 +30048,7 @@
      "title": "March of the Machine Set Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 226.99,
+     "price": 244.75,
      "last_restock_alert": 1795551335
     },
     "the-brothers-war-set-booster-box": {
@@ -30303,7 +30312,7 @@
      "title": "Mega Evolution Enhanced Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 277.75,
+     "price": 279.75,
      "last_restock_alert": 1787168758
     },
     "japanese-violet-ex-booster-box": {
@@ -30406,7 +30415,7 @@
      "title": "Surging Sparks Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 304.99,
+     "price": 308.99,
      "last_restock_alert": 1787505026
     },
     "japanese-sky-legend-booster-box": {
@@ -30476,7 +30485,7 @@
      "title": "Journey Together Enhanced Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 223.49,
+     "price": 223.75,
      "last_restock_alert": 1787872843
     },
     "pokemon-japanese-paradigm-trigger-booster-box": {
@@ -30799,7 +30808,7 @@
      "title": "Stellar Crown Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 302.75,
+     "price": 306.75,
      "last_restock_alert": 1793045740
     },
     "sun-moon-base-booster-box": {
@@ -31995,13 +32004,13 @@
      "title": "Black Bolt Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 96.75
+     "price": 100.99
     },
     "surging-sparks-elite-trainer-box": {
      "title": "Surging Sparks Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 134.75
+     "price": 139.75
     },
     "ascended-heroes-first-partners-deluxe-pin-collection": {
      "title": "Ascended Heroes First Partners Deluxe Pin Collection",
@@ -32853,7 +32862,7 @@
      "title": "30th Celebration Tech Sticker Collection [Lucario]",
      "game": "Pokemon",
      "available": true,
-     "price": 29.25,
+     "price": 29.99,
      "last_restock_alert": 1791330349
     },
     "crown-zenith-pin-collection-cinderace": {
@@ -32866,7 +32875,7 @@
      "title": "Reality Fracture Commander Deck - Multiverse Reforged",
      "game": "MTG",
      "available": true,
-     "price": 57.99
+     "price": 59.75
     },
     "crown-zenith-pin-collection-rillaboom": {
      "title": "Crown Zenith Pin Collection [Rillaboom]",
@@ -33032,7 +33041,7 @@
      "title": "Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 159.75,
+     "price": 174.75,
      "last_restock_alert": 1793915554
     },
     "streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -33075,7 +33084,7 @@
      "title": "The World's Strongest Warriors Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 219.75,
+     "price": 217.99,
      "last_restock_alert": 1797563119,
      "unavail_since": 1797692117
     },
@@ -33239,13 +33248,13 @@
      "title": "Shrouded Fable Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 49.75
+     "price": 51.75
     },
     "star-trek-bundle": {
      "title": "Star Trek Bundle",
      "game": "MTG",
      "available": true,
-     "price": 44.75
+     "price": 46.75
     },
     "teenage-mutant-ninja-turtles-commander-deck-turtle-power": {
      "title": "Teenage Mutant Ninja Turtles Commander Deck - Turtle Power!",
@@ -33294,7 +33303,7 @@
      "title": "MEGA Expansion 30th Celebration Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 147.75
+     "price": 151.75
     },
     "pokemon-mythical-squishy-premium-collection": {
      "title": "Mythical Squishy Premium Collection",
@@ -33341,9 +33350,10 @@
     "30th-celebration-classic-collection-pack": {
      "title": "30th Celebration Classic Collection Pack",
      "game": "Pokemon",
-     "available": true,
-     "price": 66.25,
-     "last_restock_alert": 1797692122
+     "available": false,
+     "price": 71.49,
+     "last_restock_alert": 1797692122,
+     "unavail_since": 1797865825
     },
     "pokemon-gyarados-ex-premium-collection": {
      "title": "Gyarados ex Premium Collection",
@@ -33527,7 +33537,7 @@
      "title": "Scarlet & Violet Elite Trainer Box [Miraidon]",
      "game": "Pokemon",
      "available": true,
-     "price": 148.99
+     "price": 149.99
     }
    },
    "baselined": true,
