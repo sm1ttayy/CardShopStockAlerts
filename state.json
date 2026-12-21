@@ -18273,8 +18273,9 @@
     "figure-monkey-d-luffy-elbaph-one-piece-king-of-artist": {
      "title": "Figure Monkey D. Luffy Elbaph One Piece KING OF ARTIST",
      "game": "One Piece",
-     "available": true,
-     "price": 38.99
+     "available": false,
+     "price": 38.99,
+     "unavail_since": 1797867606
     },
     "one-piece-portgas-d-ace-sfc-collectible-pvc-figure-7": {
      "title": "One Piece Portgas D. Ace SFC Collectible PVC Figure 7\"",
@@ -26085,7 +26086,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 37,
+   "check_cursor": 13,
    "error_streak": 0,
    "last_error": ""
   },
