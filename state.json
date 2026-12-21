@@ -22803,6 +22803,13 @@
      "game": "MTG",
      "available": true,
      "price": 59.95
+    },
+    "pokemon-mega-evolution-phantasmal-flames-elite-trainer-box": {
+     "title": "Pokemon - Mega Evolution - Phantasmal Flames - Elite Trainer Box",
+     "game": "Pokemon",
+     "available": false,
+     "price": 219.95,
+     "unavail_since": 1797875707
     }
    },
    "baselined": true,
@@ -26090,7 +26097,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 50,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
