@@ -18681,10 +18681,9 @@
     "spider-man-play-booster-display-preorder": {
      "title": "Spider-Man Play Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 114.95,
-     "last_restock_alert": 1789427721,
-     "unavail_since": 1797614411
+     "last_restock_alert": 1797877811
     },
     "preorder-spider-man-collector-booster-display": {
      "title": "Spider-Man Collector Booster Box",
@@ -22074,7 +22073,7 @@
      "title": "MTG - Phyrexia: All Will Be One - English Set Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 369.95
+     "price": 449.95
     },
     "mtg-strixhaven-draft-booster-box": {
      "title": "MTG - Strixhaven - Draft Booster Box",
@@ -25344,10 +25343,9 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.95,
-     "last_restock_alert": 1797614707,
-     "unavail_since": 1797640809
+     "last_restock_alert": 1797877808
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -26097,7 +26095,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 14,
+   "check_cursor": 54,
    "error_streak": 0,
    "last_error": ""
   },
