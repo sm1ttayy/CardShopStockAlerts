@@ -19836,10 +19836,9 @@
     "pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 74.95,
-     "last_restock_alert": 1796947518,
-     "unavail_since": 1797624307
+     "last_restock_alert": 1797873306
     },
     "star-trek-scene-box-set-of-2-preorder": {
      "title": "Star Trek Scene Box Set of 2",
@@ -26091,7 +26090,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
