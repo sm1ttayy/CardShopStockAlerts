@@ -26094,7 +26094,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 6,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34254,9 +34254,10 @@
     "riftbound-tcg-vendetta-booster-box": {
      "title": "Riftbound: League of Legends TCG Vendetta Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 159.95,
-     "last_restock_alert": 1790724964
+     "last_restock_alert": 1790724964,
+     "unavail_since": 1797880228
     },
     "riftbound-league-of-legends-tcg-vendetta-vault": {
      "title": "Riftbound: League of Legends TCG Vendetta Vault",
