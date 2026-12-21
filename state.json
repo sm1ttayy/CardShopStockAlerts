@@ -25441,10 +25441,9 @@
     "pokemon-tcg-mega-set-7-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Box (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 219.95,
-     "last_restock_alert": 1797798311,
-     "unavail_since": 1797867010
+     "last_restock_alert": 1797878407
     },
     "pokemon-terapagos-ex-ultra-premium-collection-pre-order": {
      "title": "Pokemon Terapagos ex Ultra-Premium Collection",
@@ -26095,7 +26094,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 32,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
