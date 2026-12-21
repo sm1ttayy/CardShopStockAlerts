@@ -26067,7 +26067,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32890,9 +32890,10 @@
     "30th-celebration-mini-tin-umbreon": {
      "title": "30th Celebration Mini Tin [Umbreon]",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 23.75,
-     "last_restock_alert": 1793150431
+     "last_restock_alert": 1793150431,
+     "unavail_since": 1797821419
     },
     "30th-celebration-mini-tin-lapras": {
      "title": "30th Celebration Mini Tin [Lapras]",
