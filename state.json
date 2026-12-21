@@ -20027,9 +20027,9 @@
     "star-trek-beam-me-up-bundle-preorder": {
      "title": "Star Trek Beam Me Up Bundle",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 109.95,
-     "unavail_since": 1797808813
+     "last_restock_alert": 1797878113
     },
     "foundations-reign-of-dragons-commander-deck-preorder": {
      "title": "Foundations Reign of Dragons Commander Deck",
@@ -26095,7 +26095,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 54,
+   "check_cursor": 32,
    "error_streak": 0,
    "last_error": ""
   },
