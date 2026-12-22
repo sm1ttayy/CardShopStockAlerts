@@ -4989,9 +4989,10 @@
     "one-piece-dominance-of-god-booster-box-op-18": {
      "title": "One Piece: The Dominance of God - Booster Box [OP-18]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 185.0,
-     "last_restock_alert": 1797460817
+     "last_restock_alert": 1797460817,
+     "unavail_since": 1797980146
     },
     "preorder-mega-evolution-delta-reign-3-pack-blister-seel": {
      "title": "[PREORDER] Mega Evolution: Delta Reign 3-Pack Blister [Seel]",
@@ -5174,7 +5175,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 50,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -16676,7 +16677,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
