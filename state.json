@@ -20207,7 +20207,7 @@
      "title": "Pokemon - Mega Symphonia - Japanese Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 119.95
+     "price": 99.95
     },
     "pokemon-mega-evolution-pitch-black-booster-box": {
      "title": "Pokemon - Mega Evolution - Pitch Black - Booster Box",
@@ -21121,7 +21121,7 @@
      "title": "Pokemon - Champion's Path - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 299.95
+     "price": 269.95
     },
     "one-piece-card-game-starter-deck-st24": {
      "title": "One Piece Card Game - Starter Deck - ST24 Green Jewelry Bonney",
@@ -22233,14 +22233,15 @@
      "title": "Pokemon - 30th Celebration - Night - x5 Mini Tin Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 224.95
+     "price": 149.95
     },
     "pokemon-30th-celebration-japanese-booster-pack": {
      "title": "Pokemon - 30th Celebration - Japanese Booster Pack",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 16.95,
-     "last_restock_alert": 1794000023
+     "last_restock_alert": 1794000023,
+     "unavail_since": 1797960909
     },
     "one-piece-card-game-heroines-special-set": {
      "title": "One Piece Card Game - Heroines Special Set",
@@ -22878,6 +22879,37 @@
      "game": "MTG",
      "available": true,
      "price": 219.95
+    },
+    "one-piece-card-game-two-legends-booster-pack-pre-order": {
+     "title": "One Piece Card Game - Two Legends Booster Pack",
+     "game": "One Piece",
+     "available": true,
+     "price": 16.95
+    },
+    "one-piece-card-game-double-pack-set-vol-15": {
+     "title": "One Piece Card Game - Double Pack Set - Vol. 15 (Pre-Order)",
+     "game": "One Piece",
+     "available": true,
+     "price": 34.95
+    },
+    "pokemon-mega-evolution-flowing-fists-elite-trainer-box": {
+     "title": "Pokemon - Mega Evolution - Flowing Fists - Elite Trainer Box (Pre-Order)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 89.95
+    },
+    "mtg-dominaria-remastered-draft-booster-box": {
+     "title": "MTG - Dominaria Remastered - Draft Booster Box",
+     "game": "MTG",
+     "available": false,
+     "price": 409.95,
+     "unavail_since": 1797960912
+    },
+    "mtg-universes-beyond-star-trek-gift-bundle": {
+     "title": "MTG - Universes Beyond: Star Trek - Beam Me Up Bundle",
+     "game": "MTG",
+     "available": true,
+     "price": 159.95
     }
    },
    "baselined": true,
@@ -26157,7 +26189,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 44,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
