@@ -19850,9 +19850,10 @@
     "pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 74.95,
-     "last_restock_alert": 1797873306
+     "last_restock_alert": 1797873306,
+     "unavail_since": 1797911710
     },
     "star-trek-scene-box-set-of-2-preorder": {
      "title": "Star Trek Scene Box Set of 2",
@@ -19961,7 +19962,7 @@
      "title": "Pokemon Mega Forces Tin",
      "game": "Pokemon",
      "available": true,
-     "price": 27.95
+     "price": 20.95
     },
     "pokemon-30th-celebration-ex-tin-set-of-2-sylveon-greninja": {
      "title": "Pokemon 30th Celebration ex Tin Set of 2 (Sylveon & Greninja)",
@@ -26114,7 +26115,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 44,
    "error_streak": 0,
    "last_error": ""
   },
