@@ -18205,9 +18205,9 @@
     "pokemon-tcg-delta-reign-build-battle-box-me06-delta-reign-dlr": {
      "title": "Pok\u00e9mon TCG: Delta Reign Build & Battle Box (ME06)",
      "game": "Pokemon",
-     "available": false,
-     "price": 54.99,
-     "unavail_since": 1796764210
+     "available": true,
+     "price": 29.99,
+     "last_restock_alert": 1797910828
     },
     "rolife-magic-fantasy-corner-diy-book-nook-kit": {
      "title": "Rolife Magic Fantasy Corner DIY Book Nook Kit | Enchanted Miniature Shelf Insert",
@@ -21329,7 +21329,7 @@
      "title": "MTG - Bloomburrow - Commander Deck - Peace Offering",
      "game": "MTG",
      "available": true,
-     "price": 149.95
+     "price": 199.95
     },
     "pokemon-pokemon-151-japanese-booster-box": {
      "title": "Pokemon - Pokemon 151 - Japanese Booster Box",
@@ -21448,7 +21448,7 @@
      "title": "MTG - Bloomburrow - Commander Decks - Set of 4",
      "game": "MTG",
      "available": true,
-     "price": 349.95
+     "price": 409.95
     },
     "mtg-secrets-of-strixhaven-commander-deck-set-of-5": {
      "title": "MTG - Secrets of Strixhaven - Commander Deck - Set of 5",
@@ -21807,7 +21807,7 @@
      "title": "MTG - The Lord of the Rings: Tales of Middle-Earth - Commander Deck - The Hosts of Mordor",
      "game": "MTG",
      "available": true,
-     "price": 149.95
+     "price": 209.95
     },
     "mtg-universes-beyond-the-hobbit-gift-bundle": {
      "title": "MTG - Universes Beyond: The Hobbit - Gift Bundle",
@@ -26113,7 +26113,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
