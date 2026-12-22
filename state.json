@@ -22923,6 +22923,13 @@
      "game": "MTG",
      "available": true,
      "price": 134.95
+    },
+    "mtg-universes-beyond-teenage-mutant-ninja-turtles-bundle": {
+     "title": "MTG - Universes Beyond: Teenage Mutant Ninja Turtles - Bundle",
+     "game": "MTG",
+     "available": false,
+     "price": 79.95,
+     "unavail_since": 1797963013
     }
    },
    "baselined": true,
@@ -26202,7 +26209,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 44,
    "error_streak": 0,
    "last_error": ""
   },
