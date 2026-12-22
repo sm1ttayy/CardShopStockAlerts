@@ -25816,9 +25816,10 @@
     "pokemon-tcg-mega-set-6-delta-reign-elite-trainer-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign elite trainer",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 79.95,
-     "last_restock_alert": 1797910208
+     "last_restock_alert": 1797910208,
+     "unavail_since": 1797915308
     },
     "mtg-marvel-darkhold-destiny-booster-box-pre-order": {
      "title": "MTG Marvel Darkhold Destiny Booster Box (Pre Order)",
@@ -26115,7 +26116,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 52,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
