@@ -5164,7 +5164,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 35,
+   "check_cursor": 25,
    "error_streak": 0,
    "last_error": ""
   },
@@ -15020,9 +15020,10 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 359.99,
-     "last_restock_alert": 1797677848
+     "last_restock_alert": 1797677848,
+     "unavail_since": 1797936722
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -15427,9 +15428,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 224.99,
-     "last_restock_alert": 1797911274
+     "last_restock_alert": 1797911274,
+     "unavail_since": 1797936719
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
