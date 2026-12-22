@@ -19778,9 +19778,10 @@
     "one-piece-heroines-edition-vol-2-booster-box": {
      "title": "One Piece Heroines Edition Vol. 2 Booster Box",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 184.95,
-     "last_restock_alert": 1797637504
+     "last_restock_alert": 1797637504,
+     "unavail_since": 1797951604
     },
     "pokemon-mega-battle-deck-mega-gengar-ex": {
      "title": "Pokemon Mega Battle Deck: Mega Gengar ex",
@@ -20039,8 +20040,9 @@
     "one-piece-illustration-box-vol-8": {
      "title": "One Piece Illustration Box Vol. 8",
      "game": "One Piece",
-     "available": true,
-     "price": 42.95
+     "available": false,
+     "price": 42.95,
+     "unavail_since": 1797951607
     },
     "star-trek-beam-me-up-bundle-preorder": {
      "title": "Star Trek Beam Me Up Bundle",
@@ -22379,7 +22381,7 @@
      "title": "Pokemon - 30th Celebration - Ultra Premium Collection - Day",
      "game": "Pokemon",
      "available": true,
-     "price": 389.95,
+     "price": 449.95,
      "last_restock_alert": 1796851812
     },
     "mtg-universes-beyond-marvel-super-heroes-commander-deck-avengers-assemble": {
@@ -22392,7 +22394,7 @@
      "title": "Pokemon - 30th Celebration - Battle Deck - Espeon ex",
      "game": "Pokemon",
      "available": true,
-     "price": 30.95,
+     "price": 29.95,
      "last_restock_alert": 1796160943
     },
     "pokemon-mega-inferno-x-japanese-booster-box": {
@@ -22438,7 +22440,7 @@
      "title": "Pokemon - 30th Celebration - Ultra Premium Collection - Night",
      "game": "Pokemon",
      "available": true,
-     "price": 419.95,
+     "price": 499.95,
      "last_restock_alert": 1796851812
     },
     "pokemon-v-union-special-collection-box-zacian": {
@@ -26118,7 +26120,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 49,
+   "check_cursor": 27,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29726,7 +29728,7 @@
      "title": "Marvel Super Heroes Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 107.25
+     "price": 109.99
     },
     "team-up-booster-box": {
      "title": "Team Up Booster Box",
@@ -29753,7 +29755,7 @@
      "title": "TMNT Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 112.75,
+     "price": 119.75,
      "last_restock_alert": 1795551335
     },
     "spiderman-play-booster-box": {
@@ -29996,7 +29998,7 @@
      "title": "Carrying On His Will Booster Box [OP13]",
      "game": "One Piece",
      "available": true,
-     "price": 384.75,
+     "price": 389.75,
      "last_restock_alert": 1796764221
     },
     "black-bolt-booster-box": {
@@ -30107,7 +30109,7 @@
      "title": "March of the Machine Set Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 244.75,
+     "price": 245.49,
      "last_restock_alert": 1795551335
     },
     "the-brothers-war-set-booster-box": {
@@ -30135,7 +30137,7 @@
      "title": "Paramount War Booster Box [OP02]",
      "game": "One Piece",
      "available": true,
-     "price": 392.75,
+     "price": 404.75,
      "last_restock_alert": 1796764221
     },
     "premium-booster-booster-box-prb01": {
@@ -30586,7 +30588,7 @@
      "title": "Obsidian Flames Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 351.75,
+     "price": 364.25,
      "last_restock_alert": 1792852845
     },
     "final-fantasy-play-booster-box": {
@@ -31012,7 +31014,7 @@
      "title": "Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 72.75
+     "price": 68.75
     },
     "pokemon-go-elite-trainer-box": {
      "title": "Pokemon GO Elite Trainer Box",
@@ -31037,7 +31039,7 @@
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 134.75,
+     "price": 136.75,
      "last_restock_alert": 1797742524
     },
     "destined-rivals-elite-trainer-box": {
@@ -31068,7 +31070,7 @@
      "title": "Ascended Heroes Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 77.75,
+     "price": 78.75,
      "last_restock_alert": 1787961356
     },
     "destined-rivals-booster-bundle": {
@@ -32851,7 +32853,7 @@
      "title": "Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 52.25
+     "price": 52.49
     },
     "30th-celebration-booster-bundle-wave-2": {
      "title": "30th Celebration Booster Bundle - Wave 2",
@@ -33143,7 +33145,7 @@
      "title": "The World's Strongest Warriors Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 217.99,
+     "price": 213.25,
      "last_restock_alert": 1797563119,
      "unavail_since": 1797692117
     },
@@ -33289,7 +33291,7 @@
      "title": "Star Trek Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 107.75
+     "price": 108.75
     },
     "tarkir-dragonstorm-commander-deck-mardu-surge": {
      "title": "Tarkir: Dragonstorm Commander Deck - Mardu Surge",
@@ -33456,7 +33458,7 @@
      "title": "Unova Victini Illustration Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 67.75,
+     "price": 65.75,
      "unavail_since": 1797559520
     },
     "edge-of-eternities-play-booster-display": {
@@ -33499,7 +33501,7 @@
      "title": "Paldea Evolved Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 205.49
+     "price": 201.99
     },
     "pokemon-shining-fates-elite-trainer-box": {
      "title": "Shining Fates Elite Trainer Box",
@@ -33511,7 +33513,7 @@
      "title": "Mega Venusaur EX Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 68.75
+     "price": 69.75
     },
     "pokemon-charizard-ex-premium-collection": {
      "title": "Charizard ex Premium Collection",
@@ -33572,7 +33574,7 @@
      "title": "Starter Deck 37: The Desert Princess and the Pirates",
      "game": "One Piece",
      "available": true,
-     "price": 19.75
+     "price": 21.49
     },
     "starter-deck-38-baroque-works": {
      "title": "Starter Deck 38: Baroque Works",
@@ -33596,7 +33598,7 @@
      "title": "Scarlet & Violet Elite Trainer Box [Miraidon]",
      "game": "Pokemon",
      "available": true,
-     "price": 149.99
+     "price": 158.75
     },
     "stellar-crown-booster-bundle": {
      "title": "Stellar Crown Booster Bundle",
