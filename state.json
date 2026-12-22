@@ -1974,6 +1974,13 @@
      "available": false,
      "price": 63.0,
      "unavail_since": 1797772202
+    },
+    "one-piece-tcg-eb-07-extra-booster-box": {
+     "title": "One Piece TCG: (EB-07) Extra Booster Box (Pre-Order)",
+     "game": "One Piece",
+     "available": false,
+     "price": 119.76,
+     "unavail_since": 1797958652
     }
    },
    "baselined": true,
@@ -3077,7 +3084,7 @@
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 315.0,
+     "price": 335.0,
      "last_restock_alert": 1797124712,
      "unavail_since": 1797779941
     },
@@ -3733,9 +3740,10 @@
     "zendikar-rising-booster-box-display": {
      "title": "Zendikar Rising Draft Booster Box Display",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 170.0,
-     "last_restock_alert": 1795887540
+     "last_restock_alert": 1795887540,
+     "unavail_since": 1797958654
     },
     "fate-reforged-booster-box-display": {
      "title": "Fate Reforged Draft Booster Box Display",
@@ -3888,9 +3896,10 @@
     "sword-shield-vivid-voltage-booster-box-display": {
      "title": "Sword & Shield: Vivid Voltage - Booster Box Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 335.0,
-     "last_restock_alert": 1797124713
+     "last_restock_alert": 1797124713,
+     "unavail_since": 1797958655
     },
     "sword-shield-darkness-ablaze-booster-box-display": {
      "title": "Sword & Shield: Darkness Ablaze - Booster Box Display",
@@ -5164,7 +5173,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -8320,9 +8329,10 @@
     "pokemon-mega-evolution-phantasmal-flames-booster-box": {
      "title": "Pokemon Mega Evolution Phantasmal Flames Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 399.75,
-     "last_restock_alert": 1787566191
+     "last_restock_alert": 1787566191,
+     "unavail_since": 1797958655
     },
     "one-piece-tcg-carrying-on-his-will-op-13-booster-box": {
      "title": "One Piece TCG Carrying On His Will (OP-13) Booster Box",
@@ -12133,8 +12143,9 @@
     "pokemon-furious-fists-booster-box-xy-furious-fists-ffi": {
      "title": "Pokemon TCG: Furious Fists Booster Box (FFI)",
      "game": "Pokemon",
-     "available": true,
-     "price": 6999.99
+     "available": false,
+     "price": 6999.99,
+     "unavail_since": 1797958652
     },
     "scarlet-violet-stellar-crown-pokemon-center-elite-trainer-box-exclusive": {
      "title": "Pokemon Scarlet & Violet - Stellar Crown Pokemon Center Elite Trainer Box (Exclusive)",
@@ -16654,10 +16665,17 @@
      "available": true,
      "price": 174.99,
      "last_restock_alert": 1797911278
+    },
+    "magic-the-gathering-nauctis-the-sunken-realm-booster-display": {
+     "title": "Magic the Gathering: Nauctis: The Sunken Realm: Booster Display",
+     "game": "MTG",
+     "available": false,
+     "price": 164.7,
+     "unavail_since": 1797958652
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
