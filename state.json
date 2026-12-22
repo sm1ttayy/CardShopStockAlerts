@@ -22772,9 +22772,9 @@
     "mtg-reality-fracture-commander-deck-multiverse-reforged": {
      "title": "MTG - Reality Fracture - Commander Deck - Multiverse Reforged",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 84.95,
-     "unavail_since": 1797910214
+     "last_restock_alert": 1797970513
     },
     "mtg-universes-beyond-the-hobbit-scene-box-set-of-2": {
      "title": "MTG - Universes Beyond: The Hobbit - Scene Box - Set of 2",
@@ -26214,7 +26214,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 54,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
