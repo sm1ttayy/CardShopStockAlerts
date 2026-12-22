@@ -17618,9 +17618,9 @@
     "pokemon-trading-card-game-pitch-black-build-and-battle-box-pre-order": {
      "title": "Pokemon Trading Card Game: Pitch Black Build and Battle Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 59.99,
-     "unavail_since": 1785187223
+     "available": true,
+     "price": 34.99,
+     "last_restock_alert": 1797910210
     },
     "pokemon-trading-card-game-pitch-black-booster-box-me05-pitch-black-me05": {
      "title": "Pokemon Trading Card Game: Pitch Black Booster Box - ME05: Pitch Black (ME05) LIMIT 1 PER PERSON.",
@@ -18401,10 +18401,10 @@
      "unavail_since": 1784083347
     },
     "one-piece-omnihive-1000-xenoskin-deck-case": {
-     "title": "One Piece Omnihive 1000 Xenoskin Deck Case",
+     "title": "One Piece Omnihive 1000+ Deck Case",
      "game": "One Piece",
      "available": true,
-     "price": 74.95,
+     "price": 74.99,
      "last_restock_alert": 1790306112
     },
     "chaos-rising-booster-box": {
@@ -20416,7 +20416,7 @@
      "title": "MTG - Bloomburrow - English Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 299.95
+     "price": 319.95
     },
     "mtg-foundations-english-play-booster-box-pre-order": {
      "title": "MTG - Foundations - English Play Booster Box",
@@ -21488,7 +21488,7 @@
      "title": "MTG - Bloomburrow - Commander Deck - Squirreled Away",
      "game": "MTG",
      "available": true,
-     "price": 129.95
+     "price": 149.95
     },
     "pokemon-first-partner-illustration-collection-series-3": {
      "title": "Pokemon - First Partner Illustration Collection - Series 3",
@@ -21738,7 +21738,7 @@
      "title": "MTG - The Lord of the Rings: Tales of Middle-Earth - Commander Deck - Set of 4",
      "game": "MTG",
      "available": true,
-     "price": 424.95
+     "price": 449.95
     },
     "pokemon-scarlet-violet-151-blooming-waters-premium-collection": {
      "title": "Pokemon - Scarlet and Violet - 151 - Blooming Waters Premium Collection",
@@ -21750,13 +21750,13 @@
      "title": "MTG - The Lord of the Rings: Tales of Middle-Earth - Commander Deck - Elven Council",
      "game": "MTG",
      "available": true,
-     "price": 89.95
+     "price": 104.95
     },
     "mtg-the-lord-of-the-rings-tales-of-middle-earth-commander-deck-food-and-fellowship": {
      "title": "MTG - The Lord of the Rings: Tales of Middle-Earth - Commander Deck - Food and Fellowship",
      "game": "MTG",
      "available": true,
-     "price": 134.95
+     "price": 154.95
     },
     "mtg-tarkir-dragonstorm-commander-decks-sultai-arisen": {
      "title": "MTG - Tarkir: Dragonstorm - Commander Deck - Sultai Arisen",
@@ -21904,7 +21904,7 @@
      "title": "MTG - The Lord of the Rings: Tales of Middle-Earth - Commander Deck - Riders of Rohan",
      "game": "MTG",
      "available": true,
-     "price": 99.95
+     "price": 119.95
     },
     "pokemon-mega-evolution-ascended-heroes-mega-meganium-ex-box": {
      "title": "Pokemon - Mega Evolution - Ascended Heroes - Mega Meganium ex Box",
@@ -22740,8 +22740,9 @@
     "mtg-reality-fracture-commander-deck-multiverse-reforged": {
      "title": "MTG - Reality Fracture - Commander Deck - Multiverse Reforged",
      "game": "MTG",
-     "available": true,
-     "price": 74.95
+     "available": false,
+     "price": 84.95,
+     "unavail_since": 1797910214
     },
     "mtg-universes-beyond-the-hobbit-scene-box-set-of-2": {
      "title": "MTG - Universes Beyond: The Hobbit - Scene Box - Set of 2",
@@ -22823,6 +22824,18 @@
      "available": false,
      "price": 219.95,
      "unavail_since": 1797875707
+    },
+    "one-piece-card-game-illustration-box-vol-11": {
+     "title": "One Piece Card Game - Illustration Box Vol.11 (Pre-Order)",
+     "game": "One Piece",
+     "available": true,
+     "price": 59.95
+    },
+    "one-piece-card-game-illustration-box-vol-12": {
+     "title": "One Piece Card Game - Illustration Box Vol.12 (Pre-Order)",
+     "game": "One Piece",
+     "available": true,
+     "price": 59.95
     }
    },
    "baselined": true,
@@ -22934,7 +22947,7 @@
      "title": "One Piece CG OP-17 Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 349.95,
+     "price": 369.95,
      "note": "OP-17 preorder, priced high (299.95 CAD)",
      "last_restock_alert": 1796678709,
      "unavail_since": 1796680208
@@ -22950,10 +22963,9 @@
     "pokemon-scarlet-violet-surging-sparks-booster-box-pre-order": {
      "title": "Pokemon Scarlet & Violet Surging Sparks Booster Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 419.95,
-     "last_restock_alert": 1790628086,
-     "unavail_since": 1797604210
+     "last_restock_alert": 1797910208
     },
     "pokemon-collect-151-gathering-jumbo-booster-box-pre-order": {
      "title": "Pokemon \"Collect 151: Gathering\" Jumbo Booster Box",
@@ -23068,7 +23080,7 @@
      "title": "Pokemon Scarlet And Violet 8.5 Prismatic Evolution Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 159.95,
+     "price": 169.95,
      "last_restock_alert": 1796074808,
      "unavail_since": 1796084708
     },
@@ -23098,18 +23110,16 @@
     "pokemon-scarlet-violet-prismatic-evolutions-booster-bundle-pre-order": {
      "title": "Pokemon Scarlet & Violet Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 139.99,
-     "last_restock_alert": 1788897911,
-     "unavail_since": 1797540312
+     "available": true,
+     "price": 129.95,
+     "last_restock_alert": 1797910209
     },
     "pokemon-tcg-mega-evolution-phantasmal-flames-booster-bundle-max-6-pre-order": {
      "title": "Pokemon TCG Mega Evolution Phantasmal Flames Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 119.95,
-     "last_restock_alert": 1789417520,
-     "unavail_since": 1792620618
+     "available": true,
+     "price": 144.95,
+     "last_restock_alert": 1797910209
     },
     "pokemon-scarlet-and-violet-journey-together-booster-bundle-pre-order": {
      "title": "Pokemon - Scarlet and Violet - Journey Together Booster Bundle",
@@ -23779,10 +23789,9 @@
     "pokemon-tcg-scarlet-violet-twilight-masquerade-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG: Scarlet & Violet - Twilight Masquerade Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 159.99,
-     "last_restock_alert": 1797552018,
-     "unavail_since": 1797604210
+     "available": true,
+     "price": 149.95,
+     "last_restock_alert": 1797910208
     },
     "pokemon-mega-venusaur-ex-premium-collection-pre-order": {
      "title": "Pokemon Mega Venusaur ex Premium Collection",
@@ -24142,10 +24151,9 @@
     "pokemon-30th-celebration-booster-bundle-pre-order": {
      "title": "Pokemon 30th Celebration Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 79.95,
-     "last_restock_alert": 1795467014,
-     "unavail_since": 1795551315
+     "available": true,
+     "price": 89.95,
+     "last_restock_alert": 1797910209
     },
     "one-piece-double-pack-vol-14-pre-order": {
      "title": "One Piece Double Pack Vol. 14 (Pre Order)",
@@ -24271,10 +24279,9 @@
     "app-exclusive-pokemon-tcg-mega-evolution-set-4-chaos-rising-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG Mega Evolution Set 4 - Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 89.95,
-     "last_restock_alert": 1795469212,
-     "unavail_since": 1795977307
+     "available": true,
+     "price": 99.95,
+     "last_restock_alert": 1797910208
     },
     "pokemon-tcg-mega-evolution-set-3-elite-trainer-early-access-pre-order-max-2": {
      "title": "Pokemon TCG Mega Evolution Set 3 - Perfect Order Elite Trainer Box",
@@ -24286,10 +24293,9 @@
     "pokemon-scarlet-violet-surging-sparks-bundle-pre-order": {
      "title": "Pokemon Scarlet & Violet Surging Sparks Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 99.95,
-     "last_restock_alert": 1788268817,
-     "unavail_since": 1796678714
+     "last_restock_alert": 1797910209
     },
     "pokemon-destined-rivals-build-and-battle-box-pre-order": {
      "title": "Pokemon Destined Rivals Build And Battle Box",
@@ -25808,10 +25814,9 @@
     "pokemon-tcg-mega-set-6-delta-reign-elite-trainer-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign elite trainer",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 79.95,
-     "last_restock_alert": 1794766516,
-     "unavail_since": 1797440714
+     "last_restock_alert": 1797910208
     },
     "mtg-marvel-darkhold-destiny-booster-box-pre-order": {
      "title": "MTG Marvel Darkhold Destiny Booster Box (Pre Order)",
@@ -26108,7 +26113,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 26,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33587,6 +33592,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 149.99
+    },
+    "stellar-crown-booster-bundle": {
+     "title": "Stellar Crown Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 74.25
     }
    },
    "baselined": true,
@@ -35785,9 +35796,10 @@
     "pokemon-tcg-mega-evolution-delta-reign-me06-elite-trainer-box": {
      "title": "Pokemon TCG Mega Evolution Delta Reign (ME06) Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.99,
-     "last_restock_alert": 1797259235
+     "last_restock_alert": 1797259235,
+     "unavail_since": 1797910227
     },
     "pokemon-tcg-30th-celebration-elite-trainer-box-10ct": {
      "title": "Pokemon TCG 30Th Celebration Elite Trainer Box",
