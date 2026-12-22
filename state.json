@@ -1210,7 +1210,7 @@
      "title": "One Piece TCG: Starter Deck Green - Roronoa Zoro (ST-32)",
      "game": "One Piece",
      "available": true,
-     "price": 21.99,
+     "price": 20.8,
      "last_restock_alert": 1788810646
     },
     "one-piece-tcg-starter-deck-red-black-sabo-st-35": {
@@ -1835,7 +1835,7 @@
      "title": "One Piece TCG: [OP-18] The Dominance of God - Display Box [English]",
      "game": "One Piece",
      "available": true,
-     "price": 147.32,
+     "price": 164.99,
      "last_restock_alert": 1797434162
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
@@ -4617,7 +4617,7 @@
      "title": "One Piece: Starter Deck 33 - BLUE Kuzan [ST-33]",
      "game": "One Piece",
      "available": false,
-     "price": 15.0,
+     "price": 16.0,
      "unavail_since": 1796229704
     },
     "one-piece-starter-deck-31-red-monkey-d-luffy-st-31": {
@@ -5164,7 +5164,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 35,
    "error_streak": 0,
    "last_error": ""
   },
@@ -9750,8 +9750,9 @@
     "pokemon-30th-celebration-ultra-premium-collection-box": {
      "title": "Pokemon 30th Celebration Ultra Premium Collection Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 374.75
+     "available": false,
+     "price": 374.75,
+     "unavail_since": 1797911278
     },
     "pokemon-30th-celebration-ditto-premium-collection-box": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection Box",
@@ -10360,7 +10361,7 @@
      "title": "Pokemon Mega Evolution - Ascended Heroes Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 94.99,
+     "price": 79.99,
      "last_restock_alert": 1788612513
     },
     "pokemon-mega-evolution-pitch-black-booster-bundle-presale": {
@@ -10372,9 +10373,10 @@
     "prismatic-evolutions-booster-bundle": {
      "title": "Pokemon Scarlet & Violet - Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 74.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1797911278
     },
     "pokemon-mega-evolution-perfect-order-booster-bundle": {
      "title": "Pokemon Mega Evolution - Perfect Order Booster Bundle",
@@ -11478,8 +11480,9 @@
     "pokemon-mega-evolution-ascended-heroes-elite-trainer-box": {
      "title": "Pokemon Mega Evolution - Ascended Heroes Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 129.99
+     "available": false,
+     "price": 129.99,
+     "unavail_since": 1797911277
     },
     "ravnica-remastered-draft-booster-box": {
      "title": "Magic: The Gathering - Ravnica Remastered Draft Booster Box",
@@ -11545,10 +11548,9 @@
     "mega-charizard-x-ex-ultra-premium-collection-2025-pokemon": {
      "title": "Pokemon Mega Charizard X ex Ultra Premium Collection",
      "game": "Pokemon",
-     "available": false,
-     "price": 239.99,
-     "last_restock_alert": 1791381042,
-     "unavail_since": 1797101910
+     "available": true,
+     "price": 229.99,
+     "last_restock_alert": 1797911278
     },
     "pokemon-tcg-salamence-ex-reshiram-ex-premium-collection": {
      "title": "Pokemon TCG: Salamence ex / Reshiram ex Premium Collection",
@@ -15425,10 +15427,9 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 224.99,
-     "last_restock_alert": 1797101906,
-     "unavail_since": 1797393249
+     "last_restock_alert": 1797911274
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -16648,9 +16649,9 @@
     "pokemon-tcg-30th-celebration-mini-tin-display-of-10": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Mini Tin (Display of 10)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 174.99,
-     "unavail_since": 1797813579
+     "last_restock_alert": 1797911278
     }
    },
    "baselined": true,
