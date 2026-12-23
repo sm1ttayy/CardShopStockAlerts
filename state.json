@@ -25591,10 +25591,9 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.95,
-     "last_restock_alert": 1797877808,
-     "unavail_since": 1797959409
+     "last_restock_alert": 1798058108
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -26355,7 +26354,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
