@@ -17328,7 +17328,7 @@
      "price": 269.99
     },
     "delta-reign-booster-box-moonshot-rips": {
-     "title": "Delta Reign Booster Box - Moonshot Rips (OPENED LIVE ON STREAM)",
+     "title": "Delta Reign Booster Box - Moonshot Rips",
      "game": "Pokemon",
      "available": true,
      "price": 174.99
@@ -18745,10 +18745,9 @@
     "outlaws-of-thunder-junction-play-booster-display": {
      "title": "Outlaws of Thunder Junction Play Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 199.95,
-     "last_restock_alert": 1790628037,
-     "unavail_since": 1791120613
+     "available": true,
+     "price": 209.95,
+     "last_restock_alert": 1797991814
     },
     "murders-at-karlov-manor-play-booster-display": {
      "title": "Murders at Karlov Manor Play Booster Box",
@@ -18902,18 +18901,16 @@
     "buy-mtg-foundations-play-booster-display": {
      "title": "Foundations Play Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 169.95,
-     "last_restock_alert": 1790628642,
-     "unavail_since": 1791120615
+     "available": true,
+     "price": 194.95,
+     "last_restock_alert": 1797991814
     },
     "modern-horizons-3-play-booster-display": {
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
-     "available": false,
-     "price": 314.95,
-     "last_restock_alert": 1791929715,
-     "unavail_since": 1792362313
+     "available": true,
+     "price": 329.95,
+     "last_restock_alert": 1797991814
     },
     "buy-mtg-lord-of-the-rings-set-booster-display": {
      "title": "Lord of the Rings Set Booster Box",
@@ -22943,6 +22940,18 @@
      "game": "MTG",
      "available": true,
      "price": 59.95
+    },
+    "pokemon-mega-charizard-x-ex-ultra-premium-collection": {
+     "title": "Pokemon - Mega Charizard X ex - Ultra Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 329.95
+    },
+    "mtg-universes-beyond-doctor-who-commander-deck-masters-of-evil": {
+     "title": "MTG - Universes Beyond: Doctor Who - Commander Deck - Masters of Evil",
+     "game": "MTG",
+     "available": true,
+     "price": 189.95
     }
    },
    "baselined": true,
@@ -26218,10 +26227,16 @@
      "available": false,
      "price": 399.99,
      "unavail_since": 1797641707
+    },
+    "riftbound-league-of-legends-the-reckoning-vault-pre-order": {
+     "title": "Riftbound: League of Legends - The Reckoning Vault (Pre Order)",
+     "game": "Riftbound",
+     "available": true,
+     "price": 44.95
     }
    },
    "baselined": true,
-   "check_cursor": 18,
+   "check_cursor": 58,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33530,10 +33545,9 @@
     "30th-celebration-classic-collection-pack": {
      "title": "30th Celebration Classic Collection Pack",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 70.99,
-     "last_restock_alert": 1797692122,
-     "unavail_since": 1797865825
+     "last_restock_alert": 1797991823
     },
     "pokemon-gyarados-ex-premium-collection": {
      "title": "Gyarados ex Premium Collection",
@@ -35665,7 +35679,7 @@
      "title": "Magic the Gathering CCG Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 64.99,
+     "price": 49.99,
      "last_restock_alert": 1793150441
     },
     "one-piece-tcg-premium-extra-booster-peb01-12ct-op-peb01": {
