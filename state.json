@@ -23328,9 +23328,10 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-display-pre-order": {
      "title": "Riftbound - League of Legends TCG - Spiritforged - Booster Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 189.98,
-     "last_restock_alert": 1797269110
+     "last_restock_alert": 1797269110,
+     "unavail_since": 1797996912
     },
     "league-of-legends-riftbound-tcg-vendetta-vault-pre-order": {
      "title": "League of Legends Riftbound TCG: Vendetta Vault",
@@ -26252,7 +26253,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 18,
    "error_streak": 0,
    "last_error": ""
   },
