@@ -22952,6 +22952,13 @@
      "game": "MTG",
      "available": true,
      "price": 189.95
+    },
+    "mtg-the-lost-caverns-of-ixalan-commander-deck-ahoy-mateys": {
+     "title": "MTG - The Lost Caverns of Ixalan - Commander Deck - Ahoy Mateys",
+     "game": "MTG",
+     "available": false,
+     "price": 74.95,
+     "unavail_since": 1797992117
     }
    },
    "baselined": true,
@@ -26236,7 +26243,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 38,
    "error_streak": 0,
    "last_error": ""
   },
