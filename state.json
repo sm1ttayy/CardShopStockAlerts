@@ -20389,9 +20389,9 @@
     "pokemon-mega-evolution-perfect-order-booster-bundle": {
      "title": "Pokemon - Mega Evolution - Perfect Order - Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 59.95,
-     "unavail_since": 1788268212
+     "available": true,
+     "price": 54.95,
+     "last_restock_alert": 1798051810
     },
     "pokemon-scarlet-and-violet-surging-sparks-booster-bundle": {
      "title": "Pokemon - Scarlet and Violet - Surging Sparks - Booster Bundle",
@@ -20888,9 +20888,9 @@
     "pokemon-mega-evolution-pitch-black-booster-bundle": {
      "title": "Pokemon - Mega Evolution - Pitch Black - Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 44.95,
-     "unavail_since": 1794974411
+     "available": true,
+     "price": 54.95,
+     "last_restock_alert": 1798051810
     },
     "pokemon-mega-evolution-pitch-black-elite-trainer-box": {
      "title": "Pokemon - Mega Evolution - Pitch Black - Elite Trainer Box",
@@ -26324,7 +26324,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 23,
    "error_streak": 0,
    "last_error": ""
   },
