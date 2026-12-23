@@ -26325,12 +26325,13 @@
     "wave-2-one-piece-cg-op-18-booster-box-pre-order": {
      "title": "(Wave 2) One Piece CG OP-18 Booster Box (Pre Order)",
      "game": "One Piece",
-     "available": true,
-     "price": 269.95
+     "available": false,
+     "price": 269.95,
+     "unavail_since": 1798055704
     }
    },
    "baselined": true,
-   "check_cursor": 49,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
