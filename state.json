@@ -22671,8 +22671,9 @@
     "one-piece-card-game-double-pack-set-vol-13": {
      "title": "One Piece Card Game - The Dominance of God - Double Pack Set - Vol. 13",
      "game": "One Piece",
-     "available": true,
-     "price": 34.95
+     "available": false,
+     "price": 34.95,
+     "unavail_since": 1798047906
     },
     "mtg-universes-beyond-final-fantasy-commander-deck-limit-break": {
      "title": "MTG - Universes Beyond: Final Fantasy - Commander Deck - Limit Break",
@@ -26302,10 +26303,16 @@
      "game": "Riftbound",
      "available": true,
      "price": 44.95
+    },
+    "wave-2-one-piece-cg-op-18-booster-box-pre-order": {
+     "title": "(Wave 2) One Piece CG OP-18 Booster Box (Pre Order)",
+     "game": "One Piece",
+     "available": true,
+     "price": 269.95
     }
    },
    "baselined": true,
-   "check_cursor": 29,
+   "check_cursor": 13,
    "error_streak": 0,
    "last_error": ""
   },
