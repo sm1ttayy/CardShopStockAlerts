@@ -24554,10 +24554,9 @@
     "mtg-star-trek-bundle-pre-order": {
      "title": "MTG Star Trek Bundle",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 69.95,
-     "last_restock_alert": 1797615913,
-     "unavail_since": 1797692116
+     "last_restock_alert": 1798066814
     },
     "mtg-marvel-super-heroes-commander-deck-bundle-pre-order": {
      "title": "MTG - Marvel Super Heroes Commander Deck Bundle",
@@ -26360,7 +26359,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33837,8 +33836,9 @@
     "starter-deck-38-baroque-works": {
      "title": "Starter Deck 38: Baroque Works",
      "game": "One Piece",
-     "available": true,
-     "price": 23.99
+     "available": false,
+     "price": 23.99,
+     "unavail_since": 1798066817
     },
     "pokemon-vivid-voltage-elite-trainer-box": {
      "title": "Vivid Voltage Elite Trainer Box",
