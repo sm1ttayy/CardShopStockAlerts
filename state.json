@@ -18309,9 +18309,9 @@
     "pokemon-trading-card-game-30th-celebration-ultra-premium-collection-day-me-30th-celebration-30c": {
      "title": "Pok\u00e9mon TCG 30th Celebration Ultra-Premium Collection [Day]",
      "game": "Pokemon",
-     "available": false,
-     "price": 349.99,
-     "unavail_since": 1794431112
+     "available": true,
+     "price": 299.99,
+     "last_restock_alert": 1798056009
     },
     "warhammer-fyreslayers-auric-runefather-on-magmadroth": {
      "title": "Warhammer: Fyreslayers - Auric Runefather on Magmadroth",
@@ -26331,7 +26331,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 15,
    "error_streak": 0,
    "last_error": ""
   },
