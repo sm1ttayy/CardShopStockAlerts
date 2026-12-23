@@ -21032,9 +21032,10 @@
     "one-piece-card-game-starter-deck-st25": {
      "title": "One Piece Card Game - Starter Deck - ST25 Blue Buggy",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 44.95,
-     "last_restock_alert": 1797546004
+     "last_restock_alert": 1797546004,
+     "unavail_since": 1797998408
     },
     "one-piece-card-game-premium-card-collection-set-25th-edition": {
      "title": "One Piece Card Game - Premium Card Collection Set 25th Edition",
@@ -26253,7 +26254,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
