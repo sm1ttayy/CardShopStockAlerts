@@ -1987,7 +1987,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Guild AZ: product 'one-piece-hachinosu-2-bandai-spirits-world-collectable-figure-10-helmeppo' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -3085,10 +3085,9 @@
     "modern-horizons-3-play-booster-box": {
      "title": "Modern Horizons 3 Play Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 335.0,
-     "last_restock_alert": 1797124712,
-     "unavail_since": 1797779941
+     "last_restock_alert": 1798044243
     },
     "modern-horizons-3-collector-booster-box": {
      "title": "Modern Horizons 3 Collector Booster Box",
@@ -5172,9 +5171,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 12,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Stomping Grounds TCG: product 'innistrad-midnight-hunt-draft-booster-box-display' failed: HTTP Error 429: Too Many Requests"
   },
   "https://skyboxct.com": {
    "products": {
@@ -7489,7 +7488,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10218,7 +10217,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12152,7 +12151,8 @@
      "game": "Pokemon",
      "available": false,
      "price": 6999.99,
-     "unavail_since": 1797958652
+     "unavail_since": 1797958652,
+     "delisted": true
     },
     "scarlet-violet-stellar-crown-pokemon-center-elite-trainer-box-exclusive": {
      "title": "Pokemon Scarlet & Violet - Stellar Crown Pokemon Center Elite Trainer Box (Exclusive)",
@@ -12177,7 +12177,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13635,7 +13635,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
   },
   "https://safari-zone.com": {
    "products": {
@@ -14542,13 +14542,14 @@
      "game": "Pokemon",
      "available": false,
      "price": 1300.0,
-     "unavail_since": 1797677847
+     "unavail_since": 1797677847,
+     "delisted": true
     }
    },
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ditto-collection-box-1' failed: HTTP Error 429: Too Many Requests"
   },
   "https://zulusgames.com": {
    "products": {
@@ -15775,7 +15776,7 @@
      "title": "Magic The Gathering: Foundations: Play Booster Display",
      "game": "MTG",
      "available": false,
-     "price": 159.99,
+     "price": 179.99,
      "unavail_since": 1795125908
     },
     "magic-the-gathering-tarkir-dragonstorm-play-booster-display": {
