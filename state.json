@@ -19151,8 +19151,9 @@
     "secrets-of-strixhaven-bundle-preorder": {
      "title": "Secrets of Strixhaven Bundle",
      "game": "MTG",
-     "available": true,
-     "price": 44.95
+     "available": false,
+     "price": 44.95,
+     "unavail_since": 1798053316
     },
     "avatar-the-last-airbender-bundle-preorder": {
      "title": "Avatar The Last Airbender Bundle",
@@ -26324,7 +26325,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 53,
    "error_streak": 0,
    "last_error": ""
   },
