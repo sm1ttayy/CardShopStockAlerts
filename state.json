@@ -26068,9 +26068,10 @@
     "pokemon-tcg-mega-set-6-delta-reign-booster-bundle-pre-order": {
      "title": "Pokemon TCG Mega Set 6 Delta Reign Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 42.95,
-     "last_restock_alert": 1798043408
+     "last_restock_alert": 1798043408,
+     "unavail_since": 1798067109
     },
     "pokemon-tcg-charizard-ex-special-collection": {
      "title": "Pokemon TCG: Charizard ex Special Collection",
@@ -26359,7 +26360,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 3,
    "error_streak": 0,
    "last_error": ""
   },
