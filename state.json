@@ -18328,7 +18328,7 @@
      "title": "Pok\u00e9mon TCG Delta Reign Booster Box (ME06)",
      "game": "Pokemon",
      "available": true,
-     "price": 189.99
+     "price": 174.99
     },
     "pokemon-trading-card-game-30th-celebration-ultra-premium-collection-day-me-30th-celebration-30c": {
      "title": "Pok\u00e9mon TCG 30th Celebration Ultra-Premium Collection [Day]",
@@ -25597,9 +25597,10 @@
     "pokemon-tcg-mega-set-7-booster-bundle-pre-order-copy": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Booster Bundle (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 44.95,
-     "last_restock_alert": 1798058108
+     "last_restock_alert": 1798058108,
+     "unavail_since": 1798059609
     },
     "riftbound-league-of-legends-radiance-vault-pre-order": {
      "title": "Riftbound: League of Legends - Radiance Vault",
@@ -26360,7 +26361,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
