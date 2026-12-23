@@ -22257,7 +22257,7 @@
      "title": "MTG - Foundations Commander Deck - Calling All Angels",
      "game": "MTG",
      "available": true,
-     "price": 44.95,
+     "price": 49.95,
      "last_restock_alert": 1791573924
     },
     "pokemon-30th-celebration-booster-bundle": {
@@ -22373,9 +22373,9 @@
     "mtg-foundations-commander-deck-reign-of-dragons": {
      "title": "MTG - Foundations Commander Deck - Reign of Dragons",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 47.95,
-     "unavail_since": 1794603617
+     "last_restock_alert": 1798050013
     },
     "mtg-streets-of-new-capenna-english-draft-booster-box": {
      "title": "MTG - Streets of New Capenna - English Draft Booster Box",
@@ -23028,6 +23028,12 @@
      "game": "MTG",
      "available": true,
      "price": 54.95
+    },
+    "mtg-foundations-commander-deck-wretched-ranks": {
+     "title": "MTG - Foundations Commander Deck - Wretched Ranks",
+     "game": "MTG",
+     "available": true,
+     "price": 39.95
     }
    },
    "baselined": true,
@@ -26318,7 +26324,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
