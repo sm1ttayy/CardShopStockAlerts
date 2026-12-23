@@ -26296,7 +26296,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 15,
    "error_streak": 0,
    "last_error": ""
   },
@@ -35539,9 +35539,10 @@
     "one-piece-tcg-title-tba-booster-op-17-24ct-op-17-bb": {
      "title": "One Piece TCG The World\u2019S Strongest Warriors Booster Display (OP-17) (24CT) OP-17-BB",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 189.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1798045825
     },
     "megahouse-one-piece-portrait-of-pirates-osoba-mask-statue-utcmh71626": {
      "title": "Megahouse One Piece Portrait of Pirates OSoba Mask Statue UTCMH71626",
