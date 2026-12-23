@@ -22932,9 +22932,9 @@
     "pokemon-mega-evolution-phantasmal-flames-elite-trainer-box": {
      "title": "Pokemon - Mega Evolution - Phantasmal Flames - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 219.95,
-     "unavail_since": 1797875707
+     "available": true,
+     "price": 229.95,
+     "last_restock_alert": 1798058765
     },
     "one-piece-card-game-illustration-box-vol-11": {
      "title": "One Piece Card Game - Illustration Box Vol.11 (Pre-Order)",
@@ -26360,7 +26360,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 48,
+   "check_cursor": 32,
    "error_streak": 0,
    "last_error": ""
   },
