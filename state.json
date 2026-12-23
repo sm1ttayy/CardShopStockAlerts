@@ -17393,9 +17393,9 @@
     "one-piece-tcg-starter-deck-st-37-st-38": {
      "title": "One Piece TCG: Starter Deck (ST-37 / ST-38)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 20.99,
-     "unavail_since": 1798044604
+     "last_restock_alert": 1798061105
     },
     "1v1-battle-370-happy-30th-30th-celebration-classic-collection-prize": {
      "title": "1v1 Battle #370 \u2014 Happy 30th: 30th Celebration Classic Collection Prize",
@@ -26361,7 +26361,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31719,7 +31719,7 @@
      "title": "Perfect Order Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 38.49
+     "price": 35.75
     },
     "adventures-in-the-forgotten-realms-bundle-gift-edition": {
      "title": "Adventures in the Forgotten Realms - Bundle Gift Edition",
@@ -31858,7 +31858,7 @@
      "title": "Stellar Crown Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 169.25
+     "price": 162.49
     },
     "dominaria-united-draft-booster-box": {
      "title": "Dominaria United - Draft Booster Box",
@@ -33175,7 +33175,7 @@
      "title": "30th Celebration - Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 279.99,
+     "price": 297.75,
      "last_restock_alert": 1796424626
     },
     "30th-celebration-tech-sticker-collection-lucario": {
