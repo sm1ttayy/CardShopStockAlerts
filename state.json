@@ -23704,9 +23704,9 @@
     "pokemon-tcg-mega-greninja-ex-premium-collection-pre-order": {
      "title": "Pokemon TCG - Mega Greninja ex Premium Collection",
      "game": "Pokemon",
-     "available": false,
-     "price": 59.95,
-     "unavail_since": 1796851814
+     "available": true,
+     "price": 64.95,
+     "last_restock_alert": 1797998219
     },
     "pokemon-mega-zygarde-ex-premium-collection-pre-order": {
      "title": "Pokemon Mega Zygarde ex Premium Collection",
@@ -26253,7 +26253,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 18,
+   "check_cursor": 58,
    "error_streak": 0,
    "last_error": ""
   },
