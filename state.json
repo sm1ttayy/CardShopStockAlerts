@@ -1073,10 +1073,11 @@
     "one-piece-tcg-ib-09-illustration-box-vol-9-english": {
      "title": "One Piece TCG: [IB-09] Illustration Box Vol. 9 [English]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 35.06,
      "note": "Illustration Box Vol. 9 @ $22.99",
-     "last_restock_alert": 1797460819
+     "last_restock_alert": 1797460819,
+     "unavail_since": 1798080171
     },
     "one-piece-tcg-illustration-box-vol-3": {
      "title": "One Piece TCG: [IB-03] Illustration Box Vol. 3 [English]",
@@ -1937,10 +1938,9 @@
     "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
      "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 96.11,
-     "last_restock_alert": 1797500154,
-     "unavail_since": 1797695273
+     "last_restock_alert": 1798080174
     },
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display-box": {
      "title": "Magic: The Gathering | Nauctis: The Sunken Realm - Booster Display Box (Pre-Order)",
@@ -2059,9 +2059,10 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 155.0,
-     "last_restock_alert": 1797692608
+     "last_restock_alert": 1797692608,
+     "unavail_since": 1798080174
     },
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
@@ -5318,7 +5319,7 @@
      "title": "Pokemon: Scarlet and Violet - Prismatic Evolutions Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 120.0,
+     "price": 135.0,
      "last_restock_alert": 1789450032
     },
     "pokemon-scarlet-amp-violet-151-elite-trainer-box-pre-order": {
@@ -7491,6 +7492,12 @@
      "game": "One Piece",
      "available": true,
      "price": 26.0
+    },
+    "pokemon-scarlet-and-violet-prismatic-evolutions-super-premium-collection-box-pre-order": {
+     "title": "Pokemon: Scarlet and Violet - Prismatic Evolutions Super Premium Collection Box (SALE)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 250.0
     }
    },
    "baselined": true,
@@ -15065,10 +15072,9 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 359.99,
-     "last_restock_alert": 1797677848,
-     "unavail_since": 1797936722
+     "last_restock_alert": 1798080172
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -15473,9 +15479,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 224.99,
-     "last_restock_alert": 1797995670
+     "last_restock_alert": 1797995670,
+     "unavail_since": 1798080169
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -16025,10 +16032,9 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 159.99,
-     "last_restock_alert": 1797729697,
-     "unavail_since": 1797749975
+     "last_restock_alert": 1798080172
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
@@ -16704,6 +16710,19 @@
      "available": false,
      "price": 164.7,
      "unavail_since": 1797958652
+    },
+    "pokemon-tcg-30th-celebration-mini-tin": {
+     "title": "Pok\u00e9mon TCG: 30th Celebration: Mini Tin",
+     "game": "Pokemon",
+     "available": true,
+     "price": 22.99
+    },
+    "riftbound-tcg-legacy-booster-display": {
+     "title": "Riftbound TCG: Legacy: Booster Display",
+     "game": "Riftbound",
+     "available": false,
+     "price": 120.0,
+     "unavail_since": 1798080175
     }
    },
    "baselined": true,
