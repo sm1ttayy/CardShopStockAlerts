@@ -20329,7 +20329,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26509,7 +26509,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 34,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32835,9 +32835,10 @@
     "30th-celebration-tech-sticker-collection-alolan-exeggutor": {
      "title": "30th Celebration Tech Sticker Collection [Alolan Exeggutor]",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 27.75,
-     "last_restock_alert": 1791590123
+     "last_restock_alert": 1791590123,
+     "unavail_since": 1798134620
     },
     "30th-celebration-tech-sticker-collection-wave-2": {
      "title": "30th Celebration Tech Sticker Collection [Alolan Exeggutor] Wave 2",
