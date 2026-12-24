@@ -26361,7 +26361,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31441,8 +31441,9 @@
     "final-fantasy-counter-blitz-commander-deck": {
      "title": "Final Fantasy Counter Blitz Commander Deck",
      "game": "MTG",
-     "available": true,
-     "price": 46.75
+     "available": false,
+     "price": 46.75,
+     "unavail_since": 1798077360
     },
     "draconic-rage-commander-deck": {
      "title": "Draconic Rage Commander Deck",
