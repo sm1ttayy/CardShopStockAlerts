@@ -22862,8 +22862,9 @@
     "pokemon-aura-seeker-japanese-booster-box": {
      "title": "Pokemon - Aura Seeker  - Japanese Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 94.95
+     "available": false,
+     "price": 94.95,
+     "unavail_since": 1798079709
     },
     "mtg-starter-commander-deck-grave-danger": {
      "title": "MTG - Starter Commander Deck - Grave Danger",
@@ -26361,7 +26362,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 17,
+   "check_cursor": 57,
    "error_streak": 0,
    "last_error": ""
   },
