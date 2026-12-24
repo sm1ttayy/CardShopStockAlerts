@@ -5175,7 +5175,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7287,7 +7287,7 @@
      "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 65.0
+     "price": 60.0
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection-box-sale": {
      "title": "Pokemon TCG: 30th Celebration Ditto Premium Collection Box (SALE)",
@@ -9207,13 +9207,13 @@
      "title": "Pokemon Mega Evolution: Pitch Black 6-Pack Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 39.75
+     "price": 44.75
     },
     "pokemon-mega-evolution-pitch-black-booster-bundle-25-box-case": {
      "title": "Pokemon Mega Evolution Pitch Black Booster Bundle 25-Box Case",
      "game": "Pokemon",
      "available": true,
-     "price": 999.75
+     "price": 1199.75
     },
     "pokemon-mega-evolution-pitch-black-3-pack-blister-pack": {
      "title": "Pokemon Mega Evolution Pitch Black 3-Pack Blister Pack",
@@ -15131,9 +15131,10 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 359.99,
-     "last_restock_alert": 1798080172
+     "last_restock_alert": 1798080172,
+     "unavail_since": 1798148392
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
