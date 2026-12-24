@@ -19127,9 +19127,10 @@
     "prismatic-evolutions-super-premium-collection": {
      "title": "Prismatic Evolutions Super Premium Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 244.95,
-     "last_restock_alert": 1793045728
+     "last_restock_alert": 1793045728,
+     "unavail_since": 1798130709
     },
     "first-partner-illustration-collection-series-2": {
      "title": "First Partner Illustration Collection (Series 2)",
@@ -26454,7 +26455,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 34,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
