@@ -20349,7 +20349,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 29,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26529,7 +26529,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 24,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31701,8 +31701,9 @@
     "final-fantasy-scions-spellcraft-commander-deck": {
      "title": "Final Fantasy Scions & Spellcraft Commander Deck",
      "game": "MTG",
-     "available": true,
-     "price": 57.75
+     "available": false,
+     "price": 57.75,
+     "unavail_since": 1798151422
     },
     "trick-or-trade-booster-bundle-40-ct": {
      "title": "Trick or Trade BOOster Bundle (40 ct)",
