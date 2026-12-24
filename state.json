@@ -19402,8 +19402,9 @@
     "ascended-heroes-premium-poster-collection-mega-lucario": {
      "title": "Ascended Heroes Premium Poster Collection - Mega Lucario",
      "game": "Pokemon",
-     "available": true,
-     "price": 164.95
+     "available": false,
+     "price": 164.95,
+     "unavail_since": 1798130448
     },
     "mega-moonlit-tin-case": {
      "title": "Mega Moonlit Tin Case",
@@ -20160,8 +20161,9 @@
     "one-piece-illustration-box-vol-1": {
      "title": "One Piece Illustration Box Vol. 1",
      "game": "One Piece",
-     "available": true,
-     "price": 169.95
+     "available": false,
+     "price": 169.95,
+     "unavail_since": 1798130444
     },
     "one-piece-illustration-box-vol-8": {
      "title": "One Piece Illustration Box Vol. 8",
@@ -20227,6 +20229,48 @@
      "available": false,
      "price": 18.99,
      "unavail_since": 1798130129
+    },
+    "evolving-skies-elite-trainer-box-flareon-jolteon-umbreon-leafeon": {
+     "title": "Evolving Skies Elite Trainer Box - Flareon/Jolteon/Umbreon/Leafeon",
+     "game": "Pokemon",
+     "available": false,
+     "price": 389.99,
+     "unavail_since": 1798130447
+    },
+    "mega-charizard-x-tin": {
+     "title": "Mega Charizard (X) Tin",
+     "game": "Pokemon",
+     "available": false,
+     "price": 44.95,
+     "unavail_since": 1798130447
+    },
+    "scarlet-violet-build-battle-stadium": {
+     "title": "Scarlet & Violet Build & Battle Stadium",
+     "game": "Pokemon",
+     "available": false,
+     "price": 84.95,
+     "unavail_since": 1798130447
+    },
+    "paradox-destinies-tin-gouging-fire-ex": {
+     "title": "Paradox Destinies Tin [Gouging Fire ex]",
+     "game": "Pokemon",
+     "available": false,
+     "price": 32.99,
+     "unavail_since": 1798130448
+    },
+    "mega-moonlit-tin-mega-clefable-ex": {
+     "title": "Mega Moonlit Tin - Mega Clefable ex",
+     "game": "Pokemon",
+     "available": false,
+     "price": 27.99,
+     "unavail_since": 1798130448
+    },
+    "pokemon-151-mini-tin-display": {
+     "title": "Pokemon 151 Mini Tin Display",
+     "game": "Pokemon",
+     "available": false,
+     "price": 419.99,
+     "unavail_since": 1798130448
     }
    },
    "baselined": true,
@@ -26410,7 +26454,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 52,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33163,7 +33207,7 @@
      "title": "Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 58.75
+     "price": 49.75
     },
     "30th-celebration-booster-bundle-wave-2": {
      "title": "30th Celebration Booster Bundle - Wave 2",
