@@ -1953,7 +1953,7 @@
      "title": "Pokemon TCG: SV08 - Surging Sparks - Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 128.5,
+     "price": 137.54,
      "unavail_since": 1797695271
     },
     "pokemon-tcg-journey-together-checklane-booster-bundle-standard": {
@@ -1988,7 +1988,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'one-piece-hachinosu-2-bandai-spirits-world-collectable-figure-10-helmeppo' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -5175,9 +5175,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 47,
+   "check_cursor": 1,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'time-spiral-remastered-draft-booster-box-display' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -7504,7 +7504,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -9445,7 +9445,7 @@
      "title": "Pokemon Mega Evolution Chaos Rising Build and Battle Box",
      "game": "Pokemon",
      "available": true,
-     "price": 44.75
+     "price": 34.75
     },
     "one-piece-op-18-booster-box": {
      "title": "One Piece The Dominance of God (OP-18) Booster Box",
@@ -9542,8 +9542,9 @@
     "pokemon-30th-celebration-booster-bundle-25-box-case": {
      "title": "Pokemon 30th Celebration Booster Bundle 25-Box Case",
      "game": "Pokemon",
-     "available": true,
-     "price": 1749.75
+     "available": false,
+     "price": 1749.75,
+     "unavail_since": 1798130807
     },
     "pokemon-30th-celebration-knock-out-collection-box": {
      "title": "Pokemon 30th Celebration Knock Out Collection Box",
@@ -9604,8 +9605,9 @@
     "pokemon-30th-celebration-greninja-ex-box": {
      "title": "Pokemon 30th Celebration Sylveon Greninja ex Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 64.75
+     "available": false,
+     "price": 64.75,
+     "unavail_since": 1798130807
     },
     "pokemon-30th-celebration-poster-collection-box": {
      "title": "Pokemon 30th Celebration Poster Collection Box",
@@ -9693,8 +9695,9 @@
     "pokemon-30th-celebration-mini-tin": {
      "title": "Pokemon 30th Celebration Mini Tin",
      "game": "Pokemon",
-     "available": true,
-     "price": 24.75
+     "available": false,
+     "price": 24.75,
+     "unavail_since": 1798130807
     },
     "pokemon-30th-celebration-mini-tin-10-tin-box": {
      "title": "Pokemon 30th Celebration Mini Tin 10-Tin Box",
@@ -9782,8 +9785,9 @@
     "pokemon-30th-celebration-ditto-premium-collection-box": {
      "title": "Pokemon 30th Celebration Ditto Premium Collection Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 79.75
+     "available": false,
+     "price": 79.75,
+     "unavail_since": 1798130807
     },
     "pokemon-30th-celebration-ultra-premium-collection-4-box-case": {
      "title": "Pokemon 30th Celebration Ultra Premium Collection 4-Box Case",
@@ -10234,12 +10238,60 @@
      "game": "Pokemon",
      "available": true,
      "price": 74.75
+    },
+    "one-piece-card-game-devil-fruits-collection-vol-1-df-01-english": {
+     "title": "One Piece Card Game Devil Fruits Collection Vol. 1 [DF-01] (English)",
+     "game": "One Piece",
+     "available": true,
+     "price": 124.75
+    },
+    "one-piece-tcg-starter-deck-21-ex-gear-5-st-21": {
+     "title": "One Piece TCG Starter Deck 21 EX Gear 5 (ST-21)",
+     "game": "One Piece",
+     "available": true,
+     "price": 69.75
+    },
+    "one-piece-starter-deck-4-animal-kingdom-pirates-st-04": {
+     "title": "One Piece Starter Deck 4: Animal Kingdom Pirates - ST-04",
+     "game": "One Piece",
+     "available": true,
+     "price": 29.75
+    },
+    "one-piece-film-edition-starter-deck-05": {
+     "title": "One Piece Film Edition Starter Deck 05",
+     "game": "One Piece",
+     "available": true,
+     "price": 29.75
+    },
+    "pokemon-sword-shield-chilling-reign-booster-6-box-case": {
+     "title": "Pokemon Sword & Shield: Chilling Reign Booster 6-Box Case",
+     "game": "Pokemon",
+     "available": true,
+     "price": 2999.75
+    },
+    "pokemon-sword-shield-lost-origin-booster-6-box-case": {
+     "title": "Pokemon Sword & Shield: Lost Origin Booster 6-Box Case",
+     "game": "Pokemon",
+     "available": true,
+     "price": 5149.75
+    },
+    "pokemon-mega-evolution-ascended-heroes-tin": {
+     "title": "Pokemon Mega Evolution Ascended Heroes Tin",
+     "game": "Pokemon",
+     "available": true,
+     "price": 49.75
+    },
+    "pokemon-brilliant-stars-blister-pack": {
+     "title": "Pokemon Brilliant Stars Blister Pack",
+     "game": "Pokemon",
+     "available": true,
+     "price": 29.75
     }
    },
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12200,7 +12252,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13657,7 +13709,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -14571,7 +14623,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ditto-collection-box-1' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -16708,9 +16760,10 @@
     "pokemon-tcg-30th-celebration-mini-tin-display-of-10": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Mini Tin (Display of 10)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 174.99,
-     "last_restock_alert": 1797911278
+     "last_restock_alert": 1797911278,
+     "unavail_since": 1798130808
     },
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display": {
      "title": "Magic the Gathering: Nauctis: The Sunken Realm: Booster Display",
@@ -16734,9 +16787,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 9,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'riftbound-tcg-legacy-booster-display' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
