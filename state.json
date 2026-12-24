@@ -18563,6 +18563,12 @@
      "game": "One Piece",
      "available": true,
      "price": 34.99
+    },
+    "figure-nico-robin-elbaph-style-one-piece-glitter-glamours": {
+     "title": "Figure Nico Robin Elbaph Style One Piece GLITTER & GLAMOURS",
+     "game": "One Piece",
+     "available": true,
+     "price": 39.99
     }
    },
    "baselined": true,
@@ -20281,8 +20287,9 @@
     "one-piece-the-worlds-strongest-warriors-booster-box": {
      "title": "One Piece The World's Strongest Warriors Booster Box",
      "game": "One Piece",
-     "available": true,
-     "price": 209.95
+     "available": false,
+     "price": 209.95,
+     "unavail_since": 1798144210
     },
     "star-trek-draft-night-box-preorder": {
      "title": "Star Trek Draft Night Box",
@@ -20341,7 +20348,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26521,7 +26528,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 50,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32957,7 +32964,7 @@
      "title": "30th Celebration Greninja ex Box",
      "game": "Pokemon",
      "available": true,
-     "price": 59.25
+     "price": 44.75
     },
     "30th-celebration-ditto-premium-collection": {
      "title": "30th Celebration Ditto Premium Collection",
