@@ -19333,9 +19333,10 @@
     "prismatic-evolutions-elite-trainer-box": {
      "title": "Prismatic Evolutions Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 124.95,
-     "last_restock_alert": 1791847819
+     "last_restock_alert": 1791847819,
+     "unavail_since": 1798131190
     },
     "avatar-the-last-airbender-bundle-case-6-boxes": {
      "title": "Avatar The Last Airbender Bundle Case (6 Boxes)",
@@ -20328,7 +20329,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 1,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26508,7 +26509,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 17,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31414,13 +31415,13 @@
      "title": "Pitch Black Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 72.75
+     "price": 71.75
     },
     "chaos-rising-elite-trainer-box": {
      "title": "Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 68.75
+     "price": 66.75
     },
     "pokemon-go-elite-trainer-box": {
      "title": "Pokemon GO Elite Trainer Box",
@@ -31563,14 +31564,14 @@
      "title": "Pitch Black Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 40.99,
+     "price": 39.75,
      "last_restock_alert": 1789084248
     },
     "riftbound-worlds-bundle-2025": {
      "title": "Riftbound Worlds Bundle 2025",
      "game": "Riftbound",
      "available": true,
-     "price": 617.75
+     "price": 606.75
     },
     "origins-proving-grounds-box-set": {
      "title": "Origins - Proving Grounds Box Set",
@@ -31847,7 +31848,7 @@
      "title": "One Piece: Illustration Box Vol. 2",
      "game": "One Piece",
      "available": true,
-     "price": 126.75,
+     "price": 124.75,
      "last_restock_alert": 1796764221
     },
     "pokemon-sword-shield-ultra-premium-collection-charizard": {
@@ -32162,7 +32163,7 @@
      "title": "Pitch Black Build & Battle Box",
      "game": "Pokemon",
      "available": true,
-     "price": 35.49
+     "price": 34.75
     },
     "streets-of-new-capenna-draft-booster-box": {
      "title": "Streets of New Capenna - Draft Booster Box",
@@ -32857,7 +32858,7 @@
      "title": "30th Celebration Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 121.75,
+     "price": 119.99,
      "last_restock_alert": 1796781333
     },
     "30th-celebration-poster-collection-wave-2": {
@@ -33028,7 +33029,7 @@
      "title": "The World's Strongest Warriors Double Pack Set Vol.12",
      "game": "One Piece",
      "available": true,
-     "price": 40.75,
+     "price": 38.99,
      "last_restock_alert": 1796764222
     },
     "illustration-box-vol-6": {
@@ -33417,7 +33418,7 @@
      "title": "Foundations Commander Deck - Reign of Dragons",
      "game": "MTG",
      "available": true,
-     "price": 39.75
+     "price": 37.75
     },
     "pokemon-celebrations-collector-chest": {
      "title": "Celebrations Collector Chest",
@@ -33741,7 +33742,7 @@
      "title": "Star Trek Commander Deck - Federation Fleet",
      "game": "MTG",
      "available": true,
-     "price": 46.25
+     "price": 44.75
     },
     "star-trek-commander-deck-klingon-fury": {
      "title": "Star Trek Commander Deck - Klingon Fury",
@@ -33772,7 +33773,7 @@
      "title": "MEGA Expansion 30th Celebration Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 151.75
+     "price": 148.99
     },
     "pokemon-mythical-squishy-premium-collection": {
      "title": "Mythical Squishy Premium Collection",
