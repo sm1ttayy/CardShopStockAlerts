@@ -20138,8 +20138,9 @@
     "one-piece-the-worlds-strongest-warriors-double-pack-set-vol-12": {
      "title": "One Piece The World's Strongest Warriors Double Pack Set Vol. 12",
      "game": "One Piece",
-     "available": true,
-     "price": 37.95
+     "available": false,
+     "price": 37.95,
+     "unavail_since": 1798126514
     },
     "one-piece-sound-loader-ace-and-sabo-edition-2026": {
      "title": "One Piece Sound Loader - Ace and Sabo Edition 2026",
@@ -26389,7 +26390,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 35,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32942,7 +32943,7 @@
      "title": "30th Celebration Booster Bundle",
      "game": "Pokemon",
      "available": false,
-     "price": 60.75,
+     "price": 56.75,
      "last_restock_alert": 1796500901,
      "unavail_since": 1798079419
     },
@@ -33497,7 +33498,7 @@
      "title": "Starter Deck 36: YELLOW Eustass\u201dCaptain\u201dKid",
      "game": "One Piece",
      "available": false,
-     "price": 10.75,
+     "price": 14.49,
      "unavail_since": 1793569822
     },
     "starter-deck-35-red-black-sabo": {
