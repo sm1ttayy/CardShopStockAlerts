@@ -18660,9 +18660,10 @@
     "riftbound-unleashed-booster-box-preorder": {
      "title": "Riftbound Unleashed Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 159.95,
-     "last_restock_alert": 1796852422
+     "last_restock_alert": 1796852422,
+     "unavail_since": 1798128044
     },
     "riftbound-spiritforged-booster-box": {
      "title": "Riftbound Spiritforged Booster Box",
@@ -26396,7 +26397,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 17,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
