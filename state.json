@@ -439,7 +439,7 @@
      "title": "Magic: The Gathering - Teenage Mutant Ninja Turtles - Booster Display Box",
      "game": "MTG",
      "available": true,
-     "price": 139.99
+     "price": 106.99
     },
     "commander-legends-battle-for-baldurs-gate-set-booster-box": {
      "title": "Magic: the Gathering: Commander Legends: Battle for Baldur's Gate - Set Booster Box",
@@ -5192,10 +5192,16 @@
      "available": false,
      "price": 340.0,
      "unavail_since": 1798163688
+    },
+    "magic-the-gathering-reality-fracture-booster-box": {
+     "title": "Magic: The Gathering - Reality Fracture Play Booster Box",
+     "game": "MTG",
+     "available": true,
+     "price": 115.0
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7238,10 +7244,11 @@
      "price": 20.0
     },
     "riftbound-league-of-legends-tcg-radiance-showdown-decks-evelynn-vs-seraphine-pre-order": {
-     "title": "Riftbound League of Legends TCG: Radiance Showdown Decks - Evelynn vs Seraphine (SALE)",
+     "title": "Riftbound League of Legends TCG: Radiance Showdown Decks - Evelynn vs Seraphine",
      "game": "Riftbound",
-     "available": true,
-     "price": 25.0
+     "available": false,
+     "price": 21.0,
+     "unavail_since": 1798188749
     },
     "one-piece-tcg-mini-case-volume-3-shanks-lime": {
      "title": "One Piece TCG: Mini Case Volume 3 (Shanks) (Lime)",
@@ -13737,6 +13744,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 150.0
+    },
+    "spider-man-play-booster-box-universes-beyond-mtg": {
+     "title": "Spider-Man Play Booster Box (Universes Beyond) [MTG]",
+     "game": "MTG",
+     "available": true,
+     "price": 145.0
     }
    },
    "baselined": true,
@@ -15500,7 +15513,7 @@
      "title": "Magic the Gathering: Star Trek: Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 139.99,
+     "price": 104.99,
      "last_restock_alert": 1795125908
     },
     "riftbound-tcg-vendetta-showdown-decks-zed-versus-shen": {
@@ -15877,7 +15890,7 @@
      "title": "Magic the Gathering: The Hobbit: Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 209.7
+     "price": 134.99
     },
     "magic-the-gathering-foundations-play-booster-display": {
      "title": "Magic The Gathering: Foundations: Play Booster Display",
@@ -15896,8 +15909,9 @@
     "magic-the-gathering-universes-beyond-marvels-spider-man-play-booster-display": {
      "title": "Magic The Gathering: Universes Beyond: Marvel's Spider-Man: Play Booster Display",
      "game": "MTG",
-     "available": true,
-     "price": 119.99
+     "available": false,
+     "price": 109.99,
+     "unavail_since": 1798188749
     },
     "magic-the-gathering-marvel-super-heroes-play-booster-display": {
      "title": "Magic the Gathering: Marvel Super Heroes: Play Booster Display",
@@ -15917,14 +15931,14 @@
      "title": "Magic The Gathering: Murders at Karlov Manor: Play Booster Display",
      "game": "MTG",
      "available": false,
-     "price": 129.99,
+     "price": 139.99,
      "unavail_since": 1791440064
     },
     "magic-the-gathering-lorwyn-eclipse-play-booster-display": {
      "title": "Magic the Gathering: Lorwyn Eclipsed: Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 114.99
+     "price": 104.99
     },
     "magic-the-gathering-commander-deck-vampiric-bloodlust": {
      "title": "Magic the Gathering: Commander Deck: Vampiric Bloodlust",
@@ -16124,9 +16138,10 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 159.99,
-     "last_restock_alert": 1798163687
+     "last_restock_alert": 1798163687,
+     "unavail_since": 1798188745
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
@@ -16370,9 +16385,10 @@
     "riftbound-league-of-legends-tcg-origins-booster-box": {
      "title": "Riftbound TCG: Origins: Booster Display",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 124.99,
-     "last_restock_alert": 1798163690
+     "last_restock_alert": 1798163690,
+     "unavail_since": 1798188748
     },
     "riftbound-tcg-worlds-2025-bundle": {
      "title": "Riftbound TCG: Worlds 2025 Bundle",
@@ -16710,7 +16726,7 @@
      "title": "Magic the Gathering: Teenage Mutant Ninja Turtles: Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 114.99
+     "price": 104.99
     },
     "magic-the-gathering-reality-fracture-commander-deck": {
      "title": "Magic the Gathering: Reality Fracture: Commander Deck",
@@ -16814,6 +16830,20 @@
      "available": false,
      "price": 120.0,
      "unavail_since": 1798080175
+    },
+    "riftbound-tcg-legacy-vault-bundle": {
+     "title": "Riftbound TCG: Legacy: Vault Bundle",
+     "game": "Riftbound",
+     "available": false,
+     "price": 34.99,
+     "unavail_since": 1798188749
+    },
+    "magic-the-gathering-avatar-the-last-airbender-play-booster-display": {
+     "title": "Magic the Gathering: Avatar: The Last Airbender: Play Booster Display",
+     "game": "MTG",
+     "available": false,
+     "price": 139.99,
+     "unavail_since": 1798188749
     }
    },
    "baselined": true,
