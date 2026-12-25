@@ -20423,7 +20423,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -24082,9 +24082,10 @@
     "magic-the-gathering-kamigawa-neon-dynasty-bundle": {
      "title": "Magic The Gathering Kamigawa Neon Dynasty Bundle",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 215.96,
-     "last_restock_alert": 1789514751
+     "last_restock_alert": 1789514751,
+     "unavail_since": 1798235715
     },
     "magic-the-gathering-lorwyn-eclipsed-bundle-pre-order-copy": {
      "title": "Magic The Gathering - Lorwyn Eclipsed - Bundle",
@@ -24175,7 +24176,7 @@
      "title": "One Piece Card Game - Double Pack Vol.5",
      "game": "One Piece",
      "available": true,
-     "price": 59.95,
+     "price": 55.75,
      "last_restock_alert": 1786659906
     },
     "one-piece-tcg-double-pack-set-volume-12-pre-order": {
@@ -26618,7 +26619,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 5,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33338,7 +33339,7 @@
      "title": "Reality Fracture Secret Lair Bundle",
      "game": "MTG",
      "available": false,
-     "price": 121.75,
+     "price": 119.75,
      "unavail_since": 1795801536
     },
     "celebrations-mini-tin-1x-assorted-art": {
