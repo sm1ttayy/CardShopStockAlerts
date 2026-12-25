@@ -20349,7 +20349,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 21,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26529,7 +26529,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 12,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32943,17 +32943,16 @@
     "30th-celebration-tin-sylveon-ex": {
      "title": "30th Celebration Tin [Sylveon ex]",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 36.75,
-     "last_restock_alert": 1794063357,
-     "unavail_since": 1797119422
+     "last_restock_alert": 1798158619
     },
     "30th-celebration-sylveon-ex-box": {
      "title": "30th Celebration Sylveon ex Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 46.75,
-     "unavail_since": 1796502033
+     "last_restock_alert": 1798158619
     },
     "30th-celebration-ultra-premium-collection-night": {
      "title": "30th Celebration Ultra-Premium Collection [Night]",
@@ -33210,10 +33209,9 @@
     "30th-celebration-knock-out-collection": {
      "title": "30th Celebration Knock Out Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 21.49,
-     "last_restock_alert": 1793150439,
-     "unavail_since": 1796679340
+     "last_restock_alert": 1798158619
     },
     "30th-celebration-pack": {
      "title": "30th Celebration Pack",
