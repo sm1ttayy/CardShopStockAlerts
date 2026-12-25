@@ -1988,7 +1988,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Guild AZ: product 'one-piece-hachinosu-2-bandai-spirits-world-collectable-figure-10-helmeppo' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -4834,9 +4834,9 @@
     "magic-the-gathering-reality-fracture-secret-lair-bundle": {
      "title": "Magic: The Gathering - Reality Fracture Secret Lair Bundle",
      "game": "MTG",
-     "available": false,
-     "price": 95.0,
-     "unavail_since": 1795313022
+     "available": true,
+     "price": 130.0,
+     "last_restock_alert": 1798216975
     },
     "magic-the-gathering-reality-fracture-bundle": {
      "title": "Magic: The Gathering - Reality Fracture Bundle",
@@ -5198,10 +5198,17 @@
      "game": "MTG",
      "available": true,
      "price": 115.0
+    },
+    "magic-the-gathering-nauctis-the-sunken-realm-booster-display": {
+     "title": "[PREORDER] Magic: The Gathering - Nauctis: The Sunken Realm Booster Display",
+     "game": "MTG",
+     "available": false,
+     "price": 110.0,
+     "unavail_since": 1798216894
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 22,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7537,7 +7544,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10330,7 +10337,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-10' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12298,7 +12305,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13761,7 +13768,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
   },
   "https://safari-zone.com": {
    "products": {
@@ -14675,7 +14682,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ditto-collection-box-1' failed: HTTP Error 429: Too Many Requests"
   },
   "https://zulusgames.com": {
    "products": {
@@ -16853,9 +16860,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 7,
+   "check_cursor": 2,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Zulu's Games: product 'magic-the-gathering-foundations-jumpstart-booster-display' failed: HTTP Error 429: Too Many Requests"
   },
   "https://moonshotgamestore.com": {
    "products": {
