@@ -4779,9 +4779,10 @@
     "30th-celebration-elite-trainer-box": {
      "title": "Pok\u00e9mon: 30th Celebration - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 120.0,
-     "last_restock_alert": 1796597861
+     "last_restock_alert": 1796597861,
+     "unavail_since": 1798163688
     },
     "30th-celebration-poster-collection": {
      "title": "Pok\u00e9mon: 30th Celebration Poster Collection",
@@ -5172,10 +5173,29 @@
      "available": true,
      "price": 99.0,
      "last_restock_alert": 1798021327
+    },
+    "mega-evolution-delta-reign-booster-bundle": {
+     "title": "Mega Evolution: Delta Reign - Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 36.0
+    },
+    "pokemon-30th-celebration-ditto-premium-collection": {
+     "title": "Pok\u00e9mon: 30th Celebration - Ditto Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 77.0
+    },
+    "pokemon-30th-celebration-ultra-premium-collection-night": {
+     "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Night]",
+     "game": "Pokemon",
+     "available": false,
+     "price": 340.0,
+     "unavail_since": 1798163688
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7449,7 +7469,7 @@
      "title": "Pokemon Scarlet and Violet: Unova Poster Collection Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 35.0
+     "price": 33.0
     },
     "pokemon-scarlet-and-violet-unova-heavy-hitters-premium-collection-box": {
      "title": "Pokemon Scarlet and Violet: Unova Heavy Hitters Premium Collection Box (SALE)",
@@ -10286,6 +10306,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 29.75
+    },
+    "pokemon-rapid-strike-urshifu-vmax-premium-collection": {
+     "title": "Pokemon Rapid Strike Urshifu VMAX Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 149.75
     }
    },
    "baselined": true,
@@ -11638,9 +11664,10 @@
     "mega-charizard-x-ex-ultra-premium-collection-2025-pokemon": {
      "title": "Pokemon Mega Charizard X ex Ultra Premium Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 229.99,
-     "last_restock_alert": 1797911278
+     "last_restock_alert": 1797911278,
+     "unavail_since": 1798163689
     },
     "pokemon-tcg-salamence-ex-reshiram-ex-premium-collection": {
      "title": "Pokemon TCG: Salamence ex / Reshiram ex Premium Collection",
@@ -12247,6 +12274,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 109.99
+    },
+    "tyranitar-ex-box-miscellaneous-cards-products-mcap": {
+     "title": "Pokemon Tyranitar Ex Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 94.99
     }
    },
    "baselined": true,
@@ -15131,10 +15164,9 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 359.99,
-     "last_restock_alert": 1798080172,
-     "unavail_since": 1798148392
+     "last_restock_alert": 1798163687
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -16092,10 +16124,9 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 159.99,
-     "last_restock_alert": 1798080172,
-     "unavail_since": 1798104527
+     "last_restock_alert": 1798163687
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
@@ -16339,10 +16370,9 @@
     "riftbound-league-of-legends-tcg-origins-booster-box": {
      "title": "Riftbound TCG: Origins: Booster Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 124.99,
-     "last_restock_alert": 1797729700,
-     "unavail_since": 1797772205
+     "last_restock_alert": 1798163690
     },
     "riftbound-tcg-worlds-2025-bundle": {
      "title": "Riftbound TCG: Worlds 2025 Bundle",
@@ -16761,10 +16791,9 @@
     "pokemon-tcg-30th-celebration-mini-tin-display-of-10": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: Mini Tin (Display of 10)",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 174.99,
-     "last_restock_alert": 1797911278,
-     "unavail_since": 1798130808
+     "last_restock_alert": 1798163689
     },
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display": {
      "title": "Magic the Gathering: Nauctis: The Sunken Realm: Booster Display",
