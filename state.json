@@ -20423,7 +20423,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 25,
+   "check_cursor": 22,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26349,7 +26349,7 @@
      "title": "Pokemon Battle Partners Japanese Booster Box",
      "game": "Pokemon",
      "available": false,
-     "price": 89.95,
+     "price": 85.45,
      "unavail_since": 1794974409
     },
     "mtg-star-trek-commander-deck-klingon-fury-pre-order": {
@@ -26618,7 +26618,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 11,
    "error_streak": 0,
    "last_error": ""
   },
@@ -35419,8 +35419,9 @@
     "pokemon-tcg-mega-evolutions-delta-reign-me06-booster-box-36-booster-packs-pre-order": {
      "title": "Pokemon TCG: Mega Evolutions Delta Reign (Me06) Booster Box (36 Booster Packs)",
      "game": "Pokemon",
-     "available": true,
-     "price": 164.95
+     "available": false,
+     "price": 164.95,
+     "unavail_since": 1798234524
     },
     "pokemon-tcg-mega-evolutions-delta-reign-elite-trainer-box-etb-pre-order": {
      "title": "Pokemon TCG: Mega Evolutions Delta Reign Elite Trainer Box ETB",
