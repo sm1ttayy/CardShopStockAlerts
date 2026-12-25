@@ -1988,7 +1988,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'one-piece-hachinosu-2-bandai-spirits-world-collectable-figure-10-helmeppo' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -4957,8 +4957,9 @@
     "mega-evolution-delta-reign-booster-box": {
      "title": "Mega Evolution: Delta Reign - Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 165.0
+     "available": false,
+     "price": 165.0,
+     "unavail_since": 1798234204
     },
     "magic-the-gathering-star-trek-play-booster-box": {
      "title": "Magic: The Gathering - Star Trek Play Booster Box",
@@ -7544,7 +7545,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10337,7 +10338,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-10' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12305,7 +12306,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13768,7 +13769,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -14682,7 +14683,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ditto-collection-box-1' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -15190,9 +15191,10 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 359.99,
-     "last_restock_alert": 1798163687
+     "last_restock_alert": 1798163687,
+     "unavail_since": 1798234204
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -16862,7 +16864,7 @@
    "baselined": true,
    "check_cursor": 2,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'magic-the-gathering-foundations-jumpstart-booster-display' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
