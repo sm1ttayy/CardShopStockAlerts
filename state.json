@@ -20421,7 +20421,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 3,
    "error_streak": 0,
    "last_error": ""
   },
@@ -25532,8 +25532,9 @@
     "mtg-commander-2019-deck-primal-genesis": {
      "title": "MTG - Commander 2019 Deck - Primal Genesis",
      "game": "MTG",
-     "available": true,
-     "price": 82.95
+     "available": false,
+     "price": 74.66,
+     "unavail_since": 1798232115
     },
     "mtg-the-lord-of-the-rings-tales-of-middle-earth-english-set-booster-box-restock-pre-order": {
      "title": "MTG - The Lord of the Rings: Tales of Middle-Earth - English Set Booster Box",
@@ -25547,7 +25548,7 @@
      "title": "MTG - Aetherdrift - Commander Decks - Living Energy",
      "game": "MTG",
      "available": true,
-     "price": 49.95
+     "price": 44.96
     },
     "pre-order-pokemon-sword-and-shield-brilliant-stars-booster-box": {
      "title": "Pokemon Sword And Shield Brilliant Stars Booster Box",
@@ -26609,7 +26610,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 58,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
