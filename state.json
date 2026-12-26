@@ -18604,8 +18604,9 @@
     "figure-sanji-iii-one-piece-battle-record-collection": {
      "title": "Figure Sanji III One Piece BATTLE RECORD COLLECTION",
      "game": "One Piece",
-     "available": true,
-     "price": 38.99
+     "available": false,
+     "price": 38.99,
+     "unavail_since": 1798317306
     },
     "one-piece-cross-posing-monkey-d-luffy-figure": {
      "title": "One Piece Cross Posing Monkey D. Luffy Figure",
@@ -20428,7 +20429,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
@@ -21768,7 +21769,7 @@
      "title": "MTG - War of the Spark - English Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 269.95
+     "price": 289.95
     },
     "mtg-foundations-english-jumpstart-booster-box-pre-order": {
      "title": "MTG - Foundations - English Jumpstart Booster Box",
@@ -23094,7 +23095,7 @@
      "title": "MTG - Reality Fracture - Commander Deck - Multiverse Reforged",
      "game": "MTG",
      "available": true,
-     "price": 84.95,
+     "price": 89.95,
      "last_restock_alert": 1797970513
     },
     "mtg-universes-beyond-the-hobbit-scene-box-set-of-2": {
@@ -26628,7 +26629,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 29,
+   "check_cursor": 16,
    "error_streak": 0,
    "last_error": ""
   },
