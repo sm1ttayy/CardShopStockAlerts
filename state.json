@@ -20428,7 +20428,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
@@ -23037,8 +23037,9 @@
     "pokemon-30th-celebration-tin-sylveon-ex": {
      "title": "Pokemon - 30th Celebration - Tin - Sylveon ex",
      "game": "Pokemon",
-     "available": true,
-     "price": 54.95
+     "available": false,
+     "price": 54.95,
+     "unavail_since": 1798310711
     },
     "pokemon-mega-latias-ex-box": {
      "title": "Pokemon - Mega Latias ex Box",
@@ -26625,7 +26626,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 53,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
