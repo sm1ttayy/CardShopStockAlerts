@@ -20429,7 +20429,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26627,7 +26627,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 46,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31571,8 +31571,9 @@
     "destined-rivals-elite-trainer-box": {
      "title": "Destined Rivals Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 116.75
+     "available": false,
+     "price": 116.75,
+     "unavail_since": 1798320618
     },
     "pokemon-scarlet-violet-151-booster-bundle": {
      "title": "151 Booster Bundle",
