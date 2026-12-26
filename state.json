@@ -5209,7 +5209,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 18,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
@@ -15191,10 +15191,9 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 359.99,
-     "last_restock_alert": 1798163687,
-     "unavail_since": 1798234204
+     "last_restock_alert": 1798271417
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -16153,10 +16152,9 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 159.99,
-     "last_restock_alert": 1798163687,
-     "unavail_since": 1798188745
+     "last_restock_alert": 1798271417
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
