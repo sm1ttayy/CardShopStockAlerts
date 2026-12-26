@@ -2236,7 +2236,7 @@
      "title": "Pok\u00e9mon - Mega Greninja ex Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 47.0
+     "price": 45.0
     },
     "salamence-ex-reshiram-ex": {
      "title": "Pokemon - Salamence ex & Reshiram ex Premium Collection",
@@ -7484,7 +7484,7 @@
      "title": "Pokemon Scarlet and Violet: Unova Poster Collection Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 33.0
+     "price": 35.0
     },
     "pokemon-scarlet-and-violet-unova-heavy-hitters-premium-collection-box": {
      "title": "Pokemon Scarlet and Violet: Unova Heavy Hitters Premium Collection Box (SALE)",
@@ -7585,9 +7585,9 @@
     "one-piece-tcg-two-legends-booster-box": {
      "title": "One Piece Two Legends (OP-08) Booster Box",
      "game": "One Piece",
-     "available": false,
-     "price": 284.75,
-     "unavail_since": 1789307434
+     "available": true,
+     "price": 249.75,
+     "last_restock_alert": 1798325901
     },
     "one-piece-kingdoms-of-intrigue-op-04-booster-box": {
      "title": "One Piece Kingdoms of Intrigue (OP-04) Booster Box",
@@ -9234,7 +9234,7 @@
      "title": "Pokemon Mega Evolution Pitch Black Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 174.75,
+     "price": 169.75,
      "last_restock_alert": 1795145211
     },
     "pokemon-mega-evolution-pitch-black-elite-trainer-box": {
@@ -9266,9 +9266,8 @@
     "pokemon-mega-evolution-pitch-black-booster-6-box-case": {
      "title": "Pokemon Mega Evolution Pitch Black Booster 6-Box Case",
      "game": "Pokemon",
-     "available": false,
-     "price": 1099.75,
-     "unavail_since": 1795923492
+     "available": true,
+     "price": 1019.75
     },
     "pokemon-mega-evolution-pitch-black-elite-trainer-10-box-case": {
      "title": "Pokemon Mega Evolution Pitch Black Elite Trainer 10-Box Case",
@@ -9744,7 +9743,7 @@
      "title": "Pokemon 30th Celebration Mini Tin 10-Tin Box",
      "game": "Pokemon",
      "available": true,
-     "price": 299.75
+     "price": 219.75
     },
     "magic-the-gathering-the-hobbit-gift-bundle-box": {
      "title": "Magic the Gathering The Hobbit Gift Bundle Box",
@@ -12301,6 +12300,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 94.99
+    },
+    "sword-shield-chilling-reign-booster-box-copy": {
+     "title": "Pokemon Sword & Shield - Chilling Reign Booster Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 499.99
     }
    },
    "baselined": true,
@@ -13696,14 +13701,16 @@
     "illustration-box-vol-10-one-piece-12-11": {
      "title": "Illustration Box Vol. 10 [One Piece] (12/11)",
      "game": "One Piece",
-     "available": true,
-     "price": 50.0
+     "available": false,
+     "price": 50.0,
+     "unavail_since": 1798325902
     },
     "illustration-box-vol-9-one-piece-12-11": {
      "title": "Illustration Box Vol. 9 [One Piece] (12/11)",
      "game": "One Piece",
-     "available": true,
-     "price": 50.0
+     "available": false,
+     "price": 50.0,
+     "unavail_since": 1798325902
     },
     "xy-evolutions-booster-pack": {
      "title": "Evolutions Booster Pack",
@@ -15191,9 +15198,10 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 359.99,
-     "last_restock_alert": 1798271417
+     "last_restock_alert": 1798271417,
+     "unavail_since": 1798325904
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -16152,9 +16160,10 @@
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 159.99,
-     "last_restock_alert": 1798271417
+     "last_restock_alert": 1798271417,
+     "unavail_since": 1798325904
     },
     "one-piece-tcg-royal-blood-booster-display-op-11": {
      "title": "One Piece TCG: Royal Blood: Booster Display [OP-10]",
