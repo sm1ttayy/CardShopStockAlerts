@@ -20428,7 +20428,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 25,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26530,7 +26530,7 @@
      "title": "MTG - Zendikar Rising - Commander Deck - Land's Wrath",
      "game": "MTG",
      "available": false,
-     "price": 54.95,
+     "price": 49.46,
      "unavail_since": 1796783415
     },
     "mtg-universes-beyond-marvel-super-heroes-commander-deck-wakanda-forever": {
@@ -26627,7 +26627,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 53,
+   "check_cursor": 40,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31946,9 +31946,10 @@
     "one-piece-card-game-illustration-box-vol-1": {
      "title": "One Piece Card Game Illustration Box Vol. 1",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 158.75,
-     "last_restock_alert": 1796764221
+     "last_restock_alert": 1796764221,
+     "unavail_since": 1798313114
     },
     "one-piece-illustration-box-vol-3": {
      "title": "One Piece Illustration Box Vol. 3",
