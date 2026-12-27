@@ -17448,9 +17448,10 @@
     "pokemon-tcg-30th-celebration-classic-collection-1x-pack-moonshot-rips-opened-live-on-stream": {
      "title": "Pokemon TCG: 30th Celebration Classic Collection 1x Pack - Moonshot Rips (OPENED LIVE ON STREAM)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1798388411
     },
     "star-trek-play-box-moonshot-rips": {
      "title": "Star Trek Play Box - Moonshot Rips (OPENED LIVE ON STREAM)",
@@ -20440,7 +20441,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -20783,7 +20784,7 @@
      "title": "MTG - Foundations - English Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 219.95
+     "price": 239.95
     },
     "mtg-tarkir-dragonstorm-play-booster-box": {
      "title": "MTG - Tarkir: Dragonstorm - Play Booster Box",
@@ -22780,7 +22781,7 @@
      "title": "MTG - Tarkir: Dragonstorm - Commander Deck - Mardu Surge",
      "game": "MTG",
      "available": true,
-     "price": 64.95
+     "price": 74.95
     },
     "mtg-tarkir-dragonstorm-commander-decks-temur-roar": {
      "title": "MTG - Tarkir: Dragonstorm - Commander Deck - Temur Roar",
@@ -26159,9 +26160,10 @@
     "mtg-reality-fracture-bundle": {
      "title": "MTG Reality Fracture Bundle",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 53.96,
-     "last_restock_alert": 1798344013
+     "last_restock_alert": 1798344013,
+     "unavail_since": 1798388416
     },
     "mtg-tarkir-dragonstorm-commander-decks-jeskai-striker": {
      "title": "MTG - Tarkir: Dragonstorm - Commander Decks - Jeskai Striker",
@@ -26651,7 +26653,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 49,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31995,7 +31997,7 @@
      "title": "One Piece: Illustration Box Vol. 2",
      "game": "One Piece",
      "available": true,
-     "price": 124.75,
+     "price": 126.75,
      "last_restock_alert": 1796764221
     },
     "pokemon-sword-shield-ultra-premium-collection-charizard": {
@@ -32513,7 +32515,7 @@
      "title": "The Hobbit Play Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 137.25
+     "price": 139.25
     },
     "mega-symphonia-booster-box": {
      "title": "Mega Symphonia Booster Box",
@@ -32620,7 +32622,7 @@
      "title": "Black Bolt Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 101.75
+     "price": 101.99
     },
     "surging-sparks-elite-trainer-box": {
      "title": "Surging Sparks Elite Trainer Box",
@@ -33097,7 +33099,7 @@
      "title": "30th Celebration Ditto Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 78.75
+     "price": 80.99
     },
     "30th-celebration-ultra-premium-collection-day": {
      "title": "30th Celebration Ultra-Premium Collection [Day]",
@@ -33202,7 +33204,7 @@
      "title": "30th Celebration Battle Deck [Umbreon ex]",
      "game": "Pokemon",
      "available": true,
-     "price": 22.75,
+     "price": 23.99,
      "last_restock_alert": 1793412928
     },
     "30th-celebration-booster-bundle": {
@@ -33240,7 +33242,7 @@
      "title": "Black Bolt Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 164.25
+     "price": 164.75
     },
     "phantasmal-flames-elite-trainer-box": {
      "title": "Phantasmal Flames Elite Trainer Box",
@@ -33408,7 +33410,7 @@
      "title": "Reality Fracture Bundle",
      "game": "MTG",
      "available": true,
-     "price": 49.75
+     "price": 55.99
     },
     "30th-celebration-booster-bundle-wave-2": {
      "title": "30th Celebration Booster Bundle - Wave 2",
@@ -33465,7 +33467,7 @@
      "title": "Reality Fracture Play Booster Display",
      "game": "MTG",
      "available": true,
-     "price": 115.99
+     "price": 119.75
     },
     "30th-celebration-elite-trainer-box-pokemon-center": {
      "title": "30th Celebration - Pokemon Center Elite Trainer Box",
@@ -33491,7 +33493,7 @@
      "title": "Reality Fracture Commander Deck - Multiverse Reforged",
      "game": "MTG",
      "available": true,
-     "price": 63.49
+     "price": 64.75
     },
     "crown-zenith-pin-collection-rillaboom": {
      "title": "Crown Zenith Pin Collection [Rillaboom]",
@@ -33517,7 +33519,7 @@
      "title": "30th Celebration Mini Tin [Umbreon]",
      "game": "Pokemon",
      "available": false,
-     "price": 20.99,
+     "price": 22.99,
      "last_restock_alert": 1798059920,
      "unavail_since": 1798065321
     },
@@ -33657,7 +33659,7 @@
      "title": "Delta Reign Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 181.75,
+     "price": 184.75,
      "last_restock_alert": 1793915554
     },
     "streets-of-new-capenna-commander-deck-maestros-massacre": {
@@ -33700,7 +33702,7 @@
      "title": "The World's Strongest Warriors Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 209.75,
+     "price": 221.49,
      "last_restock_alert": 1797563119,
      "unavail_since": 1797692117
     },
@@ -33864,13 +33866,13 @@
      "title": "Shrouded Fable Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 51.75
+     "price": 51.99
     },
     "star-trek-bundle": {
      "title": "Star Trek Bundle",
      "game": "MTG",
      "available": true,
-     "price": 47.99
+     "price": 48.49
     },
     "teenage-mutant-ninja-turtles-commander-deck-turtle-power": {
      "title": "Teenage Mutant Ninja Turtles Commander Deck - Turtle Power!",
@@ -33900,7 +33902,7 @@
      "title": "Star Trek Commander Deck - We Are the Borg",
      "game": "MTG",
      "available": true,
-     "price": 76.49
+     "price": 79.49
     },
     "star-trek-commander-deck-landing-party": {
      "title": "Star Trek Commander Deck - Landing Party",
@@ -33968,7 +33970,7 @@
      "title": "30th Celebration Classic Collection Pack",
      "game": "Pokemon",
      "available": true,
-     "price": 70.75,
+     "price": 74.75,
      "last_restock_alert": 1797991823
     },
     "pokemon-gyarados-ex-premium-collection": {
@@ -33981,7 +33983,7 @@
      "title": "Teenage Mutant Ninja Turtles - Pizza Bundle",
      "game": "MTG",
      "available": true,
-     "price": 91.75
+     "price": 97.75
     },
     "secrets-of-strixhaven-commander-deck-lorehold-spirit": {
      "title": "Secrets of Strixhaven Commander Deck - Lorehold Spirit",
@@ -34038,13 +34040,13 @@
      "title": "Delta Reign Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 73.25
+     "price": 74.49
     },
     "pokemon-journey-together-elite-trainer-box": {
      "title": "Journey Together Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 139.75
+     "price": 140.49
     },
     "white-flare-elite-trainer-box": {
      "title": "White Flare Elite Trainer Box",
@@ -34062,7 +34064,7 @@
      "title": "Shining Fates Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 147.99
+     "price": 154.75
     },
     "mega-venusaur-ex-premium-collection": {
      "title": "Mega Venusaur EX Premium Collection",
@@ -34099,7 +34101,7 @@
      "title": "Delta Reign Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 38.75
+     "price": 43.75
     },
     "pokemon-darkness-ablaze-elite-trainer-box": {
      "title": "Darkness Ablaze Elite Trainer Box",
@@ -36087,9 +36089,10 @@
     "one-piece-tcg-title-tba-booster-op-16-24ct-op-16-bb": {
      "title": "One Piece TCG The Time of Battle Booster Box (OP-16) (24CT) OP-16-BB",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 199.99,
-     "last_restock_alert": 1798350625
+     "last_restock_alert": 1798350625,
+     "unavail_since": 1798388428
     },
     "pokemon-tcg-mega-evolution-chaos-rising-me04-booster-bundle-pkm-me04-bb": {
      "title": "Pokemon TCG Mega Evolution Chaos Rising (ME04) Booster Bundle PKM-ME04-BB",
