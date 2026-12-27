@@ -20456,7 +20456,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 27,
+   "check_cursor": 25,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26674,7 +26674,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34145,8 +34145,9 @@
     "star-trek-beam-me-up-bundle": {
      "title": "Star Trek Beam Me Up Bundle",
      "game": "MTG",
-     "available": true,
-     "price": 116.75
+     "available": false,
+     "price": 116.75,
+     "unavail_since": 1798390223
     },
     "starter-deck-37-the-desert-princess-and-the-pirates": {
      "title": "Starter Deck 37: The Desert Princess and the Pirates",
