@@ -20438,7 +20438,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26646,7 +26646,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 16,
+   "check_cursor": 3,
    "error_streak": 0,
    "last_error": ""
   },
@@ -33330,9 +33330,10 @@
     "30th-celebration-knock-out-collection": {
      "title": "30th Celebration Knock Out Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 21.49,
-     "last_restock_alert": 1798158619
+     "last_restock_alert": 1798158619,
+     "unavail_since": 1798333520
     },
     "30th-celebration-pack": {
      "title": "30th Celebration Pack",
