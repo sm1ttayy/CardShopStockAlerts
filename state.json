@@ -1988,7 +1988,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Guild AZ: product 'one-piece-hachinosu-2-bandai-spirits-world-collectable-figure-10-helmeppo' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -5031,7 +5031,8 @@
      "available": false,
      "price": 340.0,
      "last_restock_alert": 1798021326,
-     "unavail_since": 1798047025
+     "unavail_since": 1798047025,
+     "delisted": true
     },
     "preorder-pokemon-30th-celebration-ditto-premium-collection": {
      "title": "Pok\u00e9mon: 30th Celebration - Ditto Premium Collection",
@@ -5203,13 +5204,13 @@
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display": {
      "title": "[PREORDER] Magic: The Gathering - Nauctis: The Sunken Realm Booster Display",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 110.0,
-     "unavail_since": 1798216894
+     "last_restock_alert": 1798388473
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 34,
    "error_streak": 0,
    "last_error": ""
   },
@@ -6737,7 +6738,7 @@
      "title": "One Piece TCG: Double Pack Volume 12 Set",
      "game": "One Piece",
      "available": false,
-     "price": 46.0,
+     "price": 44.0,
      "unavail_since": 1794218034
     },
     "75643-lego-one-piece-tony-tony-chopper": {
@@ -7545,7 +7546,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10337,7 +10338,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11448,7 +11449,7 @@
      "title": "Magic: The Gathering - The Lord of the Rings: Tales of Middle-earth Set Booster Box",
      "game": "MTG",
      "available": false,
-     "price": 344.99,
+     "price": 319.99,
      "last_restock_alert": 1790085899,
      "unavail_since": 1793648133
     },
@@ -12311,7 +12312,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13776,7 +13777,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
   },
   "https://safari-zone.com": {
    "products": {
@@ -14692,7 +14693,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2' failed: HTTP Error 429: Too Many Requests"
   },
   "https://zulusgames.com": {
    "products": {
@@ -16871,9 +16872,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Zulu's Games: product 'riftbound-league-of-legends-tcg-origins-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://moonshotgamestore.com": {
    "products": {
