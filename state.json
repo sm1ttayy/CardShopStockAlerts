@@ -5209,7 +5209,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 42,
    "error_streak": 0,
    "last_error": ""
   },
@@ -13851,9 +13851,10 @@
     "pokemon-tcg-30th-anniversary-elite-trainer-box": {
      "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 79.85,
-     "delisted": true
+     "available": false,
+     "price": 70.01,
+     "delisted": true,
+     "unavail_since": 1798338326
     },
     "pokemon-tcg-me05-pitch-black-elite-trainer-box": {
      "title": "Pokemon TCG: ME05 Pitch Black Elite Trainer Box",
@@ -16869,7 +16870,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
