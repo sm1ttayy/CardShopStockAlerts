@@ -20439,7 +20439,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26650,7 +26650,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 26,
+   "check_cursor": 15,
    "error_streak": 0,
    "last_error": ""
   },
@@ -36086,9 +36086,9 @@
     "one-piece-tcg-title-tba-booster-op-16-24ct-op-16-bb": {
      "title": "One Piece TCG The Time of Battle Booster Box (OP-16) (24CT) OP-16-BB",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 199.99,
-     "unavail_since": 1798350328
+     "last_restock_alert": 1798350625
     },
     "pokemon-tcg-mega-evolution-chaos-rising-me04-booster-bundle-pkm-me04-bb": {
      "title": "Pokemon TCG Mega Evolution Chaos Rising (ME04) Booster Bundle PKM-ME04-BB",
