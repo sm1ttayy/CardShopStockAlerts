@@ -20456,7 +20456,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 35,
+   "check_cursor": 33,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26674,7 +26674,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 20,
+   "check_cursor": 5,
    "error_streak": 0,
    "last_error": ""
   },
@@ -30578,9 +30578,9 @@
     "black-bolt-booster-box": {
      "title": "Black Bolt Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 147.25,
-     "unavail_since": 1784083350
+     "available": true,
+     "price": 132.75,
+     "last_restock_alert": 1798401617
     },
     "white-flare-booster-box": {
      "title": "White Flare Booster Box",
@@ -34010,7 +34010,7 @@
      "title": "Secrets of Strixhaven Commander Deck - Lorehold Spirit",
      "game": "MTG",
      "available": true,
-     "price": 43.75
+     "price": 49.49
     },
     "30th-celebration-mini-tin-espeon": {
      "title": "30th Celebration Mini Tin [Espeon]",
