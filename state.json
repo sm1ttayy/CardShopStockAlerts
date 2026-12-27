@@ -20456,7 +20456,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26159,9 +26159,10 @@
     "pokemon-tcg-mega-set-7-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG Mega Set 7 Flowing Fists Elite trainer box  (Pre Order)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 99.95,
-     "last_restock_alert": 1798327807
+     "last_restock_alert": 1798327807,
+     "unavail_since": 1798397408
     },
     "mtg-starter-commander-deck-chaos-incarnate": {
      "title": "MTG - Starter Commander Deck - Chaos Incarnate",
@@ -26673,7 +26674,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 53,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
