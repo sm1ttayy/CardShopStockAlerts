@@ -20439,7 +20439,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 21,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
@@ -22751,9 +22751,10 @@
     "pokemon-30th-celebration-battle-deck-espeon-ex": {
      "title": "Pokemon - 30th Celebration - Battle Deck - Espeon ex",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 29.95,
-     "last_restock_alert": 1796160943
+     "last_restock_alert": 1796160943,
+     "unavail_since": 1798348809
     },
     "pokemon-mega-inferno-x-japanese-booster-box": {
      "title": "Pokemon - Mega Inferno X - Japanese Booster Box",
@@ -26649,7 +26650,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 43,
+   "check_cursor": 32,
    "error_streak": 0,
    "last_error": ""
   },
