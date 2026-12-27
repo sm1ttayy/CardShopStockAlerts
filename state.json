@@ -4231,9 +4231,10 @@
     "scarlet-violet-surging-sparks-elite-trainer-box": {
      "title": "Scarlet & Violet: Surging Sparks - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 130.0,
-     "last_restock_alert": 1790096497
+     "last_restock_alert": 1790096497,
+     "unavail_since": 1798405032
     },
     "mega-evolution-chaos-rising-elite-trainer-box": {
      "title": "Mega Evolution: Chaos Rising - Elite Trainer Box",
@@ -7696,9 +7697,10 @@
     "pokemon-mega-evolution-chaos-rising-booster-box": {
      "title": "Pokemon Mega Evolution Chaos Rising Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 167.75,
-     "last_restock_alert": 1797813578
+     "last_restock_alert": 1797813578,
+     "unavail_since": 1798405032
     },
     "2022-pok-mon-silver-tempest-booster-box": {
      "title": "Pokemon Sword & Shield Silver Tempest Booster Box",
