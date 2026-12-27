@@ -20456,7 +20456,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 29,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26622,9 +26622,9 @@
     "mtg-nauctis-the-sunken-realm-premium-edition-commander-deck-bundle-pre-order": {
      "title": "MTG Nauctis: The Sunken Realm Premium Edition Commander Deck Bundle (Pre Order)",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 368.96,
-     "unavail_since": 1797277513
+     "last_restock_alert": 1798402213
     },
     "mtg-star-trek-commander-deck-federation-fleet-pre-order": {
      "title": "MTG Star Trek Commander Deck - Federation Fleet",
@@ -26671,10 +26671,16 @@
      "available": false,
      "price": 99.95,
      "unavail_since": 1798320907
+    },
+    "mtg-nauctis-the-sunken-realm-booster-display-pre-order": {
+     "title": "MTG Nauctis: The Sunken Realm Booster Display (Pre Order)",
+     "game": "MTG",
+     "available": true,
+     "price": 157.45
     }
    },
    "baselined": true,
-   "check_cursor": 45,
+   "check_cursor": 31,
    "error_streak": 0,
    "last_error": ""
   },
