@@ -20439,7 +20439,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 41,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
@@ -23781,9 +23781,10 @@
     "magic-the-gathering-lorwyn-eclipsed-play-booster-box-pre-order": {
      "title": "Magic The Gathering - Lorwyn Eclipsed - Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 161.95,
-     "last_restock_alert": 1786487113
+     "last_restock_alert": 1786487113,
+     "unavail_since": 1798339511
     },
     "mtg-duskmourn-house-of-horror-play-booster-box-pre-order": {
      "title": "MTG - Duskmourn: House of Horror - Play Booster Box",
@@ -26648,7 +26649,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 39,
+   "check_cursor": 28,
    "error_streak": 0,
    "last_error": ""
   },
