@@ -1443,7 +1443,7 @@
      "title": "Magic: The Gathering | Secrets of Strixhaven - Booster Bundle",
      "game": "MTG",
      "available": true,
-     "price": 42.41
+     "price": 49.94
     },
     "magic-the-gathering-the-hobbit-draft-night": {
      "title": "Magic: The Gathering | The Hobbit - Draft Night",
@@ -1983,12 +1983,18 @@
      "available": false,
      "price": 119.76,
      "unavail_since": 1797958652
+    },
+    "magic-the-gathering-reality-fracture-secret-lair-bundle": {
+     "title": "Magic: The Gathering | Reality Fracture - Secret Lair Bundle",
+     "game": "MTG",
+     "available": true,
+     "price": 116.89
     }
    },
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'one-piece-hachinosu-2-bandai-spirits-world-collectable-figure-10-helmeppo' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -7485,7 +7491,7 @@
      "title": "Pokemon Scarlet and Violet: Unova Poster Collection Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 35.0
+     "price": 33.0
     },
     "pokemon-scarlet-and-violet-unova-heavy-hitters-premium-collection-box": {
      "title": "Pokemon Scarlet and Violet: Unova Heavy Hitters Premium Collection Box (SALE)",
@@ -7546,7 +7552,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10333,12 +10339,18 @@
      "game": "Pokemon",
      "available": true,
      "price": 149.75
+    },
+    "pokemon-30th-celebration-tin": {
+     "title": "Pokemon 30th Celebration Tin",
+     "game": "Pokemon",
+     "available": true,
+     "price": 49.75
     }
    },
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11848,9 +11860,10 @@
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 124.99,
-     "last_restock_alert": 1797539803
+     "last_restock_alert": 1797539803,
+     "unavail_since": 1798389057
     },
     "pokemon-30th-celebration-ultra-premium-collection": {
      "title": "Pokemon 30th Celebration - Ultra-Premium Collection",
@@ -12312,7 +12325,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13777,7 +13790,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -14678,8 +14691,9 @@
     "pokemon-tcg-30th-anniversary-poster-collection-box-1": {
      "title": "Pokemon TCG: 30th Anniversary Poster Collection Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 20.0
+     "available": false,
+     "price": 18.99,
+     "unavail_since": 1798389058
     },
     "pokemon-tcg-30th-anniversary-booster-bundle-case": {
      "title": "Pokemon TCG: 30th Celebration Booster Bundle - Case Double Boxed",
@@ -14693,7 +14707,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -16872,9 +16886,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 7,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'riftbound-league-of-legends-tcg-origins-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
