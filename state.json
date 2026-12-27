@@ -20458,7 +20458,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 11,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -25170,7 +25170,7 @@
      "title": "MTG - Tarkir: Dragonstorm - Commander Decks - Temur Roar",
      "game": "MTG",
      "available": false,
-     "price": 99.95,
+     "price": 89.96,
      "unavail_since": 1787168454
     },
     "mtg-secrets-of-strixhaven-commander-deck-witherbloom-pestilence": {
@@ -26682,7 +26682,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 22,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -32487,7 +32487,7 @@
      "title": "Celebrations Booster Pack",
      "game": "Pokemon",
      "available": true,
-     "price": 24.49
+     "price": 26.75
     },
     "strixhaven-school-of-mages-draft-booster-box": {
      "title": "Strixhaven: School of Mages - Draft Booster Box",
@@ -34199,6 +34199,12 @@
      "game": "MTG",
      "available": true,
      "price": 229.75
+    },
+    "secrets-of-strixhaven-commander-deck-witherbloom-pestilence": {
+     "title": "Secrets of Strixhaven Commander Deck - Witherbloom Pestilence",
+     "game": "MTG",
+     "available": true,
+     "price": 76.75
     }
    },
    "baselined": true,
@@ -36511,8 +36517,9 @@
     "magic-the-gathering-fdn-foundations-tramplesaurus-rex-commander-deck": {
      "title": "Magic The Gathering: FDN Foundations Tramplesaurus Rex Commander Deck",
      "game": "MTG",
-     "available": true,
-     "price": 44.99
+     "available": false,
+     "price": 44.99,
+     "unavail_since": 1798405234
     },
     "magic-the-gathering-ccg-universes-beyond-star-trek-beam-me-up-bundle": {
      "title": "Magic the Gathering CCG Universes Beyond Star Trek Beam Me Up Bundle",
