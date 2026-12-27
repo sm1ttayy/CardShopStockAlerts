@@ -20458,7 +20458,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 37,
+   "check_cursor": 35,
    "error_streak": 0,
    "last_error": ""
   },
@@ -23807,9 +23807,10 @@
     "magic-the-gathering-lorwyn-eclipsed-play-booster-box-pre-order": {
      "title": "Magic The Gathering - Lorwyn Eclipsed - Play Booster Box",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 161.95,
-     "last_restock_alert": 1798390518
+     "last_restock_alert": 1798390518,
+     "unavail_since": 1798407611
     },
     "mtg-duskmourn-house-of-horror-play-booster-box-pre-order": {
      "title": "MTG - Duskmourn: House of Horror - Play Booster Box",
@@ -26466,7 +26467,7 @@
      "title": "One Piece The Dominance of God OP-18 Japanese Booster Box",
      "game": "One Piece",
      "available": false,
-     "price": 114.95,
+     "price": 106.9,
      "unavail_since": 1796610908
     },
     "mtg-murders-at-karlov-manor-bundle-pre-order": {
@@ -26682,7 +26683,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 24,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
