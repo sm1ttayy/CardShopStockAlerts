@@ -5209,7 +5209,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 39,
    "error_streak": 0,
    "last_error": ""
   },
@@ -14560,7 +14560,7 @@
      "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
      "game": "Pokemon",
      "available": false,
-     "price": 52.0,
+     "price": 47.55,
      "delisted": true,
      "unavail_since": 1797772202
     },
@@ -14664,8 +14664,9 @@
     "pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2": {
      "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night",
      "game": "Pokemon",
-     "available": true,
-     "price": 600.0
+     "available": false,
+     "price": 570.0,
+     "unavail_since": 1798363185
     },
     "pokemon-tcg-30th-anniversary-battle-deck-set-1": {
      "title": "Pokemon TCG: 30th Anniversary Battle Deck Set",
