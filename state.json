@@ -20438,7 +20438,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 29,
+   "check_cursor": 27,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26155,8 +26155,9 @@
     "mtg-reality-fracture-bundle": {
      "title": "MTG Reality Fracture Bundle",
      "game": "MTG",
-     "available": true,
-     "price": 53.96
+     "available": false,
+     "price": 53.96,
+     "unavail_since": 1798335013
     },
     "mtg-tarkir-dragonstorm-commander-decks-jeskai-striker": {
      "title": "MTG - Tarkir: Dragonstorm - Commander Decks - Jeskai Striker",
@@ -26646,7 +26647,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 6,
+   "check_cursor": 46,
    "error_streak": 0,
    "last_error": ""
   },
