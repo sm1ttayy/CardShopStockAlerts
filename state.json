@@ -20464,7 +20464,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 9,
+   "check_cursor": 8,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26693,7 +26693,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 10,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34017,8 +34017,9 @@
     "pokemon-gyarados-ex-premium-collection": {
      "title": "Gyarados ex Premium Collection",
      "game": "Pokemon",
-     "available": true,
-     "price": 140.75
+     "available": false,
+     "price": 140.75,
+     "unavail_since": 1798494019
     },
     "teenage-mutant-ninja-turtles-pizza-bundle": {
      "title": "Teenage Mutant Ninja Turtles - Pizza Bundle",
