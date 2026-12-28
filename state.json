@@ -20465,7 +20465,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 37,
+   "check_cursor": 36,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26692,7 +26692,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 18,
    "error_streak": 0,
    "last_error": ""
   },
@@ -36027,8 +36027,9 @@
     "magic-the-gathering-ccg-universes-beyond-star-trek-commander-deck-b": {
      "title": "Magic the Gathering CCG Universes Beyond Star Trek Landing Party Commander Deck",
      "game": "MTG",
-     "available": true,
-     "price": 49.99
+     "available": false,
+     "price": 49.99,
+     "unavail_since": 1798473337
     },
     "magic-the-gathering-ccg-lorwyn-eclipsed-dance-of-the-elements-commander-deck-mtg-rt-lorwyn-cd-a": {
      "title": "Magic the Gathering CCG Lorwyn Eclipsed Dance of the Elements Commander Deck MTG-RT-LORWYN-CD-A",
@@ -36529,9 +36530,9 @@
     "magic-the-gathering-fdn-foundations-tramplesaurus-rex-commander-deck": {
      "title": "Magic The Gathering: FDN Foundations Tramplesaurus Rex Commander Deck",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 44.99,
-     "unavail_since": 1798405234
+     "last_restock_alert": 1798473337
     },
     "magic-the-gathering-ccg-universes-beyond-star-trek-beam-me-up-bundle": {
      "title": "Magic the Gathering CCG Universes Beyond Star Trek Beam Me Up Bundle",
