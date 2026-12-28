@@ -20465,7 +20465,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
@@ -23361,8 +23361,9 @@
     "pokemon-evolving-skies-elite-trainer-box-umbreon-flareon-jolteon-and-leafeon": {
      "title": "Pokemon - Evolving Skies - Elite Trainer Box - Umbreon, Flareon, Jolteon, and Leafeon",
      "game": "Pokemon",
-     "available": true,
-     "price": 724.95
+     "available": false,
+     "price": 724.95,
+     "unavail_since": 1798473007
     },
     "mtg-universes-beyond-doctor-who-commander-deck-timey-wimey": {
      "title": "MTG - Universes Beyond: Doctor Who - Commander Deck - Timey-Wimey",
@@ -26691,7 +26692,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 42,
+   "check_cursor": 30,
    "error_streak": 0,
    "last_error": ""
   },
