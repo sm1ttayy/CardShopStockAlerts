@@ -26695,7 +26695,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 13,
+   "check_cursor": 4,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34213,8 +34213,9 @@
     "duskmourn-house-of-horror-play-booster-display": {
      "title": "Duskmourn: House of Horror - Play Booster Display",
      "game": "MTG",
-     "available": true,
-     "price": 229.75
+     "available": false,
+     "price": 229.75,
+     "unavail_since": 1798495823
     },
     "secrets-of-strixhaven-commander-deck-witherbloom-pestilence": {
      "title": "Secrets of Strixhaven Commander Deck - Witherbloom Pestilence",
