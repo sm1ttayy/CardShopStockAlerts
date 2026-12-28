@@ -20464,7 +20464,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26040,8 +26040,9 @@
     "mtg-fallout-commander-deck-hail-caesar-pre-order": {
      "title": "MTG - Fallout - Commander Deck - Hail Caesar!",
      "game": "MTG",
-     "available": true,
-     "price": 99.95
+     "available": false,
+     "price": 89.96,
+     "unavail_since": 1798493714
     },
     "one-piece-ichibansho-masterlise-expiece-monkey-d-luffy-gear-5-road-to-king-of-the-pirates-figure": {
      "title": "One Piece Ichibansho Masterlise Expiece Monkey D. Luffy (Gear 5) (Road to King of the Pirates) Figure",
@@ -26340,8 +26341,9 @@
     "mtg-fallout-commander-deck-mutant-menace-pre-order": {
      "title": "MTG - Fallout - Commander Deck - Mutant Menace",
      "game": "MTG",
-     "available": true,
-     "price": 179.95
+     "available": false,
+     "price": 161.95,
+     "unavail_since": 1798493714
     },
     "mtg-universes-beyond-final-fantasy-commander-deck-counter-blitz": {
      "title": "MTG - Universes Beyond: Final Fantasy - Commander Deck - Counter Blitz",
@@ -26691,7 +26693,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 19,
    "error_streak": 0,
    "last_error": ""
   },
