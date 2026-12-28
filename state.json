@@ -18513,8 +18513,9 @@
     "pokemon-trading-card-game-delta-reign-elite-trainer-box-me06-delta-reign-dlr": {
      "title": "Pok\u00e9mon TCG Delta Reign Elite Trainer Box (ME06)",
      "game": "Pokemon",
-     "available": true,
-     "price": 69.99
+     "available": false,
+     "price": 69.99,
+     "unavail_since": 1798499708
     },
     "pokemon-trading-card-game-delta-reign-booster-box-me06-delta-reign-dlr": {
      "title": "Pok\u00e9mon TCG Delta Reign Booster Box (ME06)",
@@ -26695,7 +26696,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 14,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
