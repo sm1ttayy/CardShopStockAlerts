@@ -17586,8 +17586,9 @@
     "1v1-battle-365-hot-off-the-press-30th-celebration-prize": {
      "title": "1v1 Battle #365 \u2014 Hot Off the Press: 30th Celebration Prize",
      "game": "Pokemon",
-     "available": true,
-     "price": 27.99
+     "available": false,
+     "price": 27.99,
+     "unavail_since": 1798422310
     },
     "1v1-battle-366-first-partners-30th-celebration-prize": {
      "title": "1v1 Battle #366 \u2014 First Partners: 30th Celebration Prize",
@@ -20458,7 +20459,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 3,
+   "check_cursor": 2,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26684,7 +26685,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 3,
+   "check_cursor": 43,
    "error_streak": 0,
    "last_error": ""
   },
