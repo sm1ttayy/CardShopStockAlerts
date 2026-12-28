@@ -19729,9 +19729,9 @@
     "pokemon-me05-pitch-black-build-battle-box": {
      "title": "Pokemon ME05 Pitch Black Build & Battle Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 32.95,
-     "unavail_since": 1789512919
+     "last_restock_alert": 1798481414
     },
     "pokemon-perfect-order-booster-bundle": {
      "title": "Pokemon Perfect Order Booster Bundle",
@@ -20465,7 +20465,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 10,
+   "check_cursor": 9,
    "error_streak": 0,
    "last_error": ""
   },
@@ -26692,7 +26692,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 36,
+   "check_cursor": 25,
    "error_streak": 0,
    "last_error": ""
   },
