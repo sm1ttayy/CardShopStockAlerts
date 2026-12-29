@@ -764,7 +764,7 @@
      "title": "Pok\u00e9mon TCG: Mega Evolution 5: Pitch Black - Booster Display",
      "game": "Pokemon",
      "available": false,
-     "price": 168.34,
+     "price": 167.43,
      "last_restock_alert": 1788361674,
      "unavail_since": 1791645205
     },
@@ -1154,7 +1154,7 @@
      "title": "One Piece TCG: [OP-17] The World's Strongest Warriors - Display Box [English]",
      "game": "One Piece",
      "available": false,
-     "price": 287.95,
+     "price": 226.99,
      "last_restock_alert": 1792194977,
      "unavail_since": 1792610415
     },
@@ -1210,22 +1210,23 @@
     "one-piece-tcg-starter-deck-green-roronoa-zoro-st-32": {
      "title": "One Piece TCG: Starter Deck Green - Roronoa Zoro (ST-32)",
      "game": "One Piece",
-     "available": true,
-     "price": 20.8,
-     "last_restock_alert": 1788810646
+     "available": false,
+     "price": 14.99,
+     "last_restock_alert": 1788810646,
+     "unavail_since": 1798584755
     },
     "one-piece-tcg-starter-deck-red-black-sabo-st-35": {
      "title": "One Piece TCG: Starter Deck Red/Black - Sabo (ST-35)",
      "game": "One Piece",
      "available": true,
-     "price": 10.75,
+     "price": 10.99,
      "last_restock_alert": 1797460818
     },
     "one-piece-tcg-starter-deck-blue-kuzan-st-33": {
      "title": "One Piece TCG: Starter Deck Blue - Kuzan (ST-33)",
      "game": "One Piece",
      "available": false,
-     "price": 11.76,
+     "price": 14.99,
      "last_restock_alert": 1797460818,
      "unavail_since": 1797500150
     },
@@ -1233,7 +1234,7 @@
      "title": "One Piece TCG: Starter Deck Red - Monkey.D.Luffy (ST-31)",
      "game": "One Piece",
      "available": false,
-     "price": 25.52,
+     "price": 18.99,
      "last_restock_alert": 1787875014,
      "unavail_since": 1787915521
     },
@@ -1241,7 +1242,7 @@
      "title": "One Piece TCG: Starter Deck Yellow - Eustass Captain Kid (ST-36)",
      "game": "One Piece",
      "available": false,
-     "price": 13.78,
+     "price": 10.99,
      "last_restock_alert": 1788529031,
      "unavail_since": 1790648086
     },
@@ -1249,7 +1250,7 @@
      "title": "One Piece TCG: Starter Deck Purple - Charlotte Katakuri (ST-34)",
      "game": "One Piece",
      "available": false,
-     "price": 20.68,
+     "price": 17.99,
      "last_restock_alert": 1788810646,
      "unavail_since": 1789817822
     },
@@ -2067,7 +2068,7 @@
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
      "available": false,
-     "price": 155.0,
+     "price": 165.0,
      "last_restock_alert": 1797692608,
      "unavail_since": 1798080174
     },
@@ -4966,7 +4967,7 @@
      "title": "Mega Evolution: Delta Reign - Booster Box",
      "game": "Pokemon",
      "available": false,
-     "price": 165.0,
+     "price": 180.0,
      "unavail_since": 1798234204
     },
     "magic-the-gathering-star-trek-play-booster-box": {
@@ -7416,8 +7417,9 @@
     "one-piece-tcg-double-pack-volume-13-set": {
      "title": "One Piece TCG: Double Pack Volume 13 Set",
      "game": "One Piece",
-     "available": true,
-     "price": 61.0
+     "available": false,
+     "price": 61.0,
+     "unavail_since": 1798584754
     },
     "one-piece-tcg-the-dominance-of-god-booster-box-op18": {
      "title": "One Piece TCG: The Dominance of God Booster Box (OP18) (SALE)",
@@ -10520,9 +10522,10 @@
     "pokemon-tcg-ascended-heroes-booster-bundle": {
      "title": "Pokemon Mega Evolution - Ascended Heroes Booster Bundle",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 95.0,
-     "last_restock_alert": 1788612513
+     "last_restock_alert": 1788612513,
+     "unavail_since": 1798584757
     },
     "pokemon-mega-evolution-pitch-black-booster-bundle-presale": {
      "title": "Pokemon Mega Evolution - Pitch Black Booster Bundle",
@@ -13811,6 +13814,24 @@
      "game": "Pokemon",
      "available": true,
      "price": 35.0
+    },
+    "charizard-ex-premium-collection": {
+     "title": "Charizard ex Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 80.0
+    },
+    "pokemon-151-poster-collection": {
+     "title": "Pok\u00e9mon 151 Poster Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 80.0
+    },
+    "armarouge-ex-premium-collection-pokemon": {
+     "title": "Armarouge ex Premium Collection [Pokemon]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 75.0
     }
    },
    "baselined": true,
@@ -14890,7 +14911,7 @@
      "title": "Pok\u00e9mon TCG: Ascended Heroes: Booster Bundle",
      "game": "Pokemon",
      "available": false,
-     "price": 79.99,
+     "price": 95.99,
      "last_restock_alert": 1784805801,
      "unavail_since": 1785267916
     },
@@ -16413,9 +16434,10 @@
     "one-piece-tcg-double-pack-set-volume-13": {
      "title": "One Piece TCG: Double Pack Set Volume 13",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 24.99,
-     "last_restock_alert": 1798483986
+     "last_restock_alert": 1798483986,
+     "unavail_since": 1798584756
     },
     "one-piece-tcg-two-legends-booster-display": {
      "title": "One Piece TCG: Two Legends Booster Display [OP-08]",
