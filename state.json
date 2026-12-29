@@ -1938,9 +1938,10 @@
     "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
      "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": true,
-     "price": 96.11,
-     "last_restock_alert": 1798080174
+     "available": false,
+     "price": 97.22,
+     "last_restock_alert": 1798080174,
+     "unavail_since": 1798565695
     },
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display-box": {
      "title": "Magic: The Gathering | Nauctis: The Sunken Realm - Booster Display Box (Pre-Order)",
@@ -1994,7 +1995,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'one-piece-tcg-eb-05-extra-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -4346,7 +4347,7 @@
      "title": "Mega Evolution: Phantasmal Flames Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 150.0,
+     "price": 167.0,
      "last_restock_alert": 1790358871
     },
     "starter-deck-08-monkey-d-luffy-st-08": {
@@ -5150,8 +5151,9 @@
     "mega-evolution-flowing-fists-elite-trainer-box": {
      "title": "[PREORDER] Mega Evolution: Flowing Fists - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 60.0
+     "available": false,
+     "price": 60.0,
+     "unavail_since": 1798565693
     },
     "one-piece-the-best-premium-booster-box-prb-01": {
      "title": "One Piece: The Best - Premium Booster Box [PRB-01]",
@@ -5220,7 +5222,7 @@
    "baselined": true,
    "check_cursor": 4,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'collector-chest-back-to-school-2024' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -5383,7 +5385,7 @@
      "title": "Pokemon TCG: Sword and Shield - Evolving Skies Elite Trainer Box (Glaceon/Vaporeon/Sylveon/Espeon)",
      "game": "Pokemon",
      "available": true,
-     "price": 525.0
+     "price": 533.0
     },
     "pkm_go_etb": {
      "title": "Pokemon TCG: Pokemon GO Elite Trainer Box",
@@ -5673,7 +5675,7 @@
      "title": "One Piece TCG: Starter Deck (ST-23)",
      "game": "One Piece",
      "available": true,
-     "price": 43.0
+     "price": 42.0
     },
     "one-piece-tcg-blue-donquixote-doflamingo-starter-deck-st-17": {
      "title": "One Piece TCG: BLUE Donquixote Doflamingo Starter Deck (ST-17)",
@@ -7524,7 +7526,7 @@
      "title": "Pokemon TCG: Sword and Shield - Vivid Voltage Gigantamax Pikachu Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 168.0
+     "price": 148.0
     },
     "pkm_ss_evolvskies_elite_fjul": {
      "title": "Pokemon TCG: Sword and Shield - Evolving Skies Elite Trainer Box (Flareon/Jolteon/Umbreon/Leafeon)",
@@ -7554,7 +7556,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-league-of-legends-tcg-vendetta-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -8131,7 +8133,7 @@
      "title": "Pokemon First Partner Illustration Collection Series 2 Box",
      "game": "Pokemon",
      "available": true,
-     "price": 59.75
+     "price": 29.75
     },
     "magic-the-gathering-lorwyn-eclipsed-commander-deck": {
      "title": "Magic: The Gathering Lorwyn Eclipsed Commander Deck",
@@ -9669,7 +9671,7 @@
      "title": "Pokemon 30th Celebration Tech Sticker 12-Collection Case",
      "game": "Pokemon",
      "available": true,
-     "price": 599.75
+     "price": 359.75
     },
     "pokemon-30th-celebration-greninja-ex-6-box-case": {
      "title": "Pokemon 30th Celebration Sylveon Greninja ex 6-Box Case",
@@ -9694,7 +9696,7 @@
      "title": "Pokemon 30th Celebration Tech Sticker Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 44.75,
+     "price": 29.75,
      "last_restock_alert": 1790994108
     },
     "2021-pok-mon-evolving-skies-etb-box": {
@@ -10348,12 +10350,18 @@
      "game": "Pokemon",
      "available": true,
      "price": 49.75
+    },
+    "pokemon-unova-heavy-hitters-premium-collection-box": {
+     "title": "Pokemon Unova Heavy Hitters Premium Collection Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 134.75
     }
    },
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -11397,9 +11405,10 @@
     "first-partner-illustration-collection-series-1": {
      "title": "Pokemon TCG: First Partner Illustration Collection (Series 1)",
      "game": "Pokemon",
-     "available": true,
-     "price": 69.99,
-     "last_restock_alert": 1795313024
+     "available": false,
+     "price": 51.99,
+     "last_restock_alert": 1795313024,
+     "unavail_since": 1798565694
     },
     "pokemon-mega-evolution-pitch-black-build-battle-box": {
      "title": "Pokemon Mega Evolution - Pitch Black Build & Battle Box",
@@ -12247,8 +12256,9 @@
     "pokemon-mega-evolution-phantasmal-flames-pokemon-center-elite-trainer-box-exclusive": {
      "title": "Pokemon Mega Evolution - Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive)",
      "game": "Pokemon",
-     "available": true,
-     "price": 239.99
+     "available": false,
+     "price": 239.99,
+     "unavail_since": 1798565693
     },
     "one-piece-worlds-greatest-card-chase-one-piece-edition-blaster-box": {
      "title": "One Piece WGCC - Worlds Greatest Card Chase - One Piece Edition - Blaster Box",
@@ -12329,7 +12339,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'the-lord-of-the-rings-tales-of-middle-earth-set-booster-box' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13795,12 +13805,18 @@
      "game": "MTG",
      "available": true,
      "price": 160.0
+    },
+    "pitch-black-build-battle-pokemon": {
+     "title": "Pitch Black Build & Battle [Pok\u00e9mon]",
+     "game": "Pokemon",
+     "available": true,
+     "price": 35.0
     }
    },
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -13876,7 +13892,7 @@
      "title": "Pokemon TCG: 30th Anniversary Elite Trainer Box",
      "game": "Pokemon",
      "available": false,
-     "price": 70.01,
+     "price": 86.55,
      "delisted": true,
      "unavail_since": 1798338326
     },
@@ -14717,7 +14733,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: product 'pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -15188,7 +15204,7 @@
      "title": "Pok\u00e9mon TCG: Pitch Black: Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 169.99,
+     "price": 184.99,
      "last_restock_alert": 1797500152
     },
     "pokemon-tcg-pitch-black-booster-bundle": {
@@ -15469,7 +15485,7 @@
      "title": "Pok\u00e9mon TCG: Mega Greninja Ex Premium Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 39.99,
+     "price": 45.99,
      "last_restock_alert": 1790358873,
      "unavail_since": 1790492934
     },
@@ -15553,9 +15569,10 @@
     "one-piece-tcg-the-worlds-strongest-warriors-booster-display": {
      "title": "One Piece TCG: The World's Strongest Warriors: Booster Display",
      "game": "One Piece",
-     "available": true,
-     "price": 264.99,
-     "last_restock_alert": 1796984720
+     "available": false,
+     "price": 209.99,
+     "last_restock_alert": 1796984720,
+     "unavail_since": 1798565690
     },
     "magic-the-gathering-star-trek-play-booster-display": {
      "title": "Magic the Gathering: Star Trek: Play Booster Display",
@@ -15568,7 +15585,7 @@
      "title": "Riftbound TCG: Vendetta: Showdown Decks: Zed Versus Shen",
      "game": "Riftbound",
      "available": false,
-     "price": 34.99,
+     "price": 32.99,
      "last_restock_alert": 1790371651,
      "unavail_since": 1790492942
     },
@@ -15587,9 +15604,9 @@
     "pokemon-tcg-pitch-black-three-pack-blister": {
      "title": "Pok\u00e9mon TCG: Pitch Black: Three-Pack Blister",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 17.99,
-     "unavail_since": 1791381050
+     "last_restock_alert": 1798565695
     },
     "magic-the-gathering-marvel-super-heroes-super-heroes-gift-bundle": {
      "title": "Magic the Gathering: Marvel Super Heroes: Super Heroes Gift Bundle",
@@ -15601,7 +15618,7 @@
      "title": "Pok\u00e9mon TCG: Celebrations Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 572.99
+     "price": 464.99
     },
     "pokemon-tcg-first-partner-illustration-collection-series-1": {
      "title": "Pok\u00e9mon TCG: First Partner Illustration Collection (Series 1)",
@@ -15632,9 +15649,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 224.99,
-     "last_restock_alert": 1798483983
+     "last_restock_alert": 1798483983,
+     "unavail_since": 1798565690
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -15695,16 +15713,15 @@
      "title": "Pok\u00e9mon TCG: Perfect Order: Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 164.99,
+     "price": 169.99,
      "last_restock_alert": 1797393252
     },
     "pokemon-tcg-mega-evolution-booster-display": {
      "title": "Pok\u00e9mon TCG: Mega Evolution: Enhanced Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 274.99,
-     "last_restock_alert": 1792210221,
-     "unavail_since": 1793672641
+     "last_restock_alert": 1798565693
     },
     "pokemon-tcg-terastal-fest-ex-booster-display-japanese": {
      "title": "Pok\u00e9mon TCG: Terastal Fest ex Booster Display (Japanese)",
@@ -15744,7 +15761,7 @@
      "title": "One Piece TCG: Starter Deck: Sabo (ST-35)",
      "game": "One Piece",
      "available": false,
-     "price": 14.99,
+     "price": 11.99,
      "last_restock_alert": 1790371638,
      "unavail_since": 1790399193
     },
@@ -15760,7 +15777,7 @@
      "title": "One Piece TCG: Starter Deck: Charlotte Katakuri (ST-34)",
      "game": "One Piece",
      "available": false,
-     "price": 19.99,
+     "price": 17.99,
      "last_restock_alert": 1790371638,
      "unavail_since": 1790432425
     },
@@ -15768,7 +15785,7 @@
      "title": "One Piece TCG: Starter Deck: Eustass \"Captain\" Kid (ST-36)",
      "game": "One Piece",
      "available": false,
-     "price": 14.99,
+     "price": 11.99,
      "last_restock_alert": 1790371638,
      "unavail_since": 1790399193
     },
@@ -15776,7 +15793,7 @@
      "title": "One Piece TCG: Starter Deck: Kuzani (ST-33)",
      "game": "One Piece",
      "available": false,
-     "price": 14.99,
+     "price": 13.99,
      "last_restock_alert": 1790358870,
      "unavail_since": 1790432425
     },
@@ -15846,7 +15863,7 @@
      "title": "Pok\u00e9mon TCG: Pitch Black: Build and Battle Box",
      "game": "Pokemon",
      "available": true,
-     "price": 35.99
+     "price": 34.99
     },
     "riftbound-league-of-legends-tcg-origins-champion-deck-viktor": {
      "title": "Riftbound TCG: Origins: Champion Deck: Viktor",
@@ -16061,7 +16078,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 119.99,
+     "price": 124.99,
      "last_restock_alert": 1797393252
     },
     "pokemon-tcg-team-rockets-mewtwo-ex-league-battle-deck": {
@@ -16074,7 +16091,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 59.99,
+     "price": 63.99,
      "last_restock_alert": 1797393252
     },
     "magic-the-gathering-the-hobbit-play-booster-display": {
@@ -16128,7 +16145,7 @@
      "title": "Riftbound TCG: Radiance: Booster Display",
      "game": "Riftbound",
      "available": false,
-     "price": 94.99,
+     "price": 90.99,
      "last_restock_alert": 1795125907,
      "unavail_since": 1797148543
     },
@@ -16178,14 +16195,14 @@
      "title": "One Piece TCG: The Dominance of God: Booster Display",
      "game": "One Piece",
      "available": true,
-     "price": 169.99,
+     "price": 159.99,
      "last_restock_alert": 1796984720
     },
     "pokemon-tcg-delta-reign-booster-display": {
      "title": "Pok\u00e9mon TCG: Delta Reign: Booster Display",
      "game": "Pokemon",
      "available": false,
-     "price": 159.99,
+     "price": 179.99,
      "last_restock_alert": 1798271417,
      "unavail_since": 1798325904
     },
@@ -16517,7 +16534,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Battle Deck",
      "game": "Pokemon",
      "available": true,
-     "price": 22.99,
+     "price": 21.99,
      "last_restock_alert": 1797695272
     },
     "riftbound-tcg-radiance-vault-bundle": {
@@ -16689,7 +16706,7 @@
      "unavail_since": 1794366542
     },
     "pokemon-tcg-celebrations-ultra-premium-collection": {
-     "title": "Pokemon TCG: Celebrations Ultra-Premium Collection",
+     "title": "Pok\u00e9mon TCG: Celebrations Ultra-Premium Collection",
      "game": "Pokemon",
      "available": true,
      "price": 964.99
@@ -16890,12 +16907,18 @@
      "available": true,
      "price": 139.99,
      "last_restock_alert": 1798444602
+    },
+    "pokemon-tcg-shrouded-fable-booster-bundle": {
+     "title": "Pok\u00e9mon TCG: Shrouded Fable: Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 49.99
     }
    },
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'magic-the-gathering-nauctis-the-sunken-realm-booster-display' failed: HTTP Error 429: Too Many Requests"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
