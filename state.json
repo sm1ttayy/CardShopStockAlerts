@@ -23511,9 +23511,10 @@
     "pokemon-tcg-mega-evolution-set-2-booster-box-pre-order": {
      "title": "Pokemon TCG Mega Evolution Phantasmal Flames Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 509.95,
-     "last_restock_alert": 1797973208
+     "available": false,
+     "price": 484.45,
+     "last_restock_alert": 1797973208,
+     "unavail_since": 1798508708
     },
     "pokemon-journey-together-half-booster-box-pre-order": {
      "title": "Pokemon: Journey Together - Half Booster Box",
@@ -26393,9 +26394,10 @@
     "pokemon-tcg-charizard-ex-special-collection": {
      "title": "Pokemon TCG: Charizard ex Special Collection",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 56.95,
-     "last_restock_alert": 1798430468
+     "last_restock_alert": 1798430468,
+     "unavail_since": 1798508710
     },
     "mtg-star-trek-commander-deck-landing-party-pre-order": {
      "title": "MTG Star Trek Commander Deck - Landing Party",
@@ -26696,7 +26698,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 29,
    "error_streak": 0,
    "last_error": ""
   },
