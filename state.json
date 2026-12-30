@@ -26755,7 +26755,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
@@ -31649,8 +31649,9 @@
     "perfect-order-pokemon-center-elite-trainer-box": {
      "title": "Perfect Order Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 102.99
+     "available": false,
+     "price": 102.99,
+     "unavail_since": 1798596918
     },
     "white-flare-pokemon-center-elite-trainer-box": {
      "title": "White Flare Pokemon Center Elite Trainer Box",
