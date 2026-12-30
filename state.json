@@ -19629,12 +19629,11 @@
      "price": 144.95
     },
     "first-partner-illustration-collection-series-3": {
-     "title": "First Partner Illustration Collection (Series 3)",
+     "title": "Pokemon First Partner Illustration Collection (Series 3)",
      "game": "Pokemon",
-     "available": false,
-     "price": 21.95,
-     "last_restock_alert": 1793758515,
-     "unavail_since": 1794186624
+     "available": true,
+     "price": 24.95,
+     "last_restock_alert": 1798596404
     },
     "ascended-heroes-premium-poster-collection-mega-lucario": {
      "title": "Ascended Heroes Premium Poster Collection - Mega Lucario",
@@ -26756,7 +26755,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 37,
+   "check_cursor": 20,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34063,9 +34062,9 @@
     "30th-celebration-mini-tin-mew": {
      "title": "30th Celebration Mini Tin [Mew]",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 20.75,
-     "unavail_since": 1798065321
+     "last_restock_alert": 1798596320
     },
     "30th-celebration-classic-collection-pack": {
      "title": "30th Celebration Classic Collection Pack",
@@ -34136,7 +34135,7 @@
      "title": "30th Celebration Mini Tin [Day Pikachu]",
      "game": "Pokemon",
      "available": true,
-     "price": 22.99
+     "price": 20.75
     },
     "delta-reign-elite-trainer-box": {
      "title": "Delta Reign Elite Trainer Box",
