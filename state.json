@@ -5227,7 +5227,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7322,7 +7322,7 @@
      "title": "Pokemon TCG: Mega Evolution - Delta Reign Booster Bundle Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 35.0
+     "price": 37.0
     },
     "75644-lego-one-piece-dorry-vs-broggy": {
      "title": "75644 LEGO One Piece: Dorry vs Broggy",
@@ -16451,9 +16451,10 @@
     "one-piece-tcg-double-pack-set-volume-13": {
      "title": "One Piece TCG: Double Pack Set Volume 13",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 24.99,
-     "last_restock_alert": 1798601149
+     "last_restock_alert": 1798601149,
+     "unavail_since": 1798675020
     },
     "one-piece-tcg-two-legends-booster-display": {
      "title": "One Piece TCG: Two Legends Booster Display [OP-08]",
