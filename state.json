@@ -5152,9 +5152,9 @@
     "mega-evolution-flowing-fists-elite-trainer-box": {
      "title": "[PREORDER] Mega Evolution: Flowing Fists - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 60.0,
-     "unavail_since": 1798565693
+     "last_restock_alert": 1798601150
     },
     "one-piece-the-best-premium-booster-box-prb-01": {
      "title": "One Piece: The Best - Premium Booster Box [PRB-01]",
@@ -14612,9 +14612,8 @@
     "pokemon-tcg-me06-delta-reign-elite-trainer-box": {
      "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 52.99,
-     "unavail_since": 1797246053,
+     "available": true,
+     "price": 59.99,
      "delisted": true
     },
     "pokemon-tcg-30th-anniversary-booster-bundle": {
@@ -15261,10 +15260,9 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 359.99,
-     "last_restock_alert": 1798271417,
-     "unavail_since": 1798325904
+     "last_restock_alert": 1798601150
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -15558,9 +15556,9 @@
     "one-piece-tcg-double-pack-set-volume-12": {
      "title": "One Piece TCG: Double Pack Set: Volume 12",
      "game": "One Piece",
-     "available": false,
-     "price": 11.99,
-     "unavail_since": 1785354456
+     "available": true,
+     "price": 39.99,
+     "last_restock_alert": 1798601149
     },
     "magic-the-gathering-gatecrash-bundle": {
      "title": "Magic the Gathering: Gatecrash: Bundle",
@@ -15670,10 +15668,9 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 224.99,
-     "last_restock_alert": 1798483983,
-     "unavail_since": 1798565690
+     "last_restock_alert": 1798601146
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
@@ -15789,34 +15786,30 @@
     "one-piece-tcg-starter-deck-roronoa-zoro-st-32": {
      "title": "One Piece TCG: Starter Deck: Roronoa Zoro (ST-32)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 24.99,
-     "last_restock_alert": 1790358870,
-     "unavail_since": 1790416553
+     "last_restock_alert": 1798601148
     },
     "one-piece-tcg-starter-deck-charlotte-katakuri-st-34": {
      "title": "One Piece TCG: Starter Deck: Charlotte Katakuri (ST-34)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 17.99,
-     "last_restock_alert": 1790371638,
-     "unavail_since": 1790432425
+     "last_restock_alert": 1798601148
     },
     "one-piece-tcg-starter-deck-eustass-captain-kid-st-36": {
      "title": "One Piece TCG: Starter Deck: Eustass \"Captain\" Kid (ST-36)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 11.99,
-     "last_restock_alert": 1790371638,
-     "unavail_since": 1790399193
+     "last_restock_alert": 1798601148
     },
     "one-piece-tcg-starter-deck-kuzani-st-33": {
      "title": "One Piece TCG: Starter Deck: Kuzani (ST-33)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 13.99,
-     "last_restock_alert": 1790358870,
-     "unavail_since": 1790432425
+     "last_restock_alert": 1798601148
     },
     "one-piece-tcg-uta-starter-deck-st-11": {
      "title": "One Piece TCG: Uta Starter Deck [ST-11]",
@@ -16434,10 +16427,9 @@
     "one-piece-tcg-double-pack-set-volume-13": {
      "title": "One Piece TCG: Double Pack Set Volume 13",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 24.99,
-     "last_restock_alert": 1798483986,
-     "unavail_since": 1798584756
+     "last_restock_alert": 1798601149
     },
     "one-piece-tcg-two-legends-booster-display": {
      "title": "One Piece TCG: Two Legends Booster Display [OP-08]",
@@ -16457,7 +16449,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Ultra Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 279.99,
+     "price": 319.99,
      "last_restock_alert": 1795669732
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection-box": {
