@@ -26520,8 +26520,9 @@
     "mtg-star-trek-commander-deck-landing-party-pre-order": {
      "title": "MTG Star Trek Commander Deck - Landing Party",
      "game": "MTG",
-     "available": true,
-     "price": 69.0
+     "available": false,
+     "price": 69.0,
+     "unavail_since": 1798655716
     },
     "one-piece-gift-collection-one-piece-heroines-pre-order": {
      "title": "One Piece Gift Collection -ONE PIECE Heroines",
@@ -26817,7 +26818,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 30,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
@@ -28311,9 +28312,10 @@
     "pokemon-sv8-5-prismatic-evolutions-elite-trainer-box": {
      "title": "POKEMON SV8.5 PRISMATIC EVOLUTIONS ELITE TRAINER BOX (LIMIT 1)",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 199.95,
-     "last_restock_alert": 1790969719
+     "last_restock_alert": 1790969719,
+     "unavail_since": 1798655710
     },
     "pokemon-sv5-temporal-forces-elite-trainer-box-walking-wake-pre-order": {
      "title": "POKEMON SV5 TEMPORAL FORCES ELITE TRAINER BOX",
