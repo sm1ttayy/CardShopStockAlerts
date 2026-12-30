@@ -21335,10 +21335,9 @@
     "riftbound-league-of-legends-vendetta-vault": {
      "title": "Riftbound: League of Legends - Vendetta Vault",
      "game": "Riftbound",
-     "available": false,
-     "price": 69.95,
-     "delisted": true,
-     "unavail_since": 1792089920
+     "available": true,
+     "price": 39.95,
+     "delisted": true
     },
     "riftbound-league-of-legends-showdown-deck-vendetta-zed-vs-shen": {
      "title": "Riftbound: League of Legends - Showdown Deck - Vendetta Zed vs Shen",
@@ -26818,7 +26817,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 12,
+   "check_cursor": 52,
    "error_streak": 0,
    "last_error": ""
   },
