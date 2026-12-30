@@ -17255,10 +17255,9 @@
     "hob-play-booster-box-moonshot-rips": {
      "title": "The Hobbit Play Booster Box - Moonshot Rips",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 139.99,
-     "delisted": true,
-     "unavail_since": 1796422812
+     "delisted": true
     },
     "chaos-rising-box-moonshot-rips-copy": {
      "title": "Chaos Rising Box - Moonshot Rips",
@@ -26819,7 +26818,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 19,
+   "check_cursor": 59,
    "error_streak": 0,
    "last_error": ""
   },
