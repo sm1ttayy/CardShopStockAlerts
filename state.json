@@ -5227,7 +5227,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 2,
    "error_streak": 0,
    "last_error": ""
   },
@@ -14632,9 +14632,10 @@
     "pokemon-tcg-me06-delta-reign-elite-trainer-box": {
      "title": "Pokemon TCG: ME06 Delta Reign Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 59.99,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1798655431
     },
     "pokemon-tcg-30th-anniversary-booster-bundle": {
      "title": "Pokemon TCG: 30th Anniversary Booster Bundle",
@@ -14745,9 +14746,8 @@
     "pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2": {
      "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night",
      "game": "Pokemon",
-     "available": false,
-     "price": 570.0,
-     "unavail_since": 1798363185,
+     "available": true,
+     "price": 600.0,
      "delisted": true
     },
     "pokemon-tcg-30th-anniversary-battle-deck-set-1": {
