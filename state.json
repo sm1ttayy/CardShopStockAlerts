@@ -26772,9 +26772,10 @@
     "mtg-star-trek-beam-me-up-bundle-pre-order": {
      "title": "MTG Star Trek Beam Me Up Bundle",
      "game": "MTG",
-     "available": true,
+     "available": false,
      "price": 134.95,
-     "last_restock_alert": 1798660513
+     "last_restock_alert": 1798660513,
+     "unavail_since": 1798662013
     },
     "pokemon-scarlet-violet-booster-box-pre-order": {
      "title": "Pok\u00e9mon TCG: Scarlet And Violet Booster Display Box",
@@ -26818,7 +26819,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 5,
+   "check_cursor": 45,
    "error_streak": 0,
    "last_error": ""
   },
