@@ -26746,12 +26746,13 @@
     "mtg-nauctis-the-sunken-realm-booster-display-pre-order": {
      "title": "MTG Nauctis: The Sunken Realm Booster Display (Pre Order)",
      "game": "MTG",
-     "available": true,
-     "price": 157.45
+     "available": false,
+     "price": 157.45,
+     "unavail_since": 1798650012
     }
    },
    "baselined": true,
-   "check_cursor": 14,
+   "check_cursor": 54,
    "error_streak": 0,
    "last_error": ""
   },
