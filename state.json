@@ -2524,9 +2524,10 @@
     "one-piece-booster-box-op10-royal-blood": {
      "title": "One Piece Royal Blood Booster Box [OP10]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 230.0,
-     "last_restock_alert": 1795829399
+     "last_restock_alert": 1795829399,
+     "unavail_since": 1798629032
     },
     "magic-the-gathering-aetherdrift-play-booster-box": {
      "title": "Magic: The Gathering Aetherdrift Collector Booster Box",
@@ -4457,9 +4458,10 @@
     "one-piece-the-worlds-strongest-warriors-booster-box-op-17": {
      "title": "One Piece: The World's Strongest Warriors - Booster Box [OP-17]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 230.0,
-     "last_restock_alert": 1797460817
+     "last_restock_alert": 1797460817,
+     "unavail_since": 1798629032
     },
     "pokemon-mega-evolution-ascended-heroes-collection-larry": {
      "title": "Pokemon - Mega Evolution: Ascended Heroes Collection [Larry]",
@@ -7417,9 +7419,9 @@
     "one-piece-tcg-double-pack-volume-13-set": {
      "title": "One Piece TCG: Double Pack Volume 13 Set",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 61.0,
-     "unavail_since": 1798584754
+     "last_restock_alert": 1798629032
     },
     "one-piece-tcg-the-dominance-of-god-booster-box-op18": {
      "title": "One Piece TCG: The Dominance of God Booster Box (OP18) (SALE)",
@@ -15668,9 +15670,10 @@
     "one-piece-tcg-title-tbd-op-14-booster-display": {
      "title": "One Piece TCG: The Azure Sea's Seven: Booster Display (OP-14)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 224.99,
-     "last_restock_alert": 1798601146
+     "last_restock_alert": 1798601146,
+     "unavail_since": 1798629032
     },
     "one-piece-tcg-carrying-on-his-will-booster-display-op-13": {
      "title": "One Piece TCG: Carrying on His Will: Booster Display [OP-13]",
