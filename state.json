@@ -23854,9 +23854,10 @@
     "league-of-legends-riftbound-tcg-vendetta-vault-pre-order": {
      "title": "League of Legends Riftbound TCG: Vendetta Vault",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 39.95,
-     "last_restock_alert": 1797870012
+     "last_restock_alert": 1797870012,
+     "unavail_since": 1798660810
     },
     "league-of-legends-riftbound-tcg-proving-grounds-box-set-pre-order": {
      "title": "League of Legends Riftbound TCG: Proving Grounds Box Set",
@@ -26587,7 +26588,7 @@
      "title": "MTG - Starter Commander Deck - Set of 5 Decks",
      "game": "MTG",
      "available": true,
-     "price": 199.95,
+     "price": 179.96,
      "last_restock_alert": 1796485309
     },
     "pokemon-tcg-mega-set-6-delta-reign-booster-box-wave-2pre-order": {
@@ -26817,7 +26818,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 7,
    "error_streak": 0,
    "last_error": ""
   },
