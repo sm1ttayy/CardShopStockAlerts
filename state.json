@@ -22839,9 +22839,10 @@
     "pokemon-30th-celebration-battle-deck-umbreon-ex": {
      "title": "Pokemon - 30th Celebration - Battle Deck - Umbreon ex",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 29.95,
-     "last_restock_alert": 1798643712
+     "last_restock_alert": 1798643712,
+     "unavail_since": 1798647019
     },
     "mtg-tarkir-dragonstorm-commander-decks-mardu-surge": {
      "title": "MTG - Tarkir: Dragonstorm - Commander Deck - Mardu Surge",
@@ -26750,7 +26751,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 36,
+   "check_cursor": 17,
    "error_streak": 0,
    "last_error": ""
   },
