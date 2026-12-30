@@ -25645,7 +25645,7 @@
      "title": "MTG - Universes Beyond: Marvel Super Heroes - Commander Deck - Avengers Assemble",
      "game": "MTG",
      "available": true,
-     "price": 89.95
+     "price": 80.96
     },
     "mtg-march-of-the-machine-commander-deck-divine-convocation": {
      "title": "MTG - March of the Machine - Commander Deck - Divine Convocation",
@@ -26818,7 +26818,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 15,
+   "check_cursor": 55,
    "error_streak": 0,
    "last_error": ""
   },
@@ -29647,9 +29647,10 @@
     "pokemon-ninja-spinner-m4-japanese-booster-box": {
      "title": "Pok\u00e9mon Ninja Spinner M4 Japanese Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 49.99,
-     "last_restock_alert": 1788465913
+     "last_restock_alert": 1788465913,
+     "unavail_since": 1798664407
     },
     "pokemon-nihil-zero-m3-japanese-booster-box": {
      "title": "Pok\u00e9mon Nihil Zero M3 Japanese Booster Box",
