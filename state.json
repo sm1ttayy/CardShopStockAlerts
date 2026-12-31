@@ -13853,6 +13853,12 @@
      "game": "Pokemon",
      "available": true,
      "price": 75.0
+    },
+    "crown-zenith-elite-trainer-box": {
+     "title": "Crown Zenith Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 375.0
     }
    },
    "baselined": true,
@@ -15824,9 +15830,10 @@
     "one-piece-tcg-starter-deck-eustass-captain-kid-st-36": {
      "title": "One Piece TCG: Starter Deck: Eustass \"Captain\" Kid (ST-36)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 11.99,
-     "last_restock_alert": 1798601148
+     "last_restock_alert": 1798601148,
+     "unavail_since": 1798726620
     },
     "one-piece-tcg-starter-deck-kuzani-st-33": {
      "title": "One Piece TCG: Starter Deck: Kuzani (ST-33)",
