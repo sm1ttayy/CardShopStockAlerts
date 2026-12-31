@@ -19757,7 +19757,7 @@
      "title": "Star Trek Play Booster Box",
      "game": "MTG",
      "available": true,
-     "price": 114.95,
+     "price": 109.95,
      "last_restock_alert": 1793310032
     },
     "buy-mtg-draconic-destruction-starter-commander-decks": {
@@ -22039,7 +22039,7 @@
      "title": "Pokemon - Storm Emeralda - Japanese Booster Box",
      "game": "Pokemon",
      "available": true,
-     "price": 99.95,
+     "price": 94.95,
      "last_restock_alert": 1796416213
     },
     "pokemon-lost-origin-booster-box": {
@@ -23252,9 +23252,9 @@
     "pokemon-aura-seeker-japanese-booster-box": {
      "title": "Pokemon - Aura Seeker  - Japanese Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 94.95,
-     "unavail_since": 1798079709
+     "available": true,
+     "price": 86.95,
+     "last_restock_alert": 1798675509
     },
     "mtg-starter-commander-deck-grave-danger": {
      "title": "MTG - Starter Commander Deck - Grave Danger",
@@ -24031,9 +24031,9 @@
     "magic-the-gathering-modern-masters-2015-edition-booster-box": {
      "title": "Magic the Gathering Modern Masters 2015 Edition Booster Box",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 499.95,
-     "unavail_since": 1784412916
+     "last_restock_alert": 1798675513
     },
     "magic-the-gathering-outlaws-of-thunder-junction-collector-booster-box-pre-order": {
      "title": "Magic the Gathering: Outlaws of Thunder Junction Collector Booster Box",
@@ -24238,10 +24238,9 @@
     "mtg-magic-the-gathering-foundations-commander-deck-bundle-pre-order": {
      "title": "MTG Magic: The Gathering Foundations Commander Deck Bundle",
      "game": "MTG",
-     "available": false,
-     "price": 161.95,
-     "last_restock_alert": 1796852425,
-     "unavail_since": 1798231815
+     "available": true,
+     "price": 179.95,
+     "last_restock_alert": 1798675514
     },
     "magic-the-gathering-lorwyn-eclipsed-commander-deck-bundle-set-of-2-pre-order": {
      "title": "Magic The Gathering - Lorwyn Eclipsed - Commander Deck Bundle Set Of 2",
@@ -26343,9 +26342,10 @@
     "app-exclusive-league-of-legends-riftbound-tcg-vendetta-booster-box-pre-order": {
      "title": "League of Legends Riftbound TCG: Vendetta Booster Box",
      "game": "Riftbound",
-     "available": true,
+     "available": false,
      "price": 139.95,
-     "last_restock_alert": 1795650312
+     "last_restock_alert": 1795650312,
+     "unavail_since": 1798675511
     },
     "mtg-aetherdrift-commander-decks-set-of-2-pre-order": {
      "title": "MTG - Aetherdrift - Commander Decks - Set of 2",
@@ -26816,10 +26816,16 @@
      "available": false,
      "price": 157.45,
      "unavail_since": 1798650012
+    },
+    "pokemon-tcg-scarlet-and-violet-paradox-rift-elite-trainer-box-pre-order": {
+     "title": "Pokemon TCG Scarlet And Violet Paradox Rift Elite Trainer Box",
+     "game": "Pokemon",
+     "available": true,
+     "price": 209.95
     }
    },
    "baselined": true,
-   "check_cursor": 33,
+   "check_cursor": 11,
    "error_streak": 0,
    "last_error": ""
   },
@@ -30498,7 +30504,7 @@
      "title": "Lorwyn Eclipsed Play Booster Display",
      "game": "Pokemon",
      "available": true,
-     "price": 102.75,
+     "price": 122.75,
      "last_restock_alert": 1788575446
     },
     "secrets-of-strixhaven-play-booster-display": {
@@ -31730,13 +31736,13 @@
      "title": "Pitch Black Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 81.75
+     "price": 79.75
     },
     "chaos-rising-elite-trainer-box": {
      "title": "Chaos Rising Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 74.75
+     "price": 76.75
     },
     "pokemon-go-elite-trainer-box": {
      "title": "Pokemon GO Elite Trainer Box",
@@ -31787,13 +31793,13 @@
      "title": "Prismatic Evolutions Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 95.75
+     "price": 89.99
     },
     "ascended-heroes-booster-bundle": {
      "title": "Ascended Heroes Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 97.75,
+     "price": 89.99,
      "last_restock_alert": 1787961356
     },
     "destined-rivals-booster-bundle": {
@@ -31880,7 +31886,7 @@
      "title": "Pitch Black Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 39.25,
+     "price": 38.25,
      "last_restock_alert": 1789084248
     },
     "riftbound-worlds-bundle-2025": {
@@ -31997,9 +32003,9 @@
     "final-fantasy-scions-spellcraft-commander-deck": {
      "title": "Final Fantasy Scions & Spellcraft Commander Deck",
      "game": "MTG",
-     "available": false,
+     "available": true,
      "price": 57.75,
-     "unavail_since": 1798151422
+     "last_restock_alert": 1798675525
     },
     "trick-or-trade-booster-bundle-40-ct": {
      "title": "Trick or Trade BOOster Bundle (40 ct)",
@@ -32431,9 +32437,10 @@
     "pitch-black-elite-trainer-box-pokemon-center": {
      "title": "Pitch Black Pokemon Center Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 111.99,
-     "last_restock_alert": 1797793821
+     "available": false,
+     "price": 112.75,
+     "last_restock_alert": 1797793821,
+     "unavail_since": 1798675521
     },
     "vendetta-booster-display": {
      "title": "Vendetta Booster Display",
@@ -33134,14 +33141,14 @@
      "title": "White Flare Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 99.75,
+     "price": 93.75,
      "last_restock_alert": 1789592443
     },
     "mega-evolution-booster-bundle": {
      "title": "Mega Evolution Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 68.75
+     "price": 67.25
     },
     "pokemon-celebrations-deluxe-pin-collection-zacian-lv-x": {
      "title": "Celebrations Deluxe Pin Collection [Zacian LV. X]",
@@ -33176,7 +33183,7 @@
      "title": "30th Celebration Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 131.99,
+     "price": 128.99,
      "last_restock_alert": 1796781333
     },
     "30th-celebration-poster-collection-wave-2": {
@@ -33247,7 +33254,7 @@
      "title": "30th Celebration Sylveon ex Box",
      "game": "Pokemon",
      "available": true,
-     "price": 47.49,
+     "price": 46.99,
      "last_restock_alert": 1798158619
     },
     "30th-celebration-ultra-premium-collection-night": {
@@ -33416,7 +33423,7 @@
      "title": "Phantasmal Flames Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 168.49
+     "price": 164.75
     },
     "pokemon-go-tin-snorlax": {
      "title": "Pokemon GO Tin [Snorlax]",
@@ -33532,7 +33539,7 @@
      "title": "Final Fantasy Limit Break Commander Deck",
      "game": "MTG",
      "available": true,
-     "price": 50.75
+     "price": 55.75
     },
     "silver-lance-booster-box": {
      "title": "Silver Lance Booster Box",
@@ -33777,7 +33784,7 @@
      "title": "Foundations Commander Deck - Calling All Angels",
      "game": "MTG",
      "available": true,
-     "price": 44.49
+     "price": 43.99
     },
     "magic-the-gathering-scrappy-survivors-commander-deck": {
      "title": "Scrappy Survivors Commander Deck",
@@ -33877,7 +33884,7 @@
      "title": "Radiance Showdown Decks: Evelynn vs Seraphine",
      "game": "Riftbound",
      "available": true,
-     "price": 19.49
+     "price": 15.49
     },
     "pokemon-go-premier-deck-holder-collectiondragonite-vstar": {
      "title": "Pokemon GO Premier Deck Holder Collection [Dragonite VSTAR]",
@@ -34057,7 +34064,7 @@
      "title": "Star Trek Commander Deck - Federation Fleet",
      "game": "MTG",
      "available": true,
-     "price": 46.25
+     "price": 45.75
     },
     "star-trek-commander-deck-klingon-fury": {
      "title": "Star Trek Commander Deck - Klingon Fury",
@@ -34137,7 +34144,7 @@
      "title": "30th Celebration Classic Collection Pack",
      "game": "Pokemon",
      "available": true,
-     "price": 75.99,
+     "price": 75.25,
      "last_restock_alert": 1797991823
     },
     "pokemon-gyarados-ex-premium-collection": {
@@ -34208,7 +34215,7 @@
      "title": "Delta Reign Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 83.99
+     "price": 79.49
     },
     "pokemon-journey-together-elite-trainer-box": {
      "title": "Journey Together Elite Trainer Box",
@@ -34269,7 +34276,7 @@
      "title": "Delta Reign Booster Bundle",
      "game": "Pokemon",
      "available": true,
-     "price": 44.49
+     "price": 43.75
     },
     "pokemon-darkness-ablaze-elite-trainer-box": {
      "title": "Darkness Ablaze Elite Trainer Box",
