@@ -24806,9 +24806,10 @@
     "wave-2-pre-order-pokemon-sword-and-shield-5-battle-styles-booster-box-end-of-april": {
      "title": "Pokemon Sword And Shield battle styles- Booster Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 394.2,
-     "last_restock_alert": 1788900608
+     "last_restock_alert": 1788900608,
+     "unavail_since": 1798755006
     },
     "pokemon-30th-celebration-booster-bundle-pre-order": {
      "title": "Pokemon 30th Celebration Booster Bundle",
@@ -26841,7 +26842,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 60,
+   "check_cursor": 35,
    "error_streak": 0,
    "last_error": ""
   },
