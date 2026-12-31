@@ -24443,11 +24443,11 @@
      "last_restock_alert": 1787604328
     },
     "pokemon-tcg-mega-set-5-booster-box-pre-order": {
-     "title": "Pokemon TCG Mega Set 6 Delta Reign Booster Box (Pre Order)",
+     "title": "Pokemon TCG Mega Set 6 Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 349.95,
-     "unavail_since": 1784083348
+     "available": true,
+     "price": 239.95,
+     "last_restock_alert": 1798752606
     },
     "pokemon-tcg-scarlet-violet-twilight-masquerade-elite-trainer-box-pre-order": {
      "title": "Pokemon TCG: Scarlet & Violet - Twilight Masquerade Elite Trainer Box",
@@ -26840,7 +26840,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 60,
+   "check_cursor": 37,
    "error_streak": 0,
    "last_error": ""
   },
