@@ -1210,33 +1210,31 @@
     "one-piece-tcg-starter-deck-green-roronoa-zoro-st-32": {
      "title": "One Piece TCG: Starter Deck Green - Roronoa Zoro (ST-32)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 14.99,
-     "last_restock_alert": 1788810646,
-     "unavail_since": 1798584755
+     "last_restock_alert": 1798750649
     },
     "one-piece-tcg-starter-deck-red-black-sabo-st-35": {
      "title": "One Piece TCG: Starter Deck Red/Black - Sabo (ST-35)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 10.99,
-     "last_restock_alert": 1797460818
+     "last_restock_alert": 1797460818,
+     "unavail_since": 1798750649
     },
     "one-piece-tcg-starter-deck-blue-kuzan-st-33": {
      "title": "One Piece TCG: Starter Deck Blue - Kuzan (ST-33)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 14.99,
-     "last_restock_alert": 1797460818,
-     "unavail_since": 1797500150
+     "last_restock_alert": 1798750649
     },
     "one-piece-tcg-starter-deck-red-monkey-d-luffy-st-31": {
      "title": "One Piece TCG: Starter Deck Red - Monkey.D.Luffy (ST-31)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 18.99,
-     "last_restock_alert": 1787875014,
-     "unavail_since": 1787915521
+     "last_restock_alert": 1798750649
     },
     "one-piece-tcg-starter-deck-yellow-eustass-captain-kid-st-36": {
      "title": "One Piece TCG: Starter Deck Yellow - Eustass Captain Kid (ST-36)",
@@ -1249,10 +1247,9 @@
     "one-piece-tcg-starter-deck-purple-charlotte-katakuri-st-34": {
      "title": "One Piece TCG: Starter Deck Purple - Charlotte Katakuri (ST-34)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 17.99,
-     "last_restock_alert": 1788810646,
-     "unavail_since": 1789817822
+     "last_restock_alert": 1798750649
     },
     "magic-the-gathering-amonkhet-booster-box": {
      "title": "Magic: the Gathering: Amonkhet - Booster Box",
@@ -1836,10 +1833,9 @@
     "one-piece-tcg-op-18-the-dominance-of-god-display-box-english": {
      "title": "One Piece TCG: [OP-18] The Dominance of God - Display Box [English]",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 156.66,
-     "last_restock_alert": 1797434162,
-     "unavail_since": 1798021322
+     "last_restock_alert": 1798750648
     },
     "pokemon-tcg-scarlet-violet-10-5-unova-poster-collection": {
      "title": "Pokemon TCG: Scarlet & Violet 10.5: Unova Poster Collection",
@@ -1996,7 +1992,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'one-piece-tcg-gift-collection-heroines' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -2040,7 +2036,7 @@
      "title": "Pokemon - Mega Evolution: Ascended Heroes Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 130.0,
+     "price": 140.0,
      "last_restock_alert": 1784918947
     },
     "mega-evolution-ascended-heroes-booster-bundle": {
@@ -4205,7 +4201,7 @@
      "title": "Mega Evolution: Pitch Black - Elite Trainer Box",
      "game": "Pokemon",
      "available": true,
-     "price": 70.0
+     "price": 75.0
     },
     "mega-evolution-elite-trainer-box-lucario": {
      "title": "Mega Evolution Elite Trainer Box [Lucario]",
@@ -5030,9 +5026,10 @@
     "mega-evolution-delta-reign-elite-trainer-box": {
      "title": "Mega Evolution: Delta Reign - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 69.0,
-     "last_restock_alert": 1797500152
+     "last_restock_alert": 1797500152,
+     "unavail_since": 1798750651
     },
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon: 30th Celebration - Booster Bundle",
@@ -5228,9 +5225,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 40,
+   "check_cursor": 38,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'scarlet-violet-prismatic-evolutions-elite-trainer-box' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -7565,7 +7562,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10370,7 +10367,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12362,7 +12359,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13864,7 +13861,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -14784,7 +14781,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: sweep page 1 failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -16901,9 +16898,10 @@
     "one-piece-tcg-illustration-box-volume-9": {
      "title": "One Piece TCG: Illustration Box: Volume 9",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 37.99,
-     "last_restock_alert": 1798696772
+     "last_restock_alert": 1798696772,
+     "unavail_since": 1798750650
     },
     "one-piece-tcg-the-desert-princess-starter-deck": {
      "title": "One Piece TCG: The Desert Princess: Starter Deck",
@@ -17008,7 +17006,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'magic-the-gathering-marvel-super-heroes-play-booster-display' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
