@@ -20579,9 +20579,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 31,
+   "check_cursor": 30,
    "error_streak": 0,
-   "last_error": "Geekery Games: product 'pokemon-me05-pitch-black-elite-trainer-box' failed: HTTP Error 403: Forbidden"
+   "last_error": "Geekery Games: product 'pokemon-30th-ultra-premium-collection-night' failed: HTTP Error 429: Too Many Requests"
   },
   "https://store.401games.ca": {
    "products": {
@@ -23494,9 +23494,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 35,
+   "check_cursor": 29,
    "error_streak": 0,
-   "last_error": "401 Games: product 'pokemon-30th-celebration-knock-out-collection' failed: HTTP Error 403: Forbidden"
+   "last_error": "401 Games: product 'one-piece-card-game-starter-deck-st33-blue-kuzan' failed: HTTP Error 429: Too Many Requests"
   },
   "https://hobbiesville.com": {
    "products": {
@@ -26834,9 +26834,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 18,
+   "check_cursor": 58,
    "error_streak": 0,
-   "last_error": "Hobbiesville: product 'mtg-modern-horizons-3-english-play-booster-box-pre-order' failed: HTTP Error 403: Forbidden"
+   "last_error": "Hobbiesville: product 'pokemon-30th-celebration-poster-collection-pre-order' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.fusiongamingonline.com": {
    "products": {
@@ -34379,7 +34379,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": "Common Lands: product 'core-set-2019-booster-box' failed: HTTP Error 403: Forbidden"
+   "last_error": "Common Lands: product 'core-set-2019-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -35901,7 +35901,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-draft-night-pre-order' failed: HTTP Error 403: Forbidden",
+   "last_error": "",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -36721,7 +36721,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "Saga Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 403: Forbidden",
+   "last_error": " Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 429: Too Many Requests",
    "check_cursor": 0
   }
  }
