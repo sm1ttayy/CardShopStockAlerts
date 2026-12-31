@@ -4230,9 +4230,10 @@
     "scarlet-violet-prismatic-evolutions-elite-trainer-box": {
      "title": "Scarlet & Violet: Prismatic Evolutions - Elite Trainer Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 130.0,
-     "last_restock_alert": 1796322577
+     "available": false,
+     "price": 147.0,
+     "last_restock_alert": 1796322577,
+     "unavail_since": 1798696773
     },
     "scarlet-violet-surging-sparks-elite-trainer-box": {
      "title": "Scarlet & Violet: Surging Sparks - Elite Trainer Box",
@@ -7340,7 +7341,7 @@
      "title": "Pokemon TCG: Mega Evolution - Delta Reign Elite Trainer Box (SALE)",
      "game": "Pokemon",
      "available": true,
-     "price": 60.0
+     "price": 75.0
     },
     "pokemon-tcg-30th-celebration-ditto-premium-collection-box-sale": {
      "title": "Pokemon TCG: 30th Celebration Ditto Premium Collection Box (SALE)",
@@ -11889,9 +11890,9 @@
     "pokemon-30th-celebration-ultra-premium-collection": {
      "title": "Pokemon 30th Celebration - Ultra-Premium Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 299.99,
-     "unavail_since": 1798047024
+     "last_restock_alert": 1798696773
     },
     "magic-the-gathering-marvel-super-heroes-play-booster-box-mtg": {
      "title": "Magic: The Gathering - Marvel Super Heroes Play Booster Box",
@@ -14746,9 +14747,10 @@
     "pokemon-tcg-30th-anniversary-ultra-premium-collection-set-of-day-and-night-2": {
      "title": "Pokemon TCG: 30th Anniversary Ultra Premium Collection - Set of Day and Night",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 600.0,
-     "delisted": true
+     "delisted": true,
+     "unavail_since": 1798696773
     },
     "pokemon-tcg-30th-anniversary-battle-deck-set-1": {
      "title": "Pokemon TCG: 30th Anniversary Battle Deck Set",
@@ -15722,7 +15724,7 @@
      "title": "Pok\u00e9mon TCG: Brilliant Stars: Elite Trainer Box Pok\u00e9mon Center",
      "game": "Pokemon",
      "available": true,
-     "price": 226.99,
+     "price": 239.99,
      "last_restock_alert": 1788612530
     },
     "pokemon-tcg-pokemon-go-pokemon-center-elite-trainer-box-plus": {
@@ -15794,18 +15796,16 @@
     "one-piece-tcg-starter-deck-monkey-d-luffy-st-31": {
      "title": "One Piece TCG: Starter Deck: Monkey.D.Luffy (ST-31)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 19.99,
-     "last_restock_alert": 1790371638,
-     "unavail_since": 1790399193
+     "last_restock_alert": 1798696771
     },
     "one-piece-tcg-starter-deck-sabo-st-35": {
      "title": "One Piece TCG: Starter Deck: Sabo (ST-35)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 11.99,
-     "last_restock_alert": 1790371638,
-     "unavail_since": 1790399193
+     "last_restock_alert": 1798696771
     },
     "one-piece-tcg-starter-deck-roronoa-zoro-st-32": {
      "title": "One Piece TCG: Starter Deck: Roronoa Zoro (ST-32)",
@@ -15922,10 +15922,9 @@
     "pokemon-tcg-journey-together-elite-trainer-box": {
      "title": "Pok\u00e9mon TCG: Mega Evolution: Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 119.99,
-     "last_restock_alert": 1790371682,
-     "unavail_since": 1790783427
+     "last_restock_alert": 1798696774
     },
     "pokemon-tcg-pokemon-day-2026-collection": {
      "title": "Pok\u00e9mon TCG: Pokemon Day 2026 Collection",
@@ -16451,10 +16450,9 @@
     "one-piece-tcg-double-pack-set-volume-13": {
      "title": "One Piece TCG: Double Pack Set Volume 13",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 24.99,
-     "last_restock_alert": 1798601149,
-     "unavail_since": 1798675020
+     "last_restock_alert": 1798696772
     },
     "one-piece-tcg-two-legends-booster-display": {
      "title": "One Piece TCG: Two Legends Booster Display [OP-08]",
@@ -16781,9 +16779,10 @@
     "pokemon-tcg-surging-sparks-booster-display": {
      "title": "Pok\u00e9mon TCG: Surging Sparks Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 289.99,
-     "last_restock_alert": 1797393252
+     "last_restock_alert": 1797393252,
+     "unavail_since": 1798696773
     },
     "one-piece-tcg-english-version-2nd-anniversary-set": {
      "title": "One Piece TCG: 2nd Anniversary Set (English)",
@@ -16888,16 +16887,16 @@
     "one-piece-tcg-illustration-box-volume-10": {
      "title": "One Piece TCG: Illustration Box: Volume 10",
      "game": "One Piece",
-     "available": false,
-     "price": 22.99,
-     "unavail_since": 1797101909
+     "available": true,
+     "price": 37.99,
+     "last_restock_alert": 1798696773
     },
     "one-piece-tcg-illustration-box-volume-9": {
      "title": "One Piece TCG: Illustration Box: Volume 9",
      "game": "One Piece",
-     "available": false,
-     "price": 22.99,
-     "unavail_since": 1797101909
+     "available": true,
+     "price": 37.99,
+     "last_restock_alert": 1798696772
     },
     "one-piece-tcg-the-desert-princess-starter-deck": {
      "title": "One Piece TCG: The Desert Princess: Starter Deck",
@@ -16987,9 +16986,9 @@
     "pokemon-tcg-paldea-evolved-booster-display": {
      "title": "Pok\u00e9mon TCG: Scarlet & Violet: Paldea Evolved: Booster Display",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 449.99,
-     "unavail_since": 1798650506
+     "last_restock_alert": 1798696773
     },
     "one-piece-tcg-east-blue-extra-booster-display": {
      "title": "One Piece TCG: East Blue: Extra Booster Display",
