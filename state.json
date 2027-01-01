@@ -17564,7 +17564,8 @@
      "game": "MTG",
      "available": false,
      "price": 99.99,
-     "unavail_since": 1797865818
+     "unavail_since": 1797865818,
+     "delisted": true
     },
     "merry-moonshot-pokemon-holiday-mega-bundle": {
      "title": "(Best) Merry Moonshot Pokemon Holiday Mega Bundle",
@@ -24469,7 +24470,7 @@
      "title": "Pokemon Mega Venusaur ex Premium Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 94.95,
+     "price": 99.95,
      "last_restock_alert": 1787961323,
      "unavail_since": 1796851814
     },
@@ -26852,7 +26853,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 4,
+   "check_cursor": 44,
    "error_streak": 0,
    "last_error": ""
   },
