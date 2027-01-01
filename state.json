@@ -1935,10 +1935,9 @@
     "riftbound-tcg-league-of-legends-gift-of-the-rift-bundle": {
      "title": "Riftbound TCG: League of Legends: Gift of the Rift Bundle",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 97.22,
-     "last_restock_alert": 1798080174,
-     "unavail_since": 1798565695
+     "last_restock_alert": 1798768255
     },
     "magic-the-gathering-nauctis-the-sunken-realm-booster-display-box": {
      "title": "Magic: The Gathering | Nauctis: The Sunken Realm - Booster Display Box (Pre-Order)",
@@ -2063,18 +2062,16 @@
     "riftbound-league-of-legends-tcg-spiritforged-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Spiritforged Booster Box Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 165.0,
-     "last_restock_alert": 1797692608,
-     "unavail_since": 1798080174
+     "last_restock_alert": 1798768254
     },
     "riftbound-league-of-legends-tcg-unleashed-booster-box-display": {
      "title": "Riftbound: League of Legends TCG - Unleashed Booster Box Display",
      "game": "Riftbound",
-     "available": false,
+     "available": true,
      "price": 155.0,
-     "last_restock_alert": 1797500154,
-     "unavail_since": 1798021327
+     "last_restock_alert": 1798768254
     },
     "riftbound-league-of-legends-tcg-vendetta-booster-box": {
      "title": "Riftbound: League of Legends TCG - Vendetta Booster Box",
@@ -2457,10 +2454,9 @@
     "one-piece-carrying-on-his-will-booster-box-op-13": {
      "title": "One Piece Carrying On His Will Booster Box [OP-13]",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 380.0,
-     "last_restock_alert": 1797995670,
-     "unavail_since": 1798104523
+     "last_restock_alert": 1798768249
     },
     "magic-the-gathering-universes-beyond-avatar-the-last-airbender-play-booster-box": {
      "title": "Magic: The Gathering - Universes Beyond - Avatar: The Last Airbender Play Booster Box",
@@ -4226,18 +4222,16 @@
     "scarlet-violet-prismatic-evolutions-elite-trainer-box": {
      "title": "Scarlet & Violet: Prismatic Evolutions - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 147.0,
-     "last_restock_alert": 1796322577,
-     "unavail_since": 1798696773
+     "last_restock_alert": 1798768252
     },
     "scarlet-violet-surging-sparks-elite-trainer-box": {
      "title": "Scarlet & Violet: Surging Sparks - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 149.0,
-     "last_restock_alert": 1790096497,
-     "unavail_since": 1798405032
+     "last_restock_alert": 1798768252
     },
     "mega-evolution-chaos-rising-elite-trainer-box": {
      "title": "Mega Evolution: Chaos Rising - Elite Trainer Box",
@@ -4458,10 +4452,9 @@
     "one-piece-the-worlds-strongest-warriors-booster-box-op-17": {
      "title": "One Piece: The World's Strongest Warriors - Booster Box [OP-17]",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 230.0,
-     "last_restock_alert": 1797460817,
-     "unavail_since": 1798629032
+     "last_restock_alert": 1798768249
     },
     "pokemon-mega-evolution-ascended-heroes-collection-larry": {
      "title": "Pokemon - Mega Evolution: Ascended Heroes Collection [Larry]",
@@ -5026,10 +5019,9 @@
     "mega-evolution-delta-reign-elite-trainer-box": {
      "title": "Mega Evolution: Delta Reign - Elite Trainer Box",
      "game": "Pokemon",
-     "available": false,
-     "price": 69.0,
-     "last_restock_alert": 1797500152,
-     "unavail_since": 1798750651
+     "available": true,
+     "price": 75.0,
+     "last_restock_alert": 1798768252
     },
     "pokemon-30th-celebration-booster-bundle": {
      "title": "Pok\u00e9mon: 30th Celebration - Booster Bundle",
@@ -5201,14 +5193,14 @@
      "title": "Pok\u00e9mon: 30th Celebration - Ditto Premium Collection",
      "game": "Pokemon",
      "available": true,
-     "price": 77.0
+     "price": 86.0
     },
     "pokemon-30th-celebration-ultra-premium-collection-night": {
      "title": "Pok\u00e9mon: 30th Celebration - Ultra Premium Collection [Night]",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 340.0,
-     "unavail_since": 1798163688
+     "last_restock_alert": 1798768253
     },
     "magic-the-gathering-reality-fracture-booster-box": {
      "title": "Magic: The Gathering - Reality Fracture Play Booster Box",
@@ -5225,7 +5217,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 38,
+   "check_cursor": 0,
    "error_streak": 0,
    "last_error": ""
   },
@@ -7557,6 +7549,12 @@
      "game": "One Piece",
      "available": true,
      "price": 26.0
+    },
+    "pokemon-tcg-30th-celebration-ex-tin-sylveon-ex": {
+     "title": "Pokemon TCG: 30th Celebration EX Tin (Sylveon EX) (International) (SALE)",
+     "game": "Pokemon",
+     "available": true,
+     "price": 45.0
     }
    },
    "baselined": true,
@@ -9284,8 +9282,9 @@
     "pokemon-mega-evolution-pitch-black-booster-6-box-case": {
      "title": "Pokemon Mega Evolution Pitch Black Booster 6-Box Case",
      "game": "Pokemon",
-     "available": true,
-     "price": 1019.75
+     "available": false,
+     "price": 1019.75,
+     "unavail_since": 1798768254
     },
     "pokemon-mega-evolution-pitch-black-elite-trainer-10-box-case": {
      "title": "Pokemon Mega Evolution Pitch Black Elite Trainer 10-Box Case",
@@ -10354,8 +10353,9 @@
     "pokemon-30th-celebration-tin": {
      "title": "Pokemon 30th Celebration Tin",
      "game": "Pokemon",
-     "available": true,
-     "price": 49.75
+     "available": false,
+     "price": 49.75,
+     "unavail_since": 1798768254
     },
     "pokemon-unova-heavy-hitters-premium-collection-box": {
      "title": "Pokemon Unova Heavy Hitters Premium Collection Box",
@@ -11871,10 +11871,9 @@
     "pokemon-30th-celebration-ex-box": {
      "title": "Pokemon 30th Celebration - EX Box",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 44.99,
-     "last_restock_alert": 1791161078,
-     "unavail_since": 1797695272
+     "last_restock_alert": 1798768254
     },
     "pokemon-30th-celebration-elite-trainer-box": {
      "title": "Pokemon 30th Celebration - Elite Trainer Box",
@@ -12282,8 +12281,9 @@
     "pokemon-scarlet-violet-charizard-ex-special-collection-releases-friday-6-27": {
      "title": "Pokemon Scarlet & Violet - Charizard ex Special Collection",
      "game": "Pokemon",
-     "available": true,
-     "price": 42.99
+     "available": false,
+     "price": 42.99,
+     "unavail_since": 1798768254
     },
     "the-charizard-ex-super-premium-collection": {
      "title": "Pokemon TCG: Charizard ex Super-Premium Collection",
@@ -14765,7 +14765,7 @@
      "title": "Pokemon TCG: 30th Anniversary Poster Collection Box",
      "game": "Pokemon",
      "available": false,
-     "price": 18.99,
+     "price": 19.99,
      "unavail_since": 1798389058,
      "delisted": true
     },
@@ -14937,10 +14937,9 @@
     "pokemon-tcg-ascended-heroes-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Ascended Heroes: Booster Bundle",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 95.99,
-     "last_restock_alert": 1784805801,
-     "unavail_since": 1785267916
+     "last_restock_alert": 1798768253
     },
     "pokemon-tcg-prismatic-evolutions-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Prismatic Evolutions: Booster Bundle",
@@ -14952,10 +14951,9 @@
     "pokemon-tcg-destined-rivals-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Bundle",
      "game": "Pokemon",
-     "available": false,
-     "price": 64.99,
-     "last_restock_alert": 1788271982,
-     "unavail_since": 1791237426
+     "available": true,
+     "price": 70.99,
+     "last_restock_alert": 1798768253
     },
     "pokemon-tcg-crown-zenith-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Crown Zenith: Booster Bundle",
@@ -14976,7 +14974,7 @@
      "title": "Riftbound TCG: Spiritforged: Booster Display",
      "game": "Riftbound",
      "available": false,
-     "price": 174.99,
+     "price": 159.99,
      "unavail_since": 1784083329
     },
     "riftbound-tcg-spiritforged-champion-deck-fiora": {
@@ -15273,16 +15271,15 @@
     "riftbound-tcg-vendetta-the-vendetta-vault": {
      "title": "Riftbound TCG: Vendetta: Vault",
      "game": "Riftbound",
-     "available": false,
-     "price": 34.99,
-     "last_restock_alert": 1795125907,
-     "unavail_since": 1797148544
+     "available": true,
+     "price": 41.99,
+     "last_restock_alert": 1798768255
     },
     "riftbound-tcg-vendetta-booster-display": {
      "title": "Riftbound TCG: Vendetta: Booster Display",
      "game": "Riftbound",
      "available": false,
-     "price": 119.99,
+     "price": 104.99,
      "unavail_since": 1784083329
     },
     "pokemon-tcg-destined-rivals-booster-display": {
@@ -15827,10 +15824,9 @@
     "one-piece-tcg-starter-deck-eustass-captain-kid-st-36": {
      "title": "One Piece TCG: Starter Deck: Eustass \"Captain\" Kid (ST-36)",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 11.99,
-     "last_restock_alert": 1798601148,
-     "unavail_since": 1798726620
+     "last_restock_alert": 1798768250
     },
     "one-piece-tcg-starter-deck-kuzani-st-33": {
      "title": "One Piece TCG: Starter Deck: Kuzani (ST-33)",
@@ -16490,7 +16486,7 @@
      "title": "Riftbound TCG: Origins: Booster Display",
      "game": "Riftbound",
      "available": false,
-     "price": 124.99,
+     "price": 144.99,
      "last_restock_alert": 1798163690,
      "unavail_since": 1798188748
     },
@@ -16582,7 +16578,7 @@
      "title": "Riftbound TCG: Radiance: Vault",
      "game": "Riftbound",
      "available": false,
-     "price": 29.99,
+     "price": 32.99,
      "last_restock_alert": 1795125907,
      "unavail_since": 1797148544
     },
@@ -16742,9 +16738,9 @@
     "pokemon-tcg-combined-powers-premium-collection": {
      "title": "Pok\u00e9mon TCG: Combined Powers Premium Collection",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 119.99,
-     "unavail_since": 1794366542
+     "last_restock_alert": 1798768253
     },
     "pokemon-tcg-celebrations-ultra-premium-collection": {
      "title": "Pok\u00e9mon TCG: Celebrations Ultra-Premium Collection",
@@ -16755,9 +16751,9 @@
     "pokemon-tcg-30th-celebration-ex-tin": {
      "title": "Pok\u00e9mon TCG: 30th Celebration: ex Tin",
      "game": "Pokemon",
-     "available": false,
+     "available": true,
      "price": 49.99,
-     "unavail_since": 1794366543
+     "last_restock_alert": 1798768254
     },
     "pokemon-tcg-black-bolt-booster-bundle": {
      "title": "Pok\u00e9mon TCG: Black Bolt: Booster Bundle",
@@ -16898,10 +16894,9 @@
     "one-piece-tcg-illustration-box-volume-9": {
      "title": "One Piece TCG: Illustration Box: Volume 9",
      "game": "One Piece",
-     "available": false,
+     "available": true,
      "price": 37.99,
-     "last_restock_alert": 1798696772,
-     "unavail_since": 1798750650
+     "last_restock_alert": 1798768252
     },
     "one-piece-tcg-the-desert-princess-starter-deck": {
      "title": "One Piece TCG: The Desert Princess: Starter Deck",
@@ -17001,6 +16996,18 @@
      "available": false,
      "price": 119.76,
      "unavail_since": 1798650506
+    },
+    "pokemon-tcg-mega-evolution-booster-bundle": {
+     "title": "Pok\u00e9mon TCG: Mega Evolution: Booster Bundle",
+     "game": "Pokemon",
+     "available": true,
+     "price": 66.99
+    },
+    "pokemon-tcg-terapagos-ex-ultra-premium-collection": {
+     "title": "Pok\u00e9mon TCG: Terapagos ex Ultra-Premium Collection",
+     "game": "Pokemon",
+     "available": true,
+     "price": 245.99
     }
    },
    "baselined": true,
