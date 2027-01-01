@@ -1991,7 +1991,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": "Gamers Guild AZ: product 'one-piece-tcg-gift-collection-heroines' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -2454,9 +2454,10 @@
     "one-piece-carrying-on-his-will-booster-box-op-13": {
      "title": "One Piece Carrying On His Will Booster Box [OP-13]",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 380.0,
-     "last_restock_alert": 1798768249
+     "last_restock_alert": 1798768249,
+     "unavail_since": 1798844134
     },
     "magic-the-gathering-universes-beyond-avatar-the-last-airbender-play-booster-box": {
      "title": "Magic: The Gathering - Universes Beyond - Avatar: The Last Airbender Play Booster Box",
@@ -5217,9 +5218,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 28,
+   "check_cursor": 26,
    "error_streak": 0,
-   "last_error": "Stomping Grounds TCG: product 'pre-order-march-of-the-machine-the-aftermath-epilogue-booster-display' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://skyboxct.com": {
    "products": {
@@ -7560,7 +7561,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Skybox CT: product 'riftbound-tcg-league-of-legends-booster-box-pre-order' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10367,7 +10368,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12359,7 +12360,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Cash Cards Unlimited: product 'wilds-of-eldraine-set-booster-box' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://www.gamersgauntlet.net": {
    "products": {
@@ -13165,9 +13166,10 @@
     "the-worlds-strongest-warriors-booster-box-op-17-one-piece-08-21": {
      "title": "The World's Strongest Warriors Booster Box OP-17 [One Piece] (08/21)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 210.0,
-     "last_restock_alert": 1798063607
+     "last_restock_alert": 1798063607,
+     "unavail_since": 1798844135
     },
     "starter-deck-st-34-one-piece-07-31": {
      "title": "Starter Deck ST-34 PURPLE Charlotte Katakuri [One Piece] (07/31)",
@@ -13861,7 +13863,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://safari-zone.com": {
    "products": {
@@ -14781,7 +14783,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": "Safari Zone: search 'magic bundle' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://zulusgames.com": {
    "products": {
@@ -15796,16 +15798,18 @@
     "one-piece-tcg-starter-deck-monkey-d-luffy-st-31": {
      "title": "One Piece TCG: Starter Deck: Monkey.D.Luffy (ST-31)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 19.99,
-     "last_restock_alert": 1798696771
+     "last_restock_alert": 1798696771,
+     "unavail_since": 1798844135
     },
     "one-piece-tcg-starter-deck-sabo-st-35": {
      "title": "One Piece TCG: Starter Deck: Sabo (ST-35)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 11.99,
-     "last_restock_alert": 1798696771
+     "last_restock_alert": 1798696771,
+     "unavail_since": 1798844135
     },
     "one-piece-tcg-starter-deck-roronoa-zoro-st-32": {
      "title": "One Piece TCG: Starter Deck: Roronoa Zoro (ST-32)",
@@ -15831,9 +15835,10 @@
     "one-piece-tcg-starter-deck-kuzani-st-33": {
      "title": "One Piece TCG: Starter Deck: Kuzani (ST-33)",
      "game": "One Piece",
-     "available": true,
+     "available": false,
      "price": 13.99,
-     "last_restock_alert": 1798601148
+     "last_restock_alert": 1798601148,
+     "unavail_since": 1798844135
     },
     "one-piece-tcg-uta-starter-deck-st-11": {
      "title": "One Piece TCG: Uta Starter Deck [ST-11]",
@@ -17013,7 +17018,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": "Zulu's Games: product 'magic-the-gathering-marvel-super-heroes-play-booster-display' failed: HTTP Error 403: Forbidden"
+   "last_error": ""
   },
   "https://moonshotgamestore.com": {
    "products": {
