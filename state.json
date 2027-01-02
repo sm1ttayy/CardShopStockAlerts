@@ -20281,8 +20281,9 @@
     "pokemon-me06-delta-reign-booster-box": {
      "title": "Pokemon ME06 Delta Reign Booster Box",
      "game": "Pokemon",
-     "available": true,
-     "price": 179.95
+     "available": false,
+     "price": 179.95,
+     "unavail_since": 1798909510
     },
     "pokemon-me06-delta-reign-booster-bundle": {
      "title": "Pokemon ME06 Delta Reign Booster Bundle",
@@ -26896,7 +26897,7 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 48,
    "error_streak": 0,
    "last_error": ""
   },
@@ -34229,7 +34230,7 @@
      "title": "Gyarados ex Premium Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 149.75,
+     "price": 140.99,
      "unavail_since": 1798494019
     },
     "teenage-mutant-ninja-turtles-pizza-bundle": {
