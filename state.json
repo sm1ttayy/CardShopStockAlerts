@@ -17777,7 +17777,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Moonshot Games: search 'magic bundle' failed: HTTP Error 403: Forbidden"
   },
   "https://superanimestore.com": {
    "products": {
@@ -18851,7 +18851,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Super Anime Store: product 'pokemon-trading-card-game-delta-reign-elite-trainer-box-me06-delta-reign-dlr' failed: HTTP Error 403: Forbidden"
   },
   "https://geekerygames.com": {
    "products": {
@@ -20626,9 +20626,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 2,
+   "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Geekery Games: product 'scarlet-violet-build-battle-stadium' failed: HTTP Error 403: Forbidden"
   },
   "https://store.401games.ca": {
    "products": {
@@ -23545,9 +23545,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 0,
+   "check_cursor": 40,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "401 Games: product 'pokemon-30th-celebration-tin-sylveon-ex' failed: HTTP Error 403: Forbidden"
   },
   "https://hobbiesville.com": {
    "products": {
@@ -26898,9 +26898,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 8,
+   "check_cursor": 48,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Hobbiesville: product 'pokemon-30th-celebration-booster-bundle-pre-order' failed: HTTP Error 403: Forbidden"
   },
   "https://www.fusiongamingonline.com": {
    "products": {
@@ -28228,7 +28228,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Fusion Gaming Online: product 'sword-shield-battle-styles-booster-box' failed: HTTP Error 403: Forbidden"
   },
   "https://exorgames.com": {
    "products": {
@@ -29707,7 +29707,7 @@
    "baselined": true,
    "check_cursor": 1,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Exor Games: product 'mtg-tarkir-dragonstorm-play-booster-box' failed: HTTP Error 403: Forbidden"
   },
   "https://pokerand.net": {
    "products": {
@@ -30487,7 +30487,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "PokeRand: product 'pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box' failed: HTTP Error 403: Forbidden"
   },
   "https://common-lands.com": {
    "products": {
@@ -34451,7 +34451,7 @@
    "baselined": true,
    "check_cursor": 5,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Common Lands: product 'core-set-2019-booster-box' failed: HTTP Error 403: Forbidden"
   },
   "https://www.undiscoveredrealm.com": {
    "products": {
@@ -35974,7 +35974,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "",
+   "last_error": "Undiscovered Realm: product 'magic-the-gathering-star-trek-draft-night-pre-order' failed: HTTP Error 403: Forbidden",
    "check_cursor": 4
   },
   "https://sagaconcepts.com": {
@@ -36795,7 +36795,7 @@
    },
    "baselined": true,
    "error_streak": 0,
-   "last_error": "",
+   "last_error": "Saga Concepts: product 'the-op-usaopoly-monopoly-one-piece-edition-board-game-official-licensed-manga-anime-usa-mn113-879' failed: HTTP Error 403: Forbidden",
    "check_cursor": 0
   }
  }
