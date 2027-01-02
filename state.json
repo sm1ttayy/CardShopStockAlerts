@@ -5001,7 +5001,7 @@
      "title": "One Piece: The Dominance of God - Booster Box [OP-18]",
      "game": "One Piece",
      "available": true,
-     "price": 159.0,
+     "price": 179.0,
      "last_restock_alert": 1797995670
     },
     "preorder-mega-evolution-delta-reign-3-pack-blister-seel": {
@@ -6768,10 +6768,10 @@
      "price": 78.0
     },
     "one-piece-tcg-the-worlds-strongest-warriors-japanese-booster-box-op-17": {
-     "title": "One Piece TCG: The Worlds Strongest Warriors Japanese Booster Box (OP-17) (SALE)",
+     "title": "One Piece TCG: The Worlds Strongest Warriors Japanese Booster Box (OP-17)",
      "game": "One Piece",
      "available": false,
-     "price": 85.0,
+     "price": 79.0,
      "last_restock_alert": 1788909954,
      "unavail_since": 1796322574
     },
@@ -10369,6 +10369,12 @@
      "game": "One Piece",
      "available": true,
      "price": 11.0
+    },
+    "pokemon-mega-evolution-chaos-rising-elite-trainer-10-box-case": {
+     "title": "Pokemon Mega Evolution Chaos Rising Elite Trainer 10-Box Case",
+     "game": "Pokemon",
+     "available": true,
+     "price": 999.75
     }
    },
    "baselined": true,
@@ -15293,9 +15299,10 @@
     "pokemon-tcg-destined-rivals-booster-display": {
      "title": "Pok\u00e9mon TCG: Destined Rivals: Booster Display",
      "game": "Pokemon",
-     "available": true,
+     "available": false,
      "price": 359.99,
-     "last_restock_alert": 1798601150
+     "last_restock_alert": 1798601150,
+     "unavail_since": 1798886213
     },
     "lost-origin-booster-display": {
      "title": "Pok\u00e9mon TCG: Lost Origin: Booster Display",
@@ -17019,6 +17026,13 @@
      "game": "Pokemon",
      "available": true,
      "price": 245.99
+    },
+    "pokemon-tcg-mega-evolution-me01-elite-trainer-box": {
+     "title": "Pok\u00e9mon TCG: Mega Evolution: Elite Trainer Box (Pre-Order)",
+     "game": "Pokemon",
+     "available": false,
+     "price": 74.99,
+     "unavail_since": 1798886214
     }
    },
    "baselined": true,
