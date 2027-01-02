@@ -26854,10 +26854,17 @@
      "game": "One Piece",
      "available": true,
      "price": 12.95
+    },
+    "mtg-march-of-the-machine-commander-deck-growing-threat": {
+     "title": "MTG - March of the Machine - Commander Deck - Growing Threat",
+     "game": "MTG",
+     "available": false,
+     "price": 49.99,
+     "unavail_since": 1798858815
     }
    },
    "baselined": true,
-   "check_cursor": 1,
+   "check_cursor": 41,
    "error_streak": 0,
    "last_error": ""
   },
