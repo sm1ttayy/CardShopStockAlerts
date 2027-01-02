@@ -1991,7 +1991,7 @@
    "baselined": true,
    "check_cursor": 11,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Guild AZ: product 'one-piece-tcg-gift-collection-heroines' failed: HTTP Error 429: Too Many Requests"
   },
   "https://www.stompinggroundstcg.com": {
    "products": {
@@ -5218,9 +5218,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 24,
+   "check_cursor": 17,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Stomping Grounds TCG: product 'modern-horizons-2-draft-booster-box-display' failed: HTTP Error 429: Too Many Requests"
   },
   "https://skyboxct.com": {
    "products": {
@@ -7561,7 +7561,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Skybox CT: product 'riftbound-league-of-legends-tcg-vendetta-booster-box' failed: HTTP Error 429: Too Many Requests"
   },
   "https://theawesomecardshop.com": {
    "products": {
@@ -10380,7 +10380,7 @@
    "baselined": true,
    "check_cursor": 3,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "The Awesome Card Shop: product 'one-piece-illustration-box-vol-11' failed: HTTP Error 429: Too Many Requests"
   },
   "https://cashcardsunlimited.com": {
    "products": {
@@ -12367,6 +12367,20 @@
      "game": "MTG",
      "available": true,
      "price": 1599.99
+    },
+    "time-spiral-remastered-draft-booster-box": {
+     "title": "Magic: The Gathering - Time Spiral: Remastered Draft Booster Box",
+     "game": "MTG",
+     "available": false,
+     "price": 274.99,
+     "unavail_since": 1798907141
+    },
+    "kamigawa-neon-dynasty-set-booster-box": {
+     "title": "Magic: The Gathering - Kamigawa: Neon Dynasty Set Booster Box",
+     "game": "MTG",
+     "available": false,
+     "price": 274.99,
+     "unavail_since": 1798907141
     }
    },
    "baselined": true,
@@ -13875,7 +13889,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Gamers Gauntlet: product 'tin-pack-set-volume-3-one-piece' failed: HTTP Error 429: Too Many Requests"
   },
   "https://safari-zone.com": {
    "products": {
@@ -14795,7 +14809,7 @@
    "baselined": true,
    "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Safari Zone: sweep page 1 failed: HTTP Error 429: Too Many Requests"
   },
   "https://zulusgames.com": {
    "products": {
@@ -16236,7 +16250,7 @@
      "title": "Pok\u00e9mon TCG: 30th Celebration: Knockout Collection",
      "game": "Pokemon",
      "available": false,
-     "price": 17.99,
+     "price": 20.99,
      "last_restock_alert": 1795125906,
      "unavail_since": 1795579443
     },
@@ -16743,7 +16757,7 @@
      "title": "Pok\u00e9mon TCG: Paldean Fates: Booster Bundle",
      "game": "Pokemon",
      "available": false,
-     "price": 89.99,
+     "price": 174.99,
      "unavail_since": 1794366541
     },
     "pokemon-tcg-151-booster-bundle": {
@@ -17036,9 +17050,9 @@
     }
    },
    "baselined": true,
-   "check_cursor": 3,
+   "check_cursor": 0,
    "error_streak": 0,
-   "last_error": ""
+   "last_error": "Zulu's Games: product 'riftbound-tcg-radiance-vault-bundle' failed: HTTP Error 429: Too Many Requests"
   },
   "https://moonshotgamestore.com": {
    "products": {
